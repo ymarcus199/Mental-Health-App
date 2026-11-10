@@ -1,0 +1,166 @@
+{
+  "dataset": "ml/data/seed_distress.csv (Synthetic Student Demo Dataset)",
+  "selection_priority": "Severe-class Recall",
+  "selected_model": "LogisticRegression",
+  "models_evaluated": [
+    {
+      "model_name": "LogisticRegression",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "severe_recall": 1.0,
+      "severe_f1": 1.0,
+      "cv_severe_recall": 0.9861111111111112,
+      "cv_macro_f1": 0.9884573002501088,
+      "per_class_metrics": {
+        "low": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "moderate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "severe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "low",
+          "moderate",
+          "severe"
+        ],
+        "matrix": [
+          [
+            36,
+            0,
+            0
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            36
+          ]
+        ]
+      }
+    },
+    {
+      "model_name": "SVM (LinearSVC/RBF)",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "severe_recall": 1.0,
+      "severe_f1": 1.0,
+      "cv_severe_recall": 0.9861111111111112,
+      "cv_macro_f1": 0.9884573002501088,
+      "per_class_metrics": {
+        "low": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "moderate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "severe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "low",
+          "moderate",
+          "severe"
+        ],
+        "matrix": [
+          [
+            36,
+            0,
+            0
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            36
+          ]
+        ]
+      }
+    },
+    {
+      "model_name": "RandomForest",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "severe_recall": 1.0,
+      "severe_f1": 1.0,
+      "cv_severe_recall": 0.9513888888888888,
+      "cv_macro_f1": 0.9675593244558761,
+      "per_class_metrics": {
+        "low": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "moderate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        },
+        "severe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "low",
+          "moderate",
+          "severe"
+        ],
+        "matrix": [
+          [
+            36,
+            0,
+            0
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            36
+          ]
+        ]
+      }
+    }
+  ]
+}
