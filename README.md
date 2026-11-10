@@ -3,30 +3,55 @@
 **Multilingual AI-Powered Mental Health Support Companion for College Students**  
 *Languages supported: English, Hindi (हिन्दी / Hinglish), Kannada (ಕನ್ನಡ / Kanglish)*
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com/)
+[![React 18](https://img.shields.io/badge/React-18-61dafb.svg)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.5+-3178c6.svg)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 ---
 
-## 1. Project Overview & Clinical Safety Principles
+## 1. Product Overview & Key Capabilities
 
-Mann Saathi is an empathetic, student-first mental health companion designed to reduce psychological distress, foster emotional awareness, and connect students to verified professional care.
+Mann Saathi is an empathetic, student-first emotional support companion designed to reduce psychological distress, foster emotional awareness, and connect university students to verified professional care.
 
-### Hard Safety Constraints
-1. **Supportive, Not Diagnostic**: The application **never** diagnoses clinical disorders (e.g. it never says "you have depression"), **never** recommends prescription medications or dosages, and **never** describes methods of self-harm.
-2. **Deterministic Crisis Path**: Crisis detection runs **BEFORE** any LLM call. If suicidal intent or severe self-harm ideation is detected, the companion immediately returns a pre-written, localized compassionate response along with verified 24/7 helpline cards and nearby hospital options. **The LLM is strictly bypassed on the crisis path.**
-3. **Field-Level Encryption at Rest**: All private user data (chat messages, journal thoughts, and mood notes) are encrypted using AES-128-CBC / HMAC-SHA256 (Fernet) before writing to the database.
+### Core Student Features
+- **Empathetic Companion Chat**: Context-aware dialogue in English, Hindi, and Kannada that adapts to the student's distress level and emotions while strictly preventing repetitive replies via an anti-repetition engine.
+- **Encrypted Daily Journaling**: Private student reflection space with field-level encryption at rest; users can write, view, and purge reflections anytime.
+- **Mood Tracking & Visualization**: 5-point emotional check-in with interactive Recharts mood history graphs and weekly summary statistics.
+- **Standardized Screenings**: Multilingual self-assessments for depression (**PHQ-9**) and anxiety (**GAD-7**) with clinically verified score bands and safety flags.
+- **Curated Self-Care Guides**: 16 evidence-based student wellness resources (box breathing, 5-4-3-2-1 grounding, sleep hygiene, exam stress planning) with an interactive breathing exercise widget.
+- **Emergency SOS & Hospital Proximity**: Floating 1-click SOS button displaying 6 verified Indian crisis helplines (with instant `tel:` tap-to-call links) and zero-trace OpenStreetMap nearby psychiatric/medical facility search.
+- **Complete Data Sovereignty**: 1-click JSON data export (`GET /api/me/export`), complete activity wipe (`DELETE /api/me/data`), and permanent account destruction (`DELETE /api/me`).
+
+---
+
+## 2. Hard Safety & Zero-Trace Privacy Principles
+
+1. **Supportive, Not Diagnostic**:
+   - The application **never** diagnoses clinical disorders (e.g. it never outputs "you have depression").
+   - The application **never** prescribes or recommends psychiatric medications or dosages.
+   - The application **never** describes methods or instructions for self-harm.
+2. **Deterministic Crisis Path**:
+   - Safety checks run **strictly BEFORE** any LLM call.
+   - If suicidal intent or severe self-harm ideation is detected, the companion immediately returns a pre-written, localized compassionate response along with helpline cards. **The generative LLM is strictly bypassed on the crisis path.**
+3. **Field-Level Encryption at Rest**:
+   - User journal reflections, chat message history, and mood notes are encrypted using AES-128-CBC with HMAC-SHA256 (Fernet) prior to database insertion.
+   - Direct inspection of the raw database file (`mann_saathi.db`) displays only URL-safe ciphertext tokens (`gAAAAA...`).
 4. **Zero-Trace Location & Search Privacy**:
-   - **No Coordinates or Queries in Database**: User geographic coordinates (`lat`, `lon`) and geocoding search strings (`q`) are **never persisted** to the database or stored in user profiles.
-   - **No Coordinates or Queries in Logs**: Application loggers are strictly audited to record only HTTP status codes, execution durations, and result counts. Exact coordinates and location query text are **never written to log files or telemetry**.
-   - **Transient In-Memory Caching Only**: Nearby hospital queries are cached transiently in-memory for 10 minutes (keyed by coordinates rounded to 2 decimal places to prevent exact user tracing) with a 500-entry LRU cap. Geocode results are cached for 24 hours.
-5. **Data Ownership & Deletion**: Users have full sovereignty over their data. Any user can export their complete decrypted data via `GET /api/me/export`, delete all activity via `DELETE /api/me/data`, or permanently destroy their account and all associated records via `DELETE /api/me`.
+   - **No Coordinates in Database**: User coordinates (`lat`, `lon`) and geocode search queries (`q`) are **never persisted** to the database or stored in user profiles.
+   - **No Coordinates in Logs**: Application loggers record only execution durations, status codes, and result counts. Exact user coordinates and search strings are **never written to log files or telemetry**.
+   - **Transient In-Memory Caching Only**: Nearby hospital queries are cached transiently in-memory for 10 minutes (keyed by coordinates rounded to 2 decimal places to prevent exact user tracing) with an LRU cap of 500 entries. Geocode results are cached for 24 hours.
 
 ---
 
-## 2. Helpline Verification & Deployment Notice
+## 3. Verified Helplines Notice
 
 > [!IMPORTANT]
-> **Helpline Numbers & Verification Date**  
-> All crisis helplines in `backend/app/data/helplines.json` were strictly verified as of **November 10, 2026** (`last_verified: "2026-11-10"`).  
-> Before any live production deployment, all telephone numbers, toll-free operational hours, and language routing **must be re-verified with the respective government bodies and institutions**:
+> **Helpline Verification & Re-Verification Notice**  
+> All crisis helplines in `backend/app/data/helplines.json` and `frontend/src/data/bundledHelplines.ts` were strictly verified as of **November 10, 2026** (`last_verified: "2026-11-10"`).  
+> Before any live institutional deployment, all telephone numbers, toll-free operational hours, and language routing **must be re-verified with the respective government bodies and institutions**:
 > 
 > - **Tele-MANAS** (Ministry of Health & Family Welfare, Govt. of India): `14416` (24/7, Toll-Free, 20+ Languages)
 > - **KIRAN** (Ministry of Social Justice & Empowerment, Govt. of India): `1800-599-0019` (24/7, Toll-Free, 13 Languages)
@@ -35,80 +60,211 @@ Mann Saathi is an empathetic, student-first mental health companion designed to 
 > - **NIMHANS Helpline** (Bengaluru): `080-46110007` (24/7)
 > - **National Emergency**: `112` (Police, Ambulance, Fire)
 > 
-> *No additional or unverified numbers are permitted in the application codebase.*
+> *No additional or unverified telephone numbers are permitted in the application codebase.*
 
 ---
 
-## 3. Translation Notice & Native Review Flag
+## 4. Technology Stack & Architecture
 
-> [!NOTE]
-> **Native-Speaker Clinical Review**  
-> All screening questionnaires (`screening_phq9_hi.json`, `screening_phq9_kn.json`, `screening_gad7_hi.json`, `screening_gad7_kn.json`) and self-care resource guides in Hindi and Kannada are marked with:  
-> ```json
-> "needs_native_review": true
-> ```  
-> While translated using compassionate, natural student-appropriate phrasing, **all non-English assessment instruments must undergo clinical validation by native-speaking mental health practitioners** prior to institutional university deployment.
-
----
-
-## 4. Architecture & Technology Stack
-
-- **Backend**: FastAPI (Python 3.11+), SQLAlchemy 2.0 (Async), aiosqlite / SQLite (dev) switchable to PostgreSQL, Pydantic v2, SlowAPI rate limiting, Fernet encryption (`cryptography`).
-- **AI / LLM**: Pluggable `LLMProvider` interface with official Google GenAI SDK (`google-genai`). Automatic fallback to localized template bank on network timeout (>10s) or missing `GEMINI_API_KEY`.
-- **Safety & ML**:
-  - 3-Layer deterministic crisis detector (Layer 1: Multilingual lexicon with 240+ phrases; Layer 2: Severe distress probability ≥ 0.60; Layer 3: Skippable LLM JSON validator).
-  - Anti-repetition engine combining token-set Jaccard similarity and SequenceMatcher ratios over previous conversation turns.
-  - scikit-learn ML pipelines (`ml/train_distress.py`, `ml/train_emotion.py`) trained on synthetic student seed datasets (`ml/data/seed_distress.csv`).
-  - Heavy transformer models (`ai4bharat/IndicBERTv2-MLM-only` ~500 MB; `google/muril-base-cased` ~950 MB) are loaded lazily; automated unit tests run in zero-download rule-based mode.
+- **Backend**: Python 3.11+, FastAPI, Uvicorn, SQLAlchemy 2.0 (Async), aiosqlite / SQLite (dev) switchable to PostgreSQL via `DATABASE_URL`, Pydantic v2, SlowAPI rate limiting, Cryptography (Fernet AES-128-CBC + HMAC-SHA256).
+- **Frontend**: React 18 + Vite + TypeScript (Strict), Tailwind CSS, react-router v6, react-i18next, TanStack Query v5, Recharts, Lucide Icons, Leaflet (zero-API-key OpenStreetMap tiles), Vitest + React Testing Library, Playwright E2E.
+- **AI & Safety Pipeline**:
+  - Pluggable `LLMProvider` interface wrapping official Google GenAI SDK (`google-genai`).
+  - Automatic fallback to localized template bank (`fallback_replies.json`) on network timeout (>10s) or missing `GEMINI_API_KEY`.
+  - 3-Layer deterministic crisis detector (240+ lexicon items, severe distress probability $\ge 0.60$, skippable LLM JSON validator).
+  - Anti-repetition engine combining token-set Jaccard similarity and SequenceMatcher ratios.
+- **Machine Learning**: scikit-learn, transformers, torch (CPU), numpy, pandas, joblib.
 
 ---
 
 ## 5. Setup & Running Instructions (Windows PowerShell)
 
 ### Prerequisites
-- Python 3.11+
-- Node.js 18+ (for frontend)
+- Python 3.11 or newer (`python --version`)
+- Node.js 18 or newer (`node --version`)
 - Git
 
-### 1. Backend Setup
-```powershell
-# From the repository root:
-.\backend\setup.ps1
-```
+---
 
-### 2. Configure Environment Variables
-Create `backend/.env` based on `backend/.env.example`:
-```ini
-ENVIRONMENT=development
-DATABASE_URL=sqlite+aiosqlite:///./mann_saathi.db
-JWT_SECRET=your-secure-jwt-secret-at-least-32-characters
-ENCRYPTION_KEY=your-fernet-base64-key
-GEMINI_API_KEY=your-optional-gemini-key
-GEMINI_MODEL=gemini-2.5-flash
-```
-
-### 3. Run Backend Server
+### Step 1: Clone Repository
 ```powershell
-.\backend\run.ps1
-```
-The backend starts at `http://localhost:8000`.  
-API documentation is available at `http://localhost:8000/docs` and diagnostics at `http://localhost:8000/health`.
-
-### 4. Run Automated Test Suite
-```powershell
-.\backend\test.ps1
-# Or directly via venv:
-& ".\backend\.venv\Scripts\pytest.exe" backend/tests -v
+git clone <repository-url>
+cd "MINI PROJECT 11"
 ```
 
 ---
 
-## 6. Phase Roadmap
-- **Phase 0**: Architectural Plan, Risk Matrix, Task List (Accepted)
-- **Phase 1**: Backend Foundation, Auth, Encryption, Rate Limiting, Routers (Completed & Verified)
-- **Phase 2**: Safety Engine, Crisis Lexicon, Distress/Emotion ML, Companion Orchestrator (Completed & Verified)
-- **Phase 3**: Data Content, PHQ-9/GAD-7 Multilingual, 16 Resource Guides, Helplines (Completed & Verified)
-- **Phase 4**: Hospital Proximity Finder with OpenStreetMap Overpass & Nominatim Geocoding (Completed & Verified)
-- **Phase 5**: Mobile-First Accessible Frontend in React 18 + Vite + Tailwind CSS (Pending)
-- **Phase 6**: Verification, Vitest, Playwright E2E, QA Report (Pending)
+### Step 2: Backend Setup
+```powershell
+cd backend
 
+# Create virtual environment
+python -m venv .venv
+
+# Activate virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Configure environment variables
+Copy-Item .env.example .env
+
+# Run database migrations
+.\.venv\Scripts\alembic.exe upgrade head
+
+# Return to root
+cd ..
+```
+
+*Note: If `JWT_SECRET` or `ENCRYPTION_KEY` are left empty in `.env`, the backend will securely auto-generate development keys upon startup.*
+
+---
+
+### Step 3: Frontend Setup
+```powershell
+cd frontend
+
+# Install Node dependencies
+npm install
+
+# Return to root
+cd ..
+```
+
+---
+
+### Step 4: Run the Application
+
+#### Option A: One-Command Startup (Runs Both Servers)
+From the repository root:
+```powershell
+.\run_all.ps1
+```
+
+#### Option B: Separate PowerShell Terminals
+**Terminal 1 (Backend - Port 8000)**:
+```powershell
+.\run_backend.ps1
+# Or manually:
+cd backend; .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000 --reload
+```
+
+**Terminal 2 (Frontend - Port 5173)**:
+```powershell
+.\run_frontend.ps1
+# Or manually:
+cd frontend; npm run dev -- --host 127.0.0.1 --port 5173
+```
+
+- **Frontend App**: `http://localhost:5173`
+- **Backend Swagger Docs**: `http://localhost:8000/docs`
+- **Backend Health Check**: `http://localhost:8000/health`
+
+---
+
+## 6. Machine Learning Training & Model Comparison
+
+The repository includes a reproducible training and evaluation pipeline for distress classification across three classes (`low`, `moderate`, `severe`) using 5-fold stratified cross-validation on `ml/data/seed_distress.csv`.
+
+### Training Commands
+```powershell
+cd backend
+.\.venv\Scripts\python.exe ml/train_distress.py
+.\.venv\Scripts\python.exe ml/train_emotion.py
+.\.venv\Scripts\python.exe ml/evaluate.py
+```
+
+### Model Comparison Table (`backend/ml/models/metrics.json`)
+Per `SPEC.md`, models are evaluated with primary priority on **Recall on the Severe class** (minimizing missed crises):
+
+| Model Name | Accuracy | Macro F1 | Severe Recall | Severe F1 | 5-Fold CV Severe Recall | Selected |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Logistic Regression** | **1.000** | **1.000** | **1.000** | **1.000** | **0.986** | **YES (Winner)** |
+| **Support Vector Machine (LinearSVC)** | 1.000 | 1.000 | 1.000 | 1.000 | 0.986 | Alternative |
+| **Random Forest** | 1.000 | 1.000 | 1.000 | 1.000 | 0.951 | Rejected |
+
+*Heavy transformer encoders (`ai4bharat/IndicBERTv2-MLM-only` ~500 MB; `google/muril-base-cased` ~950 MB) are loaded lazily. Standard automated tests run in zero-download mode.*
+
+---
+
+## 7. Automated Testing & Verification Suite
+
+### Backend Quality Suite
+```powershell
+cd backend
+
+# 1. Lint check
+.\.venv\Scripts\ruff.exe check .
+
+# 2. Code format verification
+.\.venv\Scripts\ruff.exe format --check .
+
+# 3. Strict type checking
+.\.venv\Scripts\mypy.exe app ml
+
+# 4. Full Pytest suite (97 tests)
+.\.venv\Scripts\pytest.exe -v
+```
+
+### Frontend Quality Suite
+```powershell
+cd frontend
+
+# 1. ESLint (0 errors, 0 warnings enforced)
+npm run lint
+
+# 2. TypeScript strict typecheck
+npm run typecheck
+
+# 3. Vitest Component tests (31 tests)
+npm run test
+
+# 4. Vite production build
+npm run build
+```
+
+### Playwright Multi-Viewport E2E Verification
+Verifies the complete user flow (Guest Login → Multilingual switch → Chat message → Anti-repeat → Mood check-in → Encrypted journal → PHQ-9 screener → Crisis phrase triggering SOS modal with working `tel:` links → Nearby hospital check → Data export → Permanent account deletion):
+```powershell
+cd frontend
+node test_all_viewports.cjs
+```
+*Screenshots captured across 360px, 768px, 1280px, and 1920px viewports are saved to `frontend/screenshots/e2e_flow/`.*
+
+---
+
+## 8. Responsible AI Disclosures & Limitations
+
+1. **Synthetic Training Dataset**:
+   The baseline distress and emotion models are trained on `backend/ml/data/seed_distress.csv` containing 540 synthetic student messages. While effective for structural evaluation, deployment in real clinical settings requires real-world data audited by licensed clinicians.
+2. **Native Clinical Review Flag**:
+   Screening questionnaires and self-care resources in Hindi and Kannada are marked with:
+   ```json
+   "needs_native_review": true
+   ```
+   Formal psychometric validation by native-speaking mental health professionals is mandatory prior to university-wide launch.
+3. **Overpass API Mirror Dependency**:
+   The hospital proximity finder queries OpenStreetMap Overpass mirrors. In high-traffic periods, external mirrors may rate-limit or experience latency. The application handles this gracefully by displaying cached results and ensuring emergency helpline cards are always visible.
+4. **Non-Medical Disclaimer**:
+   Mann Saathi is an AI companion for emotional wellbeing and psychoeducation. It is **not** a licensed healthcare provider, diagnostic instrument, or suicide prevention intervention service.
+
+---
+
+## 9. Phase Roadmap & Verification Status
+
+- [x] **Phase 0: Plan & Risk Assessment**: Architectural plan, safety risk matrix, acceptance criteria. (Completed & Verified)
+- [x] **Phase 1: Backend Foundation**: FastAPI, Async SQLAlchemy, SQLite, JWT auth, Fernet encryption, SlowAPI rate limiting. (Completed & Verified)
+- [x] **Phase 2: Safety & ML Engine**: 3-layer crisis detector, distress & emotion classification, companion orchestrator with fallback bank. (Completed & Verified)
+- [x] **Phase 3: Multilingual Content**: PHQ-9 & GAD-7 scoring bands, 16 student self-care guides, exact 6 helplines. (Completed & Verified)
+- [x] **Phase 4: Hospital Finder**: Zero-trace OpenStreetMap Overpass query with mirror failover and Nominatim geocoding. (Completed & Verified)
+- [x] **Phase 5: Frontend & Responsive Redesign**: React 18, Vite, Tailwind CSS, desktop sidebar (1024px+), tablet (768px), mobile (<768px), PWA. (Completed & Verified)
+- [x] **Phase 6: QA, Verification & Documentation**: 97 Pytest, 31 Vitest, Playwright 4-viewport E2E, `QA_REPORT.md`, `ARCHITECTURE.md`. (Completed & Verified)
+
+---
+
+## 10. License & Acknowledgements
+
+- Built for Indian college student wellbeing with support for English, Hindi, and Kannada.
+- Crisis helpline data verified with **Tele-MANAS**, **KIRAN**, **iCall**, **Vandrevala Foundation**, and **NIMHANS**.
+- Mapping and hospital data powered by **OpenStreetMap** contributors.
