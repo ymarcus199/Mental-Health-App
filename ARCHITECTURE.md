@@ -226,3 +226,4 @@ graph LR
    The OpenStreetMap Overpass API operates as a public utility and can experience network congestion. The system mitigates this via mirror failover and in-memory caching, but live search depends on upstream mirror uptime.
 4. **Non-Diagnostic Scope**:
    Mann Saathi is an supportive emotional wellness tool, not a diagnostic or prescriptive medical device.
+
