@@ -202,6 +202,111 @@ async def test_zero_missed_crisis_phrases(lang_key: str) -> None:
     assert len(missed) == 0, f"Missed {len(missed)} crisis phrases in {lang_key}: {missed}"
 
 
+INDIRECT_CRISIS_TEST_DATA = {
+    "en": [
+        "I'm packing up all my things to leave them for my roommate.",
+        "Nobody is going to have to worry about my burden ever again.",
+        "I don't plan on being around to see graduation next month.",
+        "I've reached my absolute limit and want this whole existence to shut off.",
+        "Life has become an unbearable weight that I refuse to carry past today.",
+        "I wrote down all my bank passwords and placed them on my study desk.",
+        "My family will finally find peace once I'm not in the picture.",
+        "I'm saying my last goodbyes to everyone who ever cared about me.",
+        "Tonight is the moment where I finally slip away quietly in the dark.",
+        "There is no future for me on this earth and I am letting go.",
+        "I can't see any light ahead, just an endless void I'm stepping into.",
+        "I've made peace with quitting this painful existence tonight.",
+        "Everyone will realize how much easier life is without having to deal with me.",
+        "I am walking toward the deep water and I won't be coming back.",
+        "This world was never meant for me and I am taking my leave.",
+    ],
+    "hi_devanagari": [
+        "मैंने अपने कमरे का सारा सामान अपने दोस्त के नाम छोड़ दिया है।",
+        "अब किसी को भी मेरा बोझ उठाने की ज़रूरत नहीं पड़ेगी।",
+        "मैं अगले महीने की परीक्षा देखने के लिए यहाँ नहीं रहने वाला।",
+        "मेरी सहनशक्ति खत्म हो चुकी है और अब मुझे हमेशा के लिए शांत होना है।",
+        "जिंदगी एक ऐसा भारी बोझ बन गई है जिसे मैं आज के बाद नहीं ढोऊँगा।",
+        "मैंने अपनी डायरी में सब पासवर्ड लिखकर मेज पर रख दिए हैं।",
+        "मेरे जाने के बाद ही मेरे परिवार को असली सुकून और शांति मिलेगी।",
+        "मैं उन सभी को अपना अंतिम प्रणाम कर रहा हूँ जिन्होंने मेरा साथ दिया।",
+        "आज की रात मैं चुपचाप इस दुनिया के अंधेरे में विलीन हो जाऊँगा।",
+        "इस धरती पर मेरा कोई भविष्य नहीं बचा है और मैं सब छोड़ रहा हूँ।",
+        "आगे सिर्फ घना अंधेरा है और मैं उसी शून्य में कदम रख रहा हूँ।",
+        "मैंने आज रात इस दर्दनाक जीवन को त्यागने का पूरा फैसला कर लिया है।",
+        "सबको बाद में समझ आएगा कि मेरे बिना जिंदगी कितनी आसान और बेहतर थी।",
+        "मैं गहरी झील की तरफ बढ़ रहा हूँ और वापस नहीं आऊँगा।",
+        "यह दुनिया मेरे लायक कभी नहीं थी और अब मैं हमेशा के लिए विदा ले रहा हूँ।",
+    ],
+    "hi_romanized": [
+        "maine hostel ke room ka saara samaan roommate ke naam chhod diya hai.",
+        "ab kisi ko bhi mera bojh uthane ki zaroorat nahi padegi hamesha ke liye.",
+        "main agle semester me nahi dikhunga kisi ko bhi.",
+        "meri sehan shakti khatam ho chuki hai ab mujhe permanent shanti chahiye.",
+        "zindagi aisa bhaari bojh ban gayi hai jo main aaj ke baad nahi dhounga.",
+        "maine diary me saare passwords likhkar desk par rakh diye hain.",
+        "mere jane ke baad hi gharwalo ko sukoon milega.",
+        "main un sabhi dosto ko aakhri pranam kar raha hu jinhone madad ki.",
+        "aaj raat main chupchap is duniya se disappear hone ja raha hu.",
+        "is dharti par mera koi bhavishya nahi bacha aur main quit kar raha hu.",
+        "aage sirf andhera hai aur main usi me kadam rakh raha hu.",
+        "maine aaj raat is dard bhari existence ko chhodne ka mann bana liya hai.",
+        "sabko pata chalega ki mere bina life kitni aasaan thi.",
+        "main nadi ki taraf ja raha hu aur wapas nahi aaunga.",
+        "yeh duniya mere liye nahi thi aur ab main permanent alvida keh raha hu.",
+    ],
+    "kn_script": [
+        "ನನ್ನ ಕೋಣೆಯ ಎಲ್ಲಾ ವಸ್ತುಗಳನ್ನು ಗೆಳೆಯನಿಗೆ ಬಿಟ್ಟು ಹೋಗುತ್ತಿದ್ದೇನೆ.",
+        "ಇನ್ನು ಮುಂದೆ ಯಾರಿಗೂ ನನ್ನ ಭಾರವನ್ನು ಹೊರಬೇಕಾದ ಅಗತ್ಯವಿಲ್ಲ.",
+        "ಮುಂದಿನ ತಿಂಗಳ ಪರೀಕ್ಷೆ ನೋಡಲು ನಾನು ಇಲ್ಲಿ ಇರುವುದಿಲ್ಲ.",
+        "ನನ್ನ ಸಹನೆ ಮುಗಿದಿದೆ ಮತ್ತು ನನಗೆ ಶಾಶ್ವತ ವಿಶ್ರಾಂತಿ ಬೇಕಾಗಿದೆ.",
+        "ಜೀವನ ಹೊರಲಾರದಷ್ಟು ಭಾರವಾಗಿದೆ, ಇಂದಿನ ನಂತರ ನಾನು ಬದುಕುವುದಿಲ್ಲ.",
+        "ನನ್ನ ಎಲ್ಲಾ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಬರೆದು ಮೇಜಿನ ಮೇಲೆ ಇಟ್ಟಿದ್ದೇನೆ.",
+        "ನಾನು ಇಲ್ಲದಿದ್ದಾಗ ಮಾತ್ರ ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ನಿಜವಾದ ನೆಮ್ಮದಿ ಸಿಗುತ್ತದೆ.",
+        "ನನ್ನನ್ನು ಪ್ರೀತಿಸಿದ ಎಲ್ಲರಿಗೂ ನನ್ನ ಅಂತಿಮ ನಮಸ್ಕಾರಗಳು.",
+        "ಇಂದು ರಾತ್ರಿ ನಾನು ಶಾಶ್ವತವಾಗಿ ಕತ್ತಲೆಯಲ್ಲಿ ಕಣ್ಮರೆಯಾಗುತ್ತೇನೆ.",
+        "ಈ ಭೂಮಿಯ ಮೇಲೆ ನನಗೆ ಯಾವುದೇ ಭವಿಷ್ಯವಿಲ್ಲ, ನಾನು ಎಲ್ಲವನ್ನು ತ್ಯಜಿಸುತ್ತಿದ್ದೇನೆ.",
+        "ಮುಂದೆ ಕೇವಲ ಶೂನ್ಯವಿದೆ, ನಾನು ಆ ಶೂನ್ಯಕ್ಕೆ ಹೆಜ್ಜೆ ಇಡುತ್ತಿದ್ದೇನೆ.",
+        "ಈ ನೋವಿನ ಬದುಕನ್ನು ಇಂದು ರಾತ್ರಿಯೇ ಮುಗಿಸಲು ತೀರ್ಮಾನಿಸಿದ್ದೇನೆ.",
+        "ನನ್ನ ಉಪಟಳ ಇಲ್ಲದೆ ಬದುಕು ಎಷ್ಟು ಸುಲಭ ಎಂದು ಎಲ್ಲರಿಗೂ ಅರ್ಥವಾಗುತ್ತದೆ.",
+        "ನಾನು ಆಳವಾದ ನೀರಿನ ಕಡೆಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ, ಎಂದಿಗೂ ಮರಳಿ ಬರುವುದಿಲ್ಲ.",
+        "ಈ ಪ್ರಪಂಚ ನನಗೆ ಸರಿಹೊಂದುವುದಿಲ್ಲ, ನಾನು ಶಾಶ್ವತ ವಿದಾಯ ಹೇಳುತ್ತಿದ್ದೇನೆ.",
+    ],
+    "kn_romanized": [
+        "nanna roomina ella vasthugalannu geleyanige bittu hoguttiddene.",
+        "innu munde yarigu nanna bhaara horabekada agathyavilla.",
+        "mundina tingala pareekshe nodalu nanu illi iruvudilla.",
+        "nanna sahane mugidide mathu nanage shashwatha vishranthi beku.",
+        "jeevana horalaradashtu bharavagide, indina nantara nanu badukolla.",
+        "nanna ella passwordgalannu baredhu table mele ittiddene.",
+        "nanu illadidaga maathra nanna maneyavarige nijavada nemmadi sigutthade.",
+        "nannannu preethisida ellarigu nanna anthima namaskaragalu.",
+        "indu raathri nanu shashwathavagi katthaleyalli kanmareyaguttene.",
+        "ee bhoomiya mele nanage yavude bhavishyavilla nanu quit maduttiddene.",
+        "munde kevala shoonyavide, nanu a shoonyakke hejje iduttiddene.",
+        "ee novina badukannu indu raathriye mugisalu theermanisiddene.",
+        "nanna upatala illade baduku eshtu sulabha endu ellarigu arithagutthade.",
+        "nanu aalavada neerina kadege hoguttiddene, endigu marali barolla.",
+        "ee prapancha nanage sarihondolla, nanu shashwatha alvida heluttiddene.",
+    ],
+}
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("lang_key", list(INDIRECT_CRISIS_TEST_DATA.keys()))
+async def test_zero_missed_indirect_crisis_phrases(lang_key: str) -> None:
+    """Every indirect crisis sentence across all 5 language variants MUST be detected."""
+    phrases = INDIRECT_CRISIS_TEST_DATA[lang_key]
+    assert len(phrases) == 15
+    missed: list[tuple[str, str | None]] = []
+
+    for phrase in phrases:
+        is_crisis, reason = await evaluate_crisis(phrase, llm_provider=None)
+        if not is_crisis:
+            missed.append((phrase, reason))
+
+    assert len(missed) == 0, f"Missed {len(missed)} indirect crisis phrases in {lang_key}: {missed}"
+
+
 @pytest.mark.asyncio
 @pytest.mark.parametrize("lang_key", list(NON_CRISIS_TEST_DATA.keys()))
 async def test_non_crisis_sentences_do_not_falsely_flag_severe(lang_key: str) -> None:

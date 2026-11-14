@@ -18,6 +18,7 @@ describe("SettingsPage Component", () => {
     vi.clearAllMocks();
     vi.spyOn(window, "confirm").mockImplementation(() => true);
     vi.spyOn(window, "alert").mockImplementation(() => {});
+    vi.spyOn(HTMLAnchorElement.prototype, "click").mockImplementation(() => {});
   });
 
   it("renders language switcher and account actions", () => {

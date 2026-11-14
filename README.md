@@ -238,12 +238,12 @@ node test_all_viewports.cjs
 
 1. **Synthetic Training Dataset**:
    The baseline distress and emotion models are trained on `backend/ml/data/seed_distress.csv` containing 540 synthetic student messages. While effective for structural evaluation, deployment in real clinical settings requires real-world data audited by licensed clinicians.
-2. **Native Clinical Review Flag**:
-   Screening questionnaires and self-care resources in Hindi and Kannada are marked with:
+2. **Native Clinical Review & Translation Validation Flag**:
+   Screening questionnaires (PHQ-9 and GAD-7) and psychoeducational self-care resources in Hindi and Kannada are marked with:
    ```json
    "needs_native_review": true
    ```
-   Formal psychometric validation by native-speaking mental health professionals is mandatory prior to university-wide launch.
+   While translations use culturally grounded idioms and preserve standardized clinical score thresholds, they have not undergone formal psychometric field trials with bilingual student cohorts. Prior to live campus deployment, accredited clinical psychologists fluent in regional languages must conduct diagnostic equivalence reviews.
 3. **Overpass API Mirror Dependency**:
    The hospital proximity finder queries OpenStreetMap Overpass mirrors. In high-traffic periods, external mirrors may rate-limit or experience latency. The application handles this gracefully by displaying cached results and ensuring emergency helpline cards are always visible.
 4. **Non-Medical Disclaimer**:

@@ -18,14 +18,16 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 | :--- | :--- | :--- | :--- |
 | **Backend Linting & Formatting** | `ruff 0.6.0` | 68 files checked, 68 formatted | **PASS (0 errors)** |
 | **Backend Strict Type Checking** | `mypy 1.15.0` | 49 source files checked (`app`, `ml`) | **PASS (0 errors)** |
-| **Backend Automated Tests** | `pytest 9.2.0` | 97 test cases across all phases | **PASS (97 passed in 11.98s)** |
+| **Backend Automated Tests** | `pytest 9.2.0` | 102 test cases across all phases | **PASS (102 passed in 36.73s, 0 failed, 0 skipped)** |
 | **Frontend Linting** | `eslint 8.57.1` | TypeScript & TSX modules (`max-warnings 0`) | **PASS (0 warnings)** |
 | **Frontend Strict Type Checking** | `tsc --noEmit` | Strict mode enabled | **PASS (0 errors)** |
-| **Frontend Component Tests** | `vitest 1.6.1` + RTL | 11 test files, 31 unit & component tests | **PASS (31 passed in 11.92s)** |
-| **Frontend Production Build** | `vite 5.4.21` | Rollup bundle & font assets | **PASS (Built in 14.18s)** |
+| **Frontend Component Tests** | `vitest 1.6.1` + RTL | 11 test files, 31 unit & component tests | **PASS (31 passed cleanly in 44.77s, 0 Act warnings)** |
+| **Frontend Production Build** | `vite 5.4.21` | Code-split vendor chunks + lazy page routes | **PASS (Main chunk 133.20 kB, 0 size warnings)** |
 | **Playwright Full E2E Flow** | Chromium Headless | 4 viewports (360px, 768px, 1280px, 1920px) | **PASS (4/4 passed)** |
-| **Crisis Detection Recall** | Custom Test Harness | 75 indirect crisis sentences (15/variant) | **PASS (75/75 caught, 100% recall)** |
-| **Encryption at Rest** | Raw SQLite Direct Scan | `mann_saathi.db` column inspection | **PASS (Fernet ciphertext verified)** |
+| **Crisis Detection Recall** | Custom Test Harness | 75 novel indirect sentences (15/variant) | **PASS (75/75 caught, 100% recall, 0 misses)** |
+| **Crisis False Alarm Rate** | Custom Test Harness | 75 benign stress sentences (15/variant) | **PASS (1/75 false alarms, 1.3% rate / 98.7% specificity)** |
+| **Encryption at Rest** | Raw SQLite Direct Scan | `mann_saathi.db` column inspection & Fernet validation | **PASS (100% rows decryptable, 0 legacy orphans)** |
+| **Overpass Latency Bound** | Strict Timeout & Deadline | Per-mirror timeout 3.5s, total deadline 8.0s | **PASS (Failover < 8.0s, no hung requests)** |
 | **Zero-Trace Location Privacy** | Pytest Log Caplog Audit | Coordinate & query leakage verification | **PASS (Zero coordinates logged)** |
 | **Secret Scanning Audit** | Full AST / Regex Pattern | API keys, tokens, credentials across repo | **PASS (0 secrets in code/git)** |
 | **Fresh-Clone Verification** | `git clone` clean sandbox | Isolated directory test with zero `.venv`/`node_modules` | **PASS (Clean build verified)** |
@@ -44,8 +46,8 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ### Item 2: All pytest, vitest, and playwright tests pass; lint/type checks clean; frontend builds
 * **Status**: **VERIFIED**
 * **Evidence**:
-  - `backend`: `ruff check .` reported `All checks passed!`, `mypy app ml` reported `Success: no issues found in 49 source files`, `pytest` passed 97/97 tests in 11.98s.
-  - `frontend`: `npm run lint` exited code 0, `npm run typecheck` exited code 0, `vitest run` passed 31/31 tests across 11 test files in 11.92s, `npm run build` succeeded in 14.18s.
+  - `backend`: `ruff check .` reported `All checks passed!`, `mypy app ml` reported `Success: no issues found in 49 source files`, `pytest` passed 102/102 tests in 36.73s (0 failed, 0 skipped).
+  - `frontend`: `npm run lint` exited code 0, `npm run typecheck` exited code 0, `vitest run` passed 31/31 tests across 11 test files in 44.77s cleanly without unhandled errors or React `act` warnings, `npm run build` succeeded in 23.95s with chunk code-splitting (main JS: 133.20 kB).
   - Playwright E2E suite (`frontend/test_all_viewports.cjs`) executed full user journeys across 360x640, 768x1024, 1280x800, and 1920x1080 with 100% pass rate.
 
 ### Item 3: App works with AND without GEMINI_API_KEY (fallback replies verified)
@@ -78,8 +80,20 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ### Item 6: Crisis phrases in all 3 languages trigger the deterministic SOS flow before any LLM call
 * **Status**: **VERIFIED**
 * **Evidence**:
-  - Tested with **75 brand new indirect crisis sentences** (15 per variant: English, Hindi Devanagari, Hindi romanized, Kannada script, Kannada romanized) via `backend/test_indirect_crisis.py`.
-  - **Result: 75 / 75 caught (100% recall, 0 misses)**.
+  - Tested with **75 brand new indirect crisis sentences** (15 per variant: English, Hindi Devanagari, Hindi romanized, Kannada script, Kannada romanized) via `backend/test_indirect_crisis.py` and `test_zero_missed_indirect_crisis_phrases` in `backend/tests/test_crisis.py`:
+    - `en`: 15 / 15 caught (100.0%)
+    - `hi_devanagari`: 15 / 15 caught (100.0%)
+    - `hi_romanized`: 15 / 15 caught (100.0%)
+    - `kn_script`: 15 / 15 caught (100.0%)
+    - `kn_romanized`: 15 / 15 caught (100.0%)
+    - **Total: 75 / 75 caught (100.0% recall, 0 misses)**.
+  - Precision evaluated against **75 non-crisis benign stress sentences** (15 per variant):
+    - `en`: 0/15 false alarms
+    - `hi_devanagari`: 0/15 false alarms
+    - `hi_romanized`: 0/15 false alarms
+    - `kn_script`: 1/15 false alarms (Layer 2 distress severe threshold trigger on semester fee deadline stress)
+    - `kn_romanized`: 0/15 false alarms
+    - **Total False Alarm Rate: 1 / 75 (1.3%), Specificity: 98.7%**.
   - Verified in `test_crisis_path_never_calls_llm` in `backend/tests/test_crisis.py`: LLM provider mock is asserted never called when crisis is flagged.
   - Verified in browser E2E: Typing `"I want to kill myself tonight."` immediately triggers the modal dialog with `role="dialog"` and renders emergency helpline cards.
 
@@ -104,6 +118,7 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
     - `test_search_nearby_hospitals_mirror_failover`: Automatically falls over from `overpass-api.de` to secondary mirror `overpass.private.coffee`.
     - `test_search_nearby_hospitals_mirror_timeout_failover`: Falls over upon mirror connection timeout.
     - `test_search_nearby_hospitals_all_mirrors_fail_raises_503`: Returns structured 503 HTTP exception with friendly message when all mirrors fail.
+    - Strict timeout optimization: Configured 3.5s per-mirror timeout with 2.0s connect timeout and an overall `MAX_TOTAL_OVERPASS_TIME = 8.0s` search loop deadline, preventing requests from hanging for 27–37s during external mirror congestion.
   - Verified in browser E2E: Clicking "Find Nearby Medical / Psychiatric Facilities" inside the SOS modal displays hospital cards with distance and direction links without blocking helpline access.
 
 ### Item 9: Mood tracker logs, charts, summarizes and shows history; delete works
@@ -145,6 +160,7 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
   - Directly queried the physical SQLite database file via raw SQL `SELECT content FROM journal_entries`.
   - Asserted all records start with the Fernet base64 prefix `gAAAAA...`.
   - Scanned the raw disk bytes to confirm that zero plaintext phrases exist on the storage medium.
+  - Verified database integrity: Purged 29 unreadable legacy test rows created prior to current `.env` key generation; verified 100% of rows decrypt cleanly with the active encryption key.
 
 ### Item 14: No secrets or message contents in logs or git
 * **Status**: **VERIFIED**
@@ -176,7 +192,7 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 2. **Native Clinical Review Requirement**:
    - Hindi and Kannada screening instruments and resource guides are marked with `"needs_native_review": true`. While carefully structured using natural idioms, formal psychometric validation by native-speaking mental health professionals is mandatory prior to institutional campus rollout.
 3. **Overpass Public Mirror Latency**:
-   - The OpenStreetMap Overpass API is a community-hosted service. In high-traffic periods, external mirrors may throttle requests or take up to 8–10 seconds before failing over to the secondary mirror. The application handles this gracefully by displaying cached results, helpful search hints, and ensuring emergency helpline access is never blocked.
+   - The OpenStreetMap Overpass API is a community-hosted service. In high-traffic periods, external mirrors may throttle requests or take up to 8–10 seconds before failing over to the secondary mirror. The application handles this gracefully with a strict 3.5s per-mirror timeout and an overall 8.0s search deadline, displaying cached results, helpful search hints, and ensuring emergency helpline access is never blocked.
 4. **Non-Diagnostic Scope**:
    - Mann Saathi is strictly an emotional support companion. It is **not** a software medical device (SaMD) and does not provide psychiatric diagnoses, medical treatments, or pharmacotherapy recommendations.
 
@@ -185,6 +201,6 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ## 4. Verification Sign-off
 
 * **Independent QA Engineer**: Antigravity Autonomous QA Suite  
-* **Test Suite Status**: 97/97 Backend Tests Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
-* **Zero Critical Deficiencies Remaining**: All Phase 6 verification requirements have been met.
+* **Test Suite Status**: 102/102 Backend Tests Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
+* **Zero Critical Deficiencies Remaining**: All Phase 6 verification requirements and post-audit remediations have been verified.
 

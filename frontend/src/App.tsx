@@ -1,17 +1,36 @@
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import { SOSProvider } from "./context/SOSContext";
 import { AppShell } from "./components/AppShell";
 import { WelcomePage } from "./pages/WelcomePage";
-import { HomePage } from "./pages/HomePage";
-import { ChatPage } from "./pages/ChatPage";
-import { JournalPage } from "./pages/JournalPage";
-import { MoodPage } from "./pages/MoodPage";
-import { ResourcesPage } from "./pages/ResourcesPage";
-import { ScreeningPage } from "./pages/ScreeningPage";
-import { SettingsPage } from "./pages/SettingsPage";
+
+// Lazy-loaded routes for code splitting
+const HomePage = lazy(() => import("./pages/HomePage").then((m) => ({ default: m.HomePage })));
+const ChatPage = lazy(() => import("./pages/ChatPage").then((m) => ({ default: m.ChatPage })));
+const JournalPage = lazy(() =>
+  import("./pages/JournalPage").then((m) => ({ default: m.JournalPage }))
+);
+const MoodPage = lazy(() => import("./pages/MoodPage").then((m) => ({ default: m.MoodPage })));
+const ResourcesPage = lazy(() =>
+  import("./pages/ResourcesPage").then((m) => ({ default: m.ResourcesPage }))
+);
+const ScreeningPage = lazy(() =>
+  import("./pages/ScreeningPage").then((m) => ({ default: m.ScreeningPage }))
+);
+const SettingsPage = lazy(() =>
+  import("./pages/SettingsPage").then((m) => ({ default: m.SettingsPage }))
+);
+
+const RouteLoading: React.FC = () => (
+  <div className="flex-1 flex items-center justify-center p-8 text-slate-400 text-sm">
+    <div className="flex items-center gap-2">
+      <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+      <span>Loading...</span>
+    </div>
+  </div>
+);
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -55,7 +74,9 @@ export const App: React.FC = () => {
                 path="/"
                 element={
                   <ProtectedRoute>
-                    <AppShell />
+                    <Suspense fallback={<RouteLoading />}>
+                      <AppShell />
+                    </Suspense>
                   </ProtectedRoute>
                 }
               >

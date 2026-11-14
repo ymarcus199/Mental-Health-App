@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from "vitest";
-import { render, screen, fireEvent, waitFor } from "@testing-library/react";
+import { render, screen, fireEvent, waitFor, act } from "@testing-library/react";
 import { BrowserRouter } from "react-router-dom";
 import { WelcomePage } from "../pages/WelcomePage";
 import { AuthProvider } from "../context/AuthContext";
@@ -76,7 +76,9 @@ describe("WelcomePage Component & Consent Gate", () => {
     expect(checkbox).toBeChecked();
 
     const guestButton = screen.getByRole("button", { name: /Continue anonymously/i });
-    fireEvent.click(guestButton);
+    await act(async () => {
+      fireEvent.click(guestButton);
+    });
 
     // Consent error should NOT appear
     expect(screen.queryByText(/Please check the consent box to continue/i)).not.toBeInTheDocument();

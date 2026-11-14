@@ -30,7 +30,8 @@ OVERPASS_MIRRORS = [
 ]
 
 USER_AGENT = "MannSaathi/1.0 (student project; contact: student-support@mannsaathi.org)"
-OVERPASS_TIMEOUT_SECONDS = 8.0
+OVERPASS_TIMEOUT_SECONDS = 3.5
+MAX_TOTAL_OVERPASS_TIME = 8.0
 CACHE_TTL_SECONDS = 600.0  # 10 minutes
 CACHE_MAX_ENTRIES = 500
 
@@ -127,6 +128,7 @@ async def _fetch_from_mirror(
     client: httpx.AsyncClient,
     mirror_url: str,
     query: str,
+    timeout: float = OVERPASS_TIMEOUT_SECONDS,
 ) -> dict[str, Any] | None:
     """Attempt a POST request to an Overpass mirror, returning JSON dict or None."""
     start_time = time.monotonic()
@@ -135,7 +137,7 @@ async def _fetch_from_mirror(
             mirror_url,
             data={"data": query},
             headers={"User-Agent": USER_AGENT},
-            timeout=OVERPASS_TIMEOUT_SECONDS,
+            timeout=httpx.Timeout(timeout, connect=min(2.0, timeout)),
         )
         duration = time.monotonic() - start_time
         if response.status_code == 200:
@@ -285,7 +287,7 @@ async def search_nearby_hospitals(
     query = build_overpass_query(lat=lat, lon=lon, radius=radius)
     raw_data: dict[str, Any] | None = None
 
-    # 2. Sequential failover across Overpass mirrors
+    # 2. Sequential failover across Overpass mirrors with strict total deadline
     manage_client = client is None
     active_client = (
         client if client is not None else httpx.AsyncClient(timeout=OVERPASS_TIMEOUT_SECONDS + 2.0)
@@ -293,7 +295,18 @@ async def search_nearby_hospitals(
 
     try:
         for mirror_url in OVERPASS_MIRRORS:
-            raw_data = await _fetch_from_mirror(active_client, mirror_url, query)
+            elapsed = time.monotonic() - total_start
+            if elapsed >= MAX_TOTAL_OVERPASS_TIME:
+                logger.warning(
+                    "Total Overpass search deadline reached (elapsed=%.2fs); skipping remaining mirrors",
+                    elapsed,
+                )
+                break
+            remaining = max(1.0, MAX_TOTAL_OVERPASS_TIME - elapsed)
+            mirror_timeout = min(OVERPASS_TIMEOUT_SECONDS, remaining)
+            raw_data = await _fetch_from_mirror(
+                active_client, mirror_url, query, timeout=mirror_timeout
+            )
             if raw_data is not None:
                 break
     finally:

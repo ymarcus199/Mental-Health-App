@@ -50,6 +50,11 @@ describe("ChatPage Component", () => {
       </BrowserRouter>
     );
 
+    // Wait for initial history fetch to settle
+    await waitFor(() => {
+      expect(screen.getByPlaceholderText(/Type your thoughts here/i)).toBeInTheDocument();
+    });
+
     const input = screen.getByPlaceholderText(/Type your thoughts here/i);
     fireEvent.change(input, { target: { value: "I have exams tomorrow and feel stressed" } });
 
@@ -57,7 +62,9 @@ describe("ChatPage Component", () => {
     fireEvent.click(sendBtn);
 
     // Verify user message appears
-    expect(screen.getByText("I have exams tomorrow and feel stressed")).toBeInTheDocument();
+    await waitFor(() => {
+      expect(screen.getByText("I have exams tomorrow and feel stressed")).toBeInTheDocument();
+    });
 
     // Verify assistant reply appears
     await waitFor(() => {
