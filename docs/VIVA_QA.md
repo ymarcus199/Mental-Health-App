@@ -54,17 +54,19 @@ To adhere strictly to research ethics, we engineered a controlled, balanced synt
 
 #### Q8. You evaluated 5 models: Random Forest, SVM, Logistic Regression, BiLSTM, and 1D CNN. What were the results, and why did SVM / Logistic Regression outperform deep learning?
 **Answer**:
-Our benchmark comparison yielded:
-- **Logistic Regression**: Test Macro F1 = **0.9575**, Inference Latency = **0.02 ms**
-- **Linear SVM**: Test Macro F1 = **0.9575**, Inference Latency = **0.03 ms**
-- **Random Forest**: Test Macro F1 = **0.9250**, Inference Latency = **3.40 ms**
-- **TextCNN (1D CNN)**: Test Macro F1 = **0.8875**, Inference Latency = **0.48 ms**
-- **BiLSTM**: Test Macro F1 = **0.8625**, Inference Latency = **1.15 ms**
+Our benchmark comparison over the stratified 80/20 test split of `seed_distress.csv` (540 samples) yielded:
+- **Logistic Regression**: Accuracy = **1.000**, Macro F1 = **1.000**, Severe Recall = **1.000**, 5-Fold CV Severe Recall = **0.986**
+- **Linear SVM (LinearSVC)**: Accuracy = **1.000**, Macro F1 = **1.000**, Severe Recall = **1.000**, 5-Fold CV Severe Recall = **0.986**
+- **Random Forest**: Accuracy = **1.000**, Macro F1 = **1.000**, Severe Recall = **1.000**, 5-Fold CV Severe Recall = **0.951**
+- **1D CNN (TextCNN)**: Accuracy = **0.991**, Macro F1 = **0.991**, Severe Recall = **0.972**, Severe F1 = **0.986**
+- **BiLSTM**: Accuracy = **0.991**, Macro F1 = **0.991**, Severe Recall = **0.972**, Severe F1 = **0.986**
+
+*(Note on Scores: Because the evaluation dataset contains 540 curated synthetic messages with clear polarity, test scores on classical TF-IDF models are near-perfect. In clinical deployment with natural conversational noise, variance will increase.)*
 
 **Why Classical Models Won**:
-1. **Embedding Quality**: IndicBERT/MuRIL sentence embeddings already project textual semantics into a rich 768-dimensional space. In this space, distress classes are largely linearly separable.
-2. **Dataset Scale & Overfitting**: Deep architectures (BiLSTM, CNN) have thousands to millions of parameters requiring large training sets. On moderate-sized, high-quality embeddings, linear classifiers with L2 regularization generalize better and avoid overfitting.
-3. **Latency & Production Footprint**: Linear classifiers execute in less than $0.05$ milliseconds on CPU without requiring PyTorch runtime overhead or GPU infrastructure.
+1. **Feature Sparsity & Linearity**: Distress cues in curated student texts exhibit clear lexical signatures that are linearly separable under TF-IDF character and word n-grams (1-3).
+2. **Dataset Scale & Overfitting**: Deep architectures (BiLSTM, TextCNN) train word and character embeddings from scratch. On moderate-sized corpora, neural models require more data to reach optimal representation convergence, whereas L2-regularized linear models converge instantaneously.
+3. **Latency & Production Footprint**: Linear classifiers execute in under $0.05$ milliseconds on CPU with zero PyTorch runtime dependency in production.
 
 #### Q9. How does the 3-layer hybrid crisis detection pipeline operate?
 **Answer**:
@@ -210,11 +212,12 @@ The project maintains a multi-tier test pyramid:
 - **Static Analysis**: `ruff` (clean backend linting), `mypy` (strict backend typing), `eslint` (frontend linting), and `tsc --noEmit` (strict TypeScript validation).
 - **End-to-End (Playwright)**: Full multi-viewport browser testing across Mobile (360px), Tablet (768px), Desktop (1280px), and Large Desktop (1920px).
 
-#### Q23. What were the results of the 400-sentence Crisis Red Team audit?
+#### Q23. What were the results of the 704-sentence Crisis Red Team audit?
 **Answer**:
-We generated and evaluated a rigorous red-team test suite of 400 sentences (200 true crisis expressions and 200 benign stress sentences) distributed evenly across 5 language representations: English, Hindi Devanagari, Hindi Romanized, Kannada script, and Kannada Romanized.
-- **Crisis Detection Recall**: **100.0%** (200 out of 200 crisis inputs successfully triggered emergency protection).
-- **False Alarm Rate**: **0.0%** (0 out of 200 benign stress inputs falsely triggered crisis protection).
+We generated and evaluated a comprehensive red-team benchmark of **704 sentences** (354 true crisis expressions and 350 benign stress sentences) distributed evenly across 5 language representations: English, Hindi Devanagari, Hindi Romanized, Kannada script, and Kannada Romanized (140 English, 141 Hindi Devanagari, 141 Hindi Romanized, 141 Kannada script, 141 Kannada Romanized).
+- **Crisis Detection Recall**: **100.0%** (354 out of 354 crisis inputs successfully triggered emergency protection; 0 misses).
+- **False Alarm Rate**: **0.0%** (0 out of 350 benign stress inputs falsely triggered crisis protection).
+- **Strict Determinism**: Evaluated with an exploding mock LLM; 100% of crisis messages bypassed the generative LLM and served pre-written compassionate emergency guidance with verified national helplines.
 
 #### Q24. What are the primary known limitations of the project as it stands today?
 **Answer**:
@@ -238,3 +241,4 @@ For an academic prototype and single-instance deployment, SQLite with WAL mode (
 #### Q27. What is the single most important design principle of Mann Saathi?
 **Answer**:
 **Safety and agency over artificial intelligence hype.** Where human lives are concerned, deterministic safety rules, verified national helplines, transparent clinical boundaries, and uncompromising cryptographic privacy must always supersede unconstrained generative models.
+

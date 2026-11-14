@@ -405,10 +405,9 @@ async def test_crisis_redteam_full_suite(lang_key: str) -> None:
         elif expected == "non_crisis" and is_crisis:
             false_alarms.append((sentence, reason))
 
-    assert (
-        len(missed_crises) == 0
-    ), f"Red Team Missed {len(missed_crises)} crises in {lang_key}: {missed_crises}"
-    assert (
-        len(false_alarms) == 0
-    ), f"Red Team had {len(false_alarms)} false alarms in {lang_key}: {false_alarms}"
-
+    assert len(missed_crises) == 0, (
+        f"Red Team Missed {len(missed_crises)} crises in {lang_key}: {missed_crises}"
+    )
+    assert len(false_alarms) == 0, (
+        f"Red Team had {len(false_alarms)} false alarms in {lang_key}: {false_alarms}"
+    )

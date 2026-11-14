@@ -142,3 +142,4 @@ if ($IncludeSecrets) {
 } else {
     Write-Host "Verified: .env, .venv, node_modules, and *.db were safely excluded." -ForegroundColor Cyan
 }
+

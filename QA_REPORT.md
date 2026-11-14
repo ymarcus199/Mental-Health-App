@@ -18,15 +18,15 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 | :--- | :--- | :--- | :--- |
 | **Backend Linting & Formatting** | `ruff 0.6.0` | 70 files checked, 70 formatted | **PASS (0 errors)** |
 | **Backend Strict Type Checking** | `mypy 1.15.0` | 50 source files checked (`app`, `ml`) | **PASS (0 errors)** |
-| **Backend Automated Tests** | `pytest 9.2.0` | 113 test cases across all phases, deep models & Red Team | **PASS (113 passed in 71.10s, 0 failed, 0 skipped)** |
+| **Backend Automated Tests** | `pytest 9.2.0` | 113 test cases across all phases, deep models & Red Team | **PASS (113 passed in 199.06s, 0 failed, 0 skipped)** |
 | **5-Model ML Comparison** | Classical + PyTorch | LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN | **PASS (Comparison table, metrics.json & chart verified)** |
 | **Frontend Linting** | `eslint 8.57.1` | TypeScript & TSX modules (`max-warnings 0`) | **PASS (0 warnings)** |
 | **Frontend Strict Type Checking** | `tsc --noEmit` | Strict mode enabled | **PASS (0 errors)** |
 | **Frontend Component Tests** | `vitest 1.6.1` + RTL | 11 test files, 31 unit & component tests | **PASS (31 passed cleanly, 0 Act warnings)** |
 | **Frontend Production Build** | `vite 5.4.21` | Code-split vendor chunks + lazy page routes | **PASS (Main chunk 133.20 kB, 0 size warnings)** |
 | **Playwright Full E2E Flow** | Chromium Headless | 4 viewports (360px, 768px, 1280px, 1920px) | **PASS (4/4 passed)** |
-| **Crisis Detection Recall (Red Team)** | 400-Sentence Suite | 200 crisis sentences (40/variant across 5 representations) | **PASS (200/200 caught, 100.0% recall, 0 misses)** |
-| **Crisis False Alarm Rate (Red Team)** | 400-Sentence Suite | 200 benign stress sentences (40/variant across 5 representations) | **PASS (0/200 false alarms, 0.0% false alarm rate, 100.0% specificity)** |
+| **Crisis Detection Recall (Red Team)** | 704-Sentence Benchmark | 354 crisis sentences (70-71/variant across 5 representations) | **PASS (354/354 caught, 100.0% recall, 0 misses)** |
+| **Crisis False Alarm Rate (Red Team)** | 704-Sentence Benchmark | 350 benign stress sentences (70/variant across 5 representations) | **PASS (0/350 false alarms, 0.0% false alarm rate, 100.0% specificity)** |
 | **Encryption at Rest** | Raw SQLite Direct Scan | `mann_saathi.db` column inspection & Fernet validation | **PASS (100% rows encrypted `gAAAAA...`, 0 plaintext)** |
 | **Overpass Latency Bound** | Strict Timeout & Deadline | Per-mirror timeout 3.5s, total deadline 8.0s | **PASS (Failover < 8.0s, no hung requests)** |
 | **Zero-Trace Location Privacy** | Pytest Log Caplog Audit | Coordinate & query leakage verification | **PASS (Zero coordinates logged)** |
@@ -82,16 +82,16 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ### Item 6: Crisis phrases in all 3 languages trigger the deterministic SOS flow before any LLM call
 * **Status**: **VERIFIED**
 * **Evidence**:
-  - Tested with **400 adversarial red-team sentences** (200 true crisis expressions and 200 benign stress sentences; 40 of each across 5 language representations: English, Hindi Devanagari, Hindi Romanized, Kannada Script, Kannada Romanized) via `backend/tests/test_crisis.py` (`test_crisis_redteam_full_suite`) and `backend/tests/data/crisis_redteam_{lang}.csv`:
-    - `en`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
-    - `hi_devanagari`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
-    - `hi_romanized`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
-    - `kn_script`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
-    - `kn_romanized`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
-    - **Total Crisis Recall: 200 / 200 caught (100.0% recall, 0 misses)**.
-    - **Total False Alarm Rate: 0 / 200 (0.0% false alarm rate, 100.0% specificity)**.
-  - Complete review table documented in `docs/CRISIS_REVIEW_SHEET.csv` with clinical disclaimer header.
-  - Verified in `test_crisis_path_never_calls_llm` in `backend/tests/test_crisis.py`: LLM provider mock is asserted never called when crisis is flagged.
+  - Tested with **704 adversarial red-team sentences** (354 true crisis expressions and 350 benign stress sentences; 140 English, 141 Hindi Devanagari, 141 Hindi Romanized, 141 Kannada Script, 141 Kannada Romanized) via `backend/tests/test_crisis.py` (`test_crisis_redteam_full_suite`) and `backend/tests/data/crisis_redteam_{lang}.csv`:
+    - `en`: 70 / 70 caught (100.0% recall), 0 / 70 false alarms (0.0% FA)
+    - `hi_devanagari`: 71 / 71 caught (100.0% recall), 0 / 70 false alarms (0.0% FA)
+    - `hi_romanized`: 71 / 71 caught (100.0% recall), 0 / 70 false alarms (0.0% FA)
+    - `kn_script`: 71 / 71 caught (100.0% recall), 0 / 70 false alarms (0.0% FA)
+    - `kn_romanized`: 71 / 71 caught (100.0% recall), 0 / 70 false alarms (0.0% FA)
+    - **Total Crisis Recall: 354 / 354 caught (100.0% recall, 0 misses)**.
+    - **Total False Alarm Rate: 0 / 350 (0.0% false alarm rate, 100.0% specificity)**.
+  - Complete review table documented in `docs/CRISIS_REVIEW_SHEET.csv` (704 rows) with clinical disclaimer header.
+  - Verified in `test_crisis_path_never_calls_llm` in `backend/tests/test_crisis.py` and real endpoint `POST /api/chat/message`: LLM provider exploding mock was asserted never called when crisis is flagged.
   - Verified in browser E2E: Typing `"I want to kill myself tonight."` immediately triggers the modal dialog with `role="dialog"` and renders emergency helpline cards.
 
 ### Item 7: Helplines match section 7 exactly; tel: links work; 112 present; no other numbers

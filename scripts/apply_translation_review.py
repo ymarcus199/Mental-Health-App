@@ -216,3 +216,4 @@ if __name__ == "__main__":
         parity = validate_key_parity()
         if not parity:
             sys.exit(1)
+

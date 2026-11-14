@@ -257,7 +257,9 @@ def evaluate_classical_model(
 
     train_acc = float(accuracy_score(y_train, train_preds))
     train_macro_f1 = float(f1_score(y_train, train_preds, average="macro", zero_division=0))
-    train_sev_recall = float(recall_score(y_train, train_preds, labels=["severe"], average=None, zero_division=0)[0])
+    train_sev_recall = float(
+        recall_score(y_train, train_preds, labels=["severe"], average=None, zero_division=0)[0]
+    )
 
     test_acc = float(accuracy_score(y_test, test_preds))
     test_macro_prec = float(precision_score(y_test, test_preds, average="macro", zero_division=0))
@@ -344,7 +346,9 @@ def train_and_eval_deep_model(
         y_train_indices = y_train_tensor.numpy()
 
         train_acc = float(accuracy_score(y_train_indices, train_pred_indices))
-        train_macro_f1 = float(f1_score(y_train_indices, train_pred_indices, average="macro", zero_division=0))
+        train_macro_f1 = float(
+            f1_score(y_train_indices, train_pred_indices, average="macro", zero_division=0)
+        )
         train_sev_idx = LABEL_TO_IDX["severe"]
         train_sev_recall = float(
             recall_score(
@@ -436,25 +440,29 @@ def generate_markdown_table(results: list[dict[str, Any]]) -> str:
             f"{r['train_macro_f1']:.3f} ({gap}) | {cv_sev} |"
         )
 
-    lines.extend([
-        "",
-        "### Per-Class Recall Breakdown",
-        "",
-        "| Model | Low Distress Recall | Moderate Distress Recall | Severe Distress Recall |",
-        "| :--- | :---: | :---: | :---: |",
-    ])
+    lines.extend(
+        [
+            "",
+            "### Per-Class Recall Breakdown",
+            "",
+            "| Model | Low Distress Recall | Moderate Distress Recall | Severe Distress Recall |",
+            "| :--- | :---: | :---: | :---: |",
+        ]
+    )
     for r in results:
         pcm = r["per_class_metrics"]
         lines.append(
             f"| **{r['model_name']}** | {pcm['low']['recall']:.3f} | {pcm['moderate']['recall']:.3f} | **{pcm['severe']['recall']:.3f}** |"
         )
 
-    lines.extend([
-        "",
-        "### Model Selection & Safety Policy",
-        "- **Primary Selection Metric**: Recall on the `severe` distress class (minimizing false negatives in student crises).",
-        "- **Deployment Decision**: The live web application continues using the validated baseline (`LogisticRegression` / rule-based fallback). Deep models (`BiLSTM` and `TextCNN`) are preserved as audited research benchmarks and require explicit approval before live swap.",
-    ])
+    lines.extend(
+        [
+            "",
+            "### Model Selection & Safety Policy",
+            "- **Primary Selection Metric**: Recall on the `severe` distress class (minimizing false negatives in student crises).",
+            "- **Deployment Decision**: The live web application continues using the validated baseline (`LogisticRegression` / rule-based fallback). Deep models (`BiLSTM` and `TextCNN`) are preserved as audited research benchmarks and require explicit approval before live swap.",
+        ]
+    )
     return "\n".join(lines)
 
 
@@ -475,7 +483,11 @@ def plot_comparison_chart(results: list[dict[str, Any]], output_path: Path) -> N
     rects3 = ax.bar(x + width, severe_recalls, width, label="Severe Recall (%)", color="#ef4444")
 
     ax.set_ylabel("Score (%)", fontsize=12)
-    ax.set_title("Distress Classifier Comparison: Classical ML vs Deep Learning", fontsize=14, fontweight="bold")
+    ax.set_title(
+        "Distress Classifier Comparison: Classical ML vs Deep Learning",
+        fontsize=14,
+        fontweight="bold",
+    )
     ax.set_xticks(x)
     ax.set_xticklabels(model_names, rotation=15, ha="right", fontsize=10)
     ax.set_ylim(80, 105)
@@ -672,7 +684,9 @@ def main() -> None:
     print("\n" + "=" * 80)
     print("5-MODEL DISTRESS CLASSIFICATION COMPARISON SUMMARY")
     print("=" * 80)
-    print(f"{'Model':<22} | {'Accuracy':<8} | {'Macro F1':<8} | {'Sev Recall':<10} | {'Sev Prec':<8} | {'Sev F1':<8} | {'Train F1':<8}")
+    print(
+        f"{'Model':<22} | {'Accuracy':<8} | {'Macro F1':<8} | {'Sev Recall':<10} | {'Sev Prec':<8} | {'Sev F1':<8} | {'Train F1':<8}"
+    )
     print("-" * 80)
     for r in all_results:
         print(

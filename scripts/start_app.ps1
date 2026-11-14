@@ -88,3 +88,4 @@ if ($healthy) {
     Write-Host "[ERROR] Backend timed out during startup. Check backend logs." -ForegroundColor Red
     exit 1
 }
+

@@ -97,16 +97,18 @@ This document outlines the complete 14-slide presentation deck for academic defe
 ---
 
 ### Slide 7: Deterministic Crisis Shield & Red Team Audit
-- **Headline**: 400-Sentence Adversarial Red Team Evaluation
-- **Evaluation Dataset**: 400 test cases (200 crisis + 200 non-crisis) spanning 5 language representations:
+- **Headline**: 704-Sentence Adversarial Red Team Evaluation
+- **Evaluation Dataset**: 704 test cases (354 crisis + 350 non-crisis) spanning 5 language representations:
   - English (`en`), Hindi Devanagari (`hi_dev`), Hindi Romanized (`hi_rom`), Kannada Script (`kn_script`), Kannada Romanized (`kn_rom`).
 - **Audit Metrics**:
-  - **Crisis Detection Recall**: **100.0%** (200 / 200 crisis inputs intercepted)
-  - **False Alarm Rate**: **0.0%** (0 / 200 benign stress sentences falsely triggered)
+  - **Crisis Detection Recall**: **100.0%** (354 / 354 crisis inputs intercepted; 0 misses)
+  - **False Alarm Rate**: **0.0%** (0 / 350 benign stress sentences falsely triggered)
 - **Authorized Helpline Directory (Strictly Enforced)**:
   - **Tele-MANAS**: `14416` / `1-800-891-4416` (24/7 National)
   - **KIRAN**: `1800-599-0019` (Govt. of India)
   - **NIMHANS**: `080-46110007` (National Institute)
+  - **iCall**: `9152987821` (TISS)
+  - **Vandrevala Foundation**: `9999 666 555` (24/7 Free Counseling)
   - **Emergency**: `112`
 
 ---
@@ -160,7 +162,7 @@ This document outlines the complete 14-slide presentation deck for academic defe
 ### Slide 12: Independent QA & Test Verification
 - **Headline**: Comprehensive Automated Verification
 - **Test Results**:
-  - **Backend Pytest**: **113 / 113 Passed** (including 21 crisis tests and 400 red-team sentences).
+  - **Backend Pytest**: **113 / 113 Passed** (including 21 crisis tests and 704 red-team benchmark sentences).
   - **Frontend Vitest**: **31 / 31 Passed** across 11 test suites.
   - **E2E Playwright**: **100% Passed across 4 Viewports** (Mobile 360px, Tablet 768px, Desktop 1280px, Large Desktop 1920px).
   - **Static Linters**: `ruff` (Clean), `mypy` (Clean, 50 files), `eslint` (0 errors), `tsc` (0 errors).
@@ -190,3 +192,4 @@ This document outlines the complete 14-slide presentation deck for academic defe
   - Web Application: `http://127.0.0.1:5173`
   - OpenAPI Specification: `http://127.0.0.1:8000/docs`
 - **Thank you! We welcome questions from the evaluation committee.**
+

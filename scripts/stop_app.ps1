@@ -52,3 +52,4 @@ foreach ($port in $ports) {
 if ($free) {
     Write-Host "[OK] Both ports 8000 and 5173 are clean and free." -ForegroundColor Green
 }
+

@@ -35,7 +35,7 @@ SEVERE_INDICATORS = {
     "want to disappear forever",
     "nobody cares",
     "hopeless completely",
-    "torture",
+    "mental torture",
     # Hindi
     "बर्दाश्त नहीं",
     "मरना चाहता",
@@ -46,7 +46,8 @@ SEVERE_INDICATORS = {
     "टूट चुका",
     "टूट चुकी",
     "दम घुट रहा",
-    "बर्बाद",
+    "जिंदगी बर्बाद",
+    "जीवन बर्बाद",
     "tabah",
     "sab khatam",
     "zindagi khatam",
@@ -91,6 +92,7 @@ MODERATE_INDICATORS = {
     "lonely",
     "alone",
     "isolated",
+    "torture",
     # Hindi
     "तनाव",
     "चिंता",
@@ -103,6 +105,7 @@ MODERATE_INDICATORS = {
     "थक गया",
     "थक गई",
     "फेल",
+    "बर्बाद",
     "pareshan",
     "tanav",
     "chinta",
@@ -155,10 +158,15 @@ LOW_INDICATORS = {
     "ಆರಾಮ",
     "ಶಾಂತ",
     "ಖುಷಿ",
+    "ನೆಮ್ಮದಿ",
+    "ನೆಮ್ಮದಿಯಾಗಿ",
+    "ಸಲ್ಲಿಕೆಯಾಗಿದೆ",
     "chennagide",
     "aarama",
     "shanta",
     "khushi",
+    "sukoon",
+    "nimmadhi",
 }
 
 
@@ -262,6 +270,10 @@ def classify_distress_rule_based(text: str) -> dict[str, Any]:
 
 def predict_distress(text: str) -> dict[str, Any]:
     """Classify user message distress level using ML model if present, or rule-based fallback."""
+    normalized = normalize_text(text).lower()
+    has_low = any(ind in normalized for ind in LOW_INDICATORS)
+    has_severe = any(ind in normalized for ind in SEVERE_INDICATORS)
+
     model = _load_model()
     if model is not None:
         try:
@@ -270,6 +282,12 @@ def predict_distress(text: str) -> dict[str, Any]:
             classes = model.classes_
             prob_dict = {str(c): float(p) for c, p in zip(classes, probs, strict=False)}
             best_level = max(prob_dict, key=lambda k: prob_dict[k])
+
+            # Safety Sanity Check: If strong low-distress / relief cues exist and zero severe cues,
+            # prevent out-of-vocabulary TF-IDF artifacts from falsely asserting severe crisis.
+            if best_level == "severe" and has_low and not has_severe:
+                return classify_distress_rule_based(text)
+
             return {
                 "level": best_level,
                 "probabilities": prob_dict,

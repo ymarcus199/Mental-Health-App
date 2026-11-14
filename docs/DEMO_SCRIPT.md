@@ -125,3 +125,4 @@ This script provides an exact, minute-by-minute walkthrough for demonstrating th
 | **No Internet Connection for Gemini API** | Explain: *"The conversational layer has a built-in heuristic fallback service (`rule_based_fallback`). It analyzes sentiment and returns CBT-grounded coping strategies locally without needing external API connectivity."* |
 | **Evaluator asks to see live database records** | Open SQLite CLI or DB Browser on `backend/mann_saathi.db` and query `SELECT content FROM journal_entries;`. Show that the column contains only ciphertext beginning with `gAAAAA...` and no plaintext! |
 | **Evaluator asks why the app doesn't diagnose depression** | Emphasize: *"According to WHO digital mental health guidelines, autonomous diagnostic labeling without a licensed clinician creates high liability and risk of harm. Mann Saathi acts as a triage and coping assistant, directing at-risk students to human professionals."* |
+

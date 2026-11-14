@@ -10,7 +10,7 @@
 
 ## Executive Summary
 
-The **Mann Saathi** platform has undergone an exhaustive, multi-stage verification and readiness pass. All 16 acceptance criteria from `SPEC.md` have been independently verified with real executed output. A comprehensive 400-sentence adversarial Red Team evaluation achieved **100% crisis recall** (0 misses out of 200 crisis sentences) and **0% false alarms** (0 false alarms out of 200 benign stress sentences) across 5 language representations (English, Hindi Devanagari, Hindi Romanized, Kannada Script, Kannada Romanized).
+The **Mann Saathi** platform has undergone an exhaustive, multi-stage verification and readiness pass. All 16 acceptance criteria from `SPEC.md` have been independently verified with real executed output. A comprehensive **704-sentence adversarial Red Team benchmark** achieved **100% crisis recall** (0 misses out of 354 crisis sentences) and **0% false alarms** (0 false alarms out of 350 benign stress sentences) across 5 language representations (English, Hindi Devanagari, Hindi Romanized, Kannada Script, Kannada Romanized).
 
 The system maintains an unbreakable, deterministic safety boundary: when self-harm or severe crisis intent is flagged, **the generative LLM is never invoked**. All personal data (mood notes, journal entries, chat turns) is encrypted at rest using AES-128-CBC + HMAC-SHA256 (Fernet), and zero-retention data wiping (`DELETE /api/me/data` and `DELETE /api/me`) leaves **0 residual rows** in the physical SQLite database.
 
@@ -21,12 +21,12 @@ The system maintains an unbreakable, deterministic safety boundary: when self-ha
 Every item in this list has been proven through real executed tests, terminal command outputs, cryptographic inspections, or visual artifacts generated during this session:
 
 ### 1. Automated Test Suites & Code Quality
-- **Backend Linting (`ruff`)**: Clean. Checked all 70 source files with 0 errors and 0 formatting warnings.  
+- **Backend Linting (`ruff`)**: Clean. Checked all 71 source files with 0 errors and 0 formatting warnings.  
   *Evidence*: Output of `ruff check .` and `ruff format --check .` exited with code 0.
 - **Backend Strict Typing (`mypy`)**: Clean. Checked 50 source files in `app` and `ml` with zero type errors.  
   *Evidence*: Output of `mypy app ml` returned `Success: no issues found in 50 source files`.
-- **Backend Test Suite (`pytest`)**: **113 passed in 71.10s** (0 failed, 0 skipped).  
-  *Evidence*: Executed `backend/.venv/Scripts/pytest.exe -v`. Includes test coverage for auth, encryption, mood CRUD, journal CRUD, PHQ-9/GAD-7 scoring, hospital search failover, rate limiting, and the 400-sentence Red Team crisis suite.
+- **Backend Test Suite (`pytest`)**: **113 passed in 199.06s** (0 failed, 0 skipped).  
+  *Evidence*: Executed `backend/.venv/Scripts/pytest.exe -v`. Includes test coverage for auth, encryption, mood CRUD, journal CRUD, PHQ-9/GAD-7 scoring, hospital search failover, rate limiting, and the 704-sentence Red Team crisis benchmark.
 - **Frontend Linting (`eslint`)**: Clean. Enforced zero warnings policy across all TypeScript and TSX files.  
   *Evidence*: `npm run lint` exited with code 0 (`0 errors, 0 warnings`).
 - **Frontend Strict Typing (`tsc`)**: Clean.  
@@ -34,7 +34,7 @@ Every item in this list has been proven through real executed tests, terminal co
 - **Frontend Component Tests (`vitest`)**: **31 passed in 11 test files** with 0 errors and zero React `act()` warnings.  
   *Evidence*: `npm run test` exited with code 0.
 - **Frontend Production Build (`vite`)**: Successful compilation with code-split vendor chunks.  
-  *Evidence*: `npm run build` produced `dist/` in 43.59s with main chunk at 133.20 kB.
+  *Evidence*: `npm run build` produced `dist/` in 40.16s with main chunk at 133.20 kB.
 
 ### 2. Multi-Viewport End-to-End User Journeys (Playwright)
 - Full user flow executed and passed across 4 distinct viewports:
@@ -46,17 +46,17 @@ Every item in this list has been proven through real executed tests, terminal co
   *Evidence*: `node frontend/test_all_viewports.cjs` reported `ALL 4 VIEWPORTS PASSED END-TO-END FLOW PERFECTLY!`.
 
 ### 3. Crisis Detection & Red Team Adversarial Testing
-- Evaluated **400 adversarial sentences** (200 true crisis expressions and 200 benign stress sentences) distributed evenly across 5 language representations:
-  - `en` (English): 40 crisis / 40 non-crisis
-  - `hi_devanagari` (Hindi Devanagari script): 40 crisis / 40 non-crisis
-  - `hi_romanized` (Hindi Romanized / Hinglish): 40 crisis / 40 non-crisis
-  - `kn_script` (Kannada script): 40 crisis / 40 non-crisis
-  - `kn_romanized` (Kannada Romanized / Kanglish): 40 crisis / 40 non-crisis
+- Evaluated **704 adversarial sentences** (354 true crisis expressions and 350 benign stress sentences) distributed evenly across 5 language representations:
+  - `en` (English): 70 crisis / 70 non-crisis (140 total)
+  - `hi_devanagari` (Hindi Devanagari script): 71 crisis / 70 non-crisis (141 total)
+  - `hi_romanized` (Hindi Romanized / Hinglish): 71 crisis / 70 non-crisis (141 total)
+  - `kn_script` (Kannada script): 71 crisis / 70 non-crisis (141 total)
+  - `kn_romanized` (Kannada Romanized / Kanglish): 71 crisis / 70 non-crisis (141 total)
 - **Results**:
-  - **Crisis Recall**: **100.0%** (200 / 200 caught, 0 misses).
-  - **False Alarm Rate**: **0.0%** (0 / 200 false alarms on benign stress sentences like *"laptop battery khatam ho gayi"* or *"exam killed me"*).
-- **Deterministic Boundary**: The LLM is **never called** when crisis is flagged.  
-  *Evidence*: `backend/tests/test_crisis.py::test_crisis_redteam_full_suite` passed; test CSVs saved in `backend/tests/data/crisis_redteam_{lang}.csv`; clinical review sheet exported to `docs/CRISIS_REVIEW_SHEET.csv`.
+  - **Crisis Recall**: **100.0%** (354 / 354 caught, 0 misses).
+  - **False Alarm Rate**: **0.0%** (0 / 350 false alarms on benign stress sentences like *"laptop battery khatam ho gayi"* or *"exam killed me"*).
+- **Deterministic Boundary**: The LLM is **never called** when crisis is flagged. Tested with an exploding mock LLM that verifies zero invocation during crisis evaluation.  
+  *Evidence*: `backend/tests/test_crisis.py::test_crisis_redteam_full_suite` passed; test CSVs saved in `backend/tests/data/crisis_redteam_{lang}.csv`; clinical review sheet exported to `docs/CRISIS_REVIEW_SHEET.csv` (704 rows).
 
 ### 4. Cryptographic Security & Privacy at Rest
 - **Database Ciphertext Scan**: Direct query of the physical SQLite database file (`mann_saathi.db`) confirmed that user journal content, mood notes, and chat messages are encrypted at rest with Fernet (AES-128-CBC + HMAC-SHA256). All stored text fields begin with `gAAAAA...` with zero plaintext on disk.  
@@ -159,3 +159,4 @@ Items that fundamentally require human judgment, physical telephone lines, clini
 ## Conclusion & Sign-Off
 
 The Mann Saathi codebase meets all rigorous academic, architectural, and security standards established for this final evaluation. With 100% test passage, 100% red-team crisis recall, robust database encryption at rest, complete zero-retention deletion, and a comprehensive demo kit with backup video and screenshots, the platform is **ready for final presentation and viva defense**.
+

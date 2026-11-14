@@ -41,3 +41,4 @@ Captured on standard 360px mobile width to verify mobile ergonomics, bottom navi
 - **Resolution**: 1280×720 HD
 - **Content**: Complete, automated end-to-end user journey recorded using Playwright: Welcome $\rightarrow$ Language Switching $\rightarrow$ Companion Chat $\rightarrow$ Mood Tracking $\rightarrow$ Emergency SOS $\rightarrow$ Hospital Search $\rightarrow$ Settings.
 - **Purpose**: Offline presentation backup in case of projector, network, or live server disruptions during grading or evaluation.
+

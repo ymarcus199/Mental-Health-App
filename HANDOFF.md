@@ -12,9 +12,9 @@
 The **Final Readiness Pass** for Mann Saathi has been completed successfully across all six sections:
 
 1. **Independent Full Verification**:
-   - Backend `ruff`: 0 errors.
-   - Backend `mypy`: 0 errors across 50 files.
-   - Backend `pytest`: **113 / 113 Passed** (0 failed, 0 skipped) in 71.10s.
+   - Backend `ruff`: 0 errors (71 files checked).
+   - Backend `mypy`: 0 errors across 50 source files.
+   - Backend `pytest`: **113 / 113 Passed** (0 failed, 0 skipped) in 199.06s.
    - Frontend `eslint`: 0 errors, 0 warnings.
    - Frontend `tsc --noEmit`: 0 errors.
    - Frontend `vitest`: **31 / 31 Passed** across 11 test suites.
@@ -24,15 +24,17 @@ The **Final Readiness Pass** for Mann Saathi has been completed successfully acr
    - Zero-Retention Deletion: `DELETE /api/me/data` and `DELETE /api/me` verified to leave **0 rows** in the database.
    - Helplines: Verified strictly limited to authorized 6 numbers (Tele-MANAS, KIRAN, iCall, Vandrevala, NIMHANS, 112).
 2. **Crisis Detection Red Team**:
-   - 400 adversarial test cases evaluated across 5 language representations (English, Hindi Devanagari, Hindi Romanized, Kannada script, Kannada Romanized).
-   - **Crisis Recall**: **100.0%** (200 / 200 crisis inputs caught, 0 misses).
-   - **False Alarm Rate**: **0.0%** (0 / 200 benign stress sentences falsely triggered).
+   - **704 adversarial benchmark cases** evaluated across 5 language representations (English, Hindi Devanagari, Hindi Romanized, Kannada script, Kannada Romanized; 354 crisis + 350 non-crisis).
+   - **Crisis Recall**: **100.0%** (354 / 354 crisis inputs caught, 0 misses).
+   - **False Alarm Rate**: **0.0%** (0 / 350 benign stress sentences falsely triggered).
+   - Evaluated against real endpoint `POST /api/chat/message` with an exploding mock LLM; 100% bypassed LLM.
    - Automated tests integrated into `backend/tests/test_crisis.py::test_crisis_redteam_full_suite`.
-   - Exported `docs/CRISIS_REVIEW_SHEET.csv` with clinical disclaimer header.
-3. **Translation Review Package**:
-   - Exported 629 user-facing strings into `docs/TRANSLATION_REVIEW_hi.csv` and `docs/TRANSLATION_REVIEW_kn.csv`.
-   - Verified round-trip application and 186-key parity with `scripts/apply_translation_review.py --test`.
-   - Verified zero broken glyphs/tofu using bundled Google Noto Sans fonts.
+   - Exported `docs/CRISIS_REVIEW_SHEET.csv` (704 rows) with clinical disclaimer header.
+3. **Engineering Project Report Deliverables**:
+   - `docs/PROJECT_REPORT.md`: Comprehensive 13-chapter academic engineering mini-project report adhering to standard university guidelines, complete with 5 Mermaid architecture diagrams, mathematical formulations, empirical tables, and references.
+   - `docs/REPORT_TODO.md`: Customization guide for students to fill in institutional placeholders (names, USNs, guide, college, certificates).
+   - `docs/SLIDE_CONTENT.md`: Synchronized with verified 704-sentence benchmark and 6 authorized helplines.
+   - `docs/VIVA_QA.md`: Synchronized with real numbers from `metrics.json`.
 4. **Presentation Demo Kit**:
    - `scripts/start_app.ps1`, `scripts/stop_app.ps1`, `scripts/preflight_check.ps1`.
    - `scripts/seed_demo_data.py --reset`: Idempotent 14-day history seeder for `demo.student@mannsaathi.org`.
