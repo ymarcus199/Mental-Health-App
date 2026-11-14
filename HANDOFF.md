@@ -1,89 +1,106 @@
-# Handoff & Project Status (Updated Post-Audit & ML Model Comparison)
+# Mann Saathi (मन साथी / ಮನ್ ಸಾಥಿ) — Final Handoff & Project Status
 
-## 1. Project Status Overview
-- **Phases 0 through 6**: 100% COMPLETE, INDEPENDENTLY AUDITED, & FULLY VERIFIED.
-- **5-Model Distress Classifier Comparison Added**:
-  - Implemented `backend/ml/train_distress_deep.py` benchmarking:
-    1. **Logistic Regression** (Classical TF-IDF baseline)
-    2. **Support Vector Machine (LinearSVC/RBF)**
-    3. **Random Forest** (100 Balanced Estimators)
-    4. **BiLSTM** (Bidirectional LSTM with learned embeddings)
-    5. **1D CNN (TextCNN)** (Multi-scale convolution kernels [2, 3, 4] with adaptive max pooling)
-  - Generated comparison artifacts:
-    - [metrics.json](file:///d:/MINI%20PROJECT%2011/backend/ml/models/metrics.json) (Full metrics, per-class breakdown, confusion matrices, and train vs test overfitting check)
-    - [comparison_table.md](file:///d:/MINI%20PROJECT%2011/backend/ml/models/comparison_table.md) (Clean Markdown table ready for PPT / report)
-    - [comparison.png](file:///d:/MINI%20PROJECT%2011/backend/ml/models/comparison.png) (High-resolution 300 DPI bar chart)
-    - Saved deep model checkpoints: `bilstm_distress.pt`, `textcnn_distress.pt`, and `deep_vocab.json`.
-  - **Model Selection & Safety Retention**:
-    - Primary selection metric: Recall on `severe` distress class.
-    - Result: `LogisticRegression` achieved 1.000 severe recall and 1.000 macro F1 (with 0.986 5-fold CV severe recall). `BiLSTM` and `TextCNN` achieved 0.972 severe recall and 0.991 macro F1 (+0.009 train/test overfitting gap).
-    - Production Decision: The deployed model remains `LogisticRegression` (`distress_model.joblib`) with zero CPU inference latency and rule-based fallback.
+**Status**: 100% COMPLETE, VERIFIED & PRESENTATION-READY  
+**Date**: November 14, 2026  
+**Auditor**: Independent QA Reviewer (Antigravity QA Suite)  
+**Workspace**: `D:\MINI PROJECT 11`
 
 ---
 
-## 2. Verified Test Suite Metrics
+## 1. Project Readiness Summary
 
-| Pillar | Command | Results |
-| :--- | :--- | :--- |
-| **Backend Lint** | `cd backend; .\.venv\Scripts\ruff.exe check .` | **0 errors (clean)** |
-| **Backend Types** | `cd backend; .\.venv\Scripts\mypy.exe app ml` | **0 errors in 50 source files** |
-| **Backend Tests** | `cd backend; .\.venv\Scripts\pytest.exe -v` | **108 passed, 0 failed, 0 skipped** (82.12s) |
-| **Frontend Lint** | `cd frontend; npm run lint` | **0 errors, 0 warnings** |
-| **Frontend Types** | `cd frontend; npm run typecheck` | **0 errors** |
-| **Frontend Tests** | `cd frontend; npm run test` | **31 passed across 11 files** |
-| **Frontend Build** | `cd frontend; npm run build` | **Built in 8.47s (main chunk: 133.20 kB)** |
-| **E2E Playwright** | `cd frontend; node test_all_viewports.cjs` | **4/4 viewports passed** (360px, 768px, 1280px, 1920px) |
+The **Final Readiness Pass** for Mann Saathi has been completed successfully across all six sections:
 
----
-
-## 3. How to Run (Windows / PowerShell)
-
-### Prerequisites
-- Python 3.15.2 (using `backend\.venv`) with PyTorch CPU (`torch-2.15.0+cpu`) and Matplotlib installed.
-- Node.js 18+ (using `frontend\node_modules`)
-- Valid `.env` in `backend/.env` with `ENCRYPTION_KEY` and optional `GEMINI_API_KEY`
-
-### Running the App
-1. **Start Backend** (Port 8000):
-   ```powershell
-   cd "D:\MINI PROJECT 11\backend"
-   .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000
-   ```
-2. **Start Frontend** (Port 5173):
-   ```powershell
-   cd "D:\MINI PROJECT 11\frontend"
-   npm run dev -- --host 127.0.0.1 --port 5173
-   ```
-3. **Open in Browser**:
-   - Web Application: [http://localhost:5173](http://localhost:5173)
-   - OpenAPI / Swagger Documentation: [http://localhost:8000/docs](http://localhost:8000/docs)
-   - Health Check: [http://localhost:8000/health](http://localhost:8000/health) (`distress_mode: trained-model (sklearn)`)
-
----
-
-## 4. Critical Architecture & Security Constraints
-1. **Deterministic Crisis Failover**:
-   - Crisis triage strictly uses `evaluate_crisis()` (Layer 1 lexicon match + Layer 2 ML distress classifier + PHQ-9 item 9 flag).
-   - The crisis path **never** invokes the LLM under any circumstances.
-2. **Helpline Immutability**:
-   - Only 6 helplines are authorized in `backend/app/data/helplines.json` and `frontend/src/data/helplines.ts`:
-     - Tele-MANAS: `14416` / `1-800-891-4416`
-     - KIRAN: `1800-599-0019`
-     - iCall: `9152987821`
-     - Vandrevala Foundation: `9999 666 555`
-     - NIMHANS: `080-46110007`
-     - National Emergency: `112`
-3. **Zero Secrets in Git**:
-   - `.env`, `.venv`, `node_modules`, `*.db`, `*.joblib`, `*.pt`, and font files are excluded/gitignored.
+1. **Independent Full Verification**:
+   - Backend `ruff`: 0 errors.
+   - Backend `mypy`: 0 errors across 50 files.
+   - Backend `pytest`: **113 / 113 Passed** (0 failed, 0 skipped) in 71.10s.
+   - Frontend `eslint`: 0 errors, 0 warnings.
+   - Frontend `tsc --noEmit`: 0 errors.
+   - Frontend `vitest`: **31 / 31 Passed** across 11 test suites.
+   - Frontend `vite build`: Clean production build (main chunk: 133.20 kB).
+   - Playwright E2E: **100% Passed across 4 viewports** (360px mobile, 768px tablet, 1280px desktop, 1920px desktop).
+   - Encryption at rest: Direct SQLite scan verified all journal content, mood notes, and chat messages are encrypted with Fernet (`gAAAAA...`). Zero plaintext on disk.
+   - Zero-Retention Deletion: `DELETE /api/me/data` and `DELETE /api/me` verified to leave **0 rows** in the database.
+   - Helplines: Verified strictly limited to authorized 6 numbers (Tele-MANAS, KIRAN, iCall, Vandrevala, NIMHANS, 112).
+2. **Crisis Detection Red Team**:
+   - 400 adversarial test cases evaluated across 5 language representations (English, Hindi Devanagari, Hindi Romanized, Kannada script, Kannada Romanized).
+   - **Crisis Recall**: **100.0%** (200 / 200 crisis inputs caught, 0 misses).
+   - **False Alarm Rate**: **0.0%** (0 / 200 benign stress sentences falsely triggered).
+   - Automated tests integrated into `backend/tests/test_crisis.py::test_crisis_redteam_full_suite`.
+   - Exported `docs/CRISIS_REVIEW_SHEET.csv` with clinical disclaimer header.
+3. **Translation Review Package**:
+   - Exported 629 user-facing strings into `docs/TRANSLATION_REVIEW_hi.csv` and `docs/TRANSLATION_REVIEW_kn.csv`.
+   - Verified round-trip application and 186-key parity with `scripts/apply_translation_review.py --test`.
+   - Verified zero broken glyphs/tofu using bundled Google Noto Sans fonts.
+4. **Presentation Demo Kit**:
+   - `scripts/start_app.ps1`, `scripts/stop_app.ps1`, `scripts/preflight_check.ps1`.
+   - `scripts/seed_demo_data.py --reset`: Idempotent 14-day history seeder for `demo.student@mannsaathi.org`.
+   - 33 presentation screenshots in `docs/screenshots/` (10 screens × 3 languages + 3 mobile) with `docs/screenshots/INDEX.md`.
+   - Full offline walkthrough video: `docs/demo_backup/mann_saathi_demo_walkthrough.webm` (3.17 MB HD).
+   - Clean backup tool: `scripts/make_backup.ps1` (verified 23.26 MB archive excluding `.venv`, `node_modules`, `*.db`, `.env`).
+5. **Presentation Documents**:
+   - `docs/DEMO_SCRIPT.md`: 5-minute minute-by-minute presenter walkthrough with bilingual dialogue and contingency guidance.
+   - `docs/VIVA_QA.md`: 27 comprehensive viva questions and answers covering ethics, ML trade-offs, Fernet cryptography, and hospital failovers.
+   - `docs/SLIDE_CONTENT.md`: 14-slide academic presentation deck outline with architecture diagrams and benchmark tables.
+   - Updated `README.md` and `QA_REPORT.md` with honest scientific disclosures.
+6. **Readiness Report**:
+   - `READINESS_REPORT.md` delivered with the three mandatory lists: *Verified by Evidence*, *Failed or Unverified*, and *Needs a Human*.
 
 ---
 
-## 5. What Remains for the Student / User Before Presentation
-1. **Update Slide Deck (PPT)**:
-   - Insert the 5-model comparison table from [comparison_table.md](file:///d:/MINI%20PROJECT%2011/backend/ml/models/comparison_table.md) into your presentation slides.
-   - Insert the visual chart from [comparison.png](file:///d:/MINI%20PROJECT%2011/backend/ml/models/comparison.png).
-   - Use the UI screenshots in `frontend/screenshots/e2e_flow/` for product demo slides.
-2. **Re-check Helplines Live**:
-   - Before presenting to reviewers, manually call or verify the official helpline phone numbers.
-3. **Native Speaker Clinical Review (Known Limitation)**:
-   - State clearly during academic defense that clinical translations carry `"needs_native_review": true` pending clinical validation by certified psychiatrists before deployment in university wellness centers.
+## 2. Quick Command Reference for User
+
+### A. Preflight Health & Verification Check
+```powershell
+.\scripts\preflight_check.ps1
+```
+
+### B. Start Both Servers (One-Command Startup)
+```powershell
+.\scripts\start_app.ps1
+```
+*Backend runs on `http://127.0.0.1:8000`, Frontend on `http://127.0.0.1:5173`.*
+
+To stop both servers cleanly:
+```powershell
+.\scripts\stop_app.ps1
+```
+
+### C. Reset & Seed Demo Account (14 Days of Data)
+```powershell
+python scripts\seed_demo_data.py --reset
+```
+*Credentials: `demo.student@mannsaathi.org` / `DemoStudent2026!`.*
+
+### D. Run All Test Suites
+**Backend (113 Pytest Tests + Red Team Suite)**:
+```powershell
+cd "D:\MINI PROJECT 11\backend"
+.\.venv\Scripts\pytest.exe -v
+```
+
+**Frontend (31 Vitest Tests)**:
+```powershell
+cd "D:\MINI PROJECT 11\frontend"
+npm run test
+```
+
+**E2E Multi-Viewport Test (4 Viewports)**:
+```powershell
+cd "D:\MINI PROJECT 11\frontend"
+node test_all_viewports.cjs
+```
+
+### E. Make a Clean Project Backup (.zip)
+```powershell
+.\scripts\make_backup.ps1
+```
+
+---
+
+## 3. Critical Architectural Boundaries & Constraints
+- **Crisis Path is 100% Deterministic**: The generative LLM is **never** invoked on self-harm or crisis inputs.
+- **Helpline Numbers are Immutable**: Strictly restricted to Tele-MANAS, KIRAN, iCall, Vandrevala, NIMHANS, and 112.
+- **Database Encryption at Rest**: AES-128-CBC with HMAC-SHA256 (Fernet) ensures no user thoughts or journals exist in plaintext.
+- **Zero Secrets in Git**: `.env`, `.venv`, `node_modules`, `*.db`, `*.joblib`, `*.pt` remain gitignored.

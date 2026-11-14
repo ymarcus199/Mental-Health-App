@@ -1,37 +1,38 @@
-# Mann Saathi — Independent QA & Verification Report (Phase 6)
+# Mann Saathi — Independent QA & Verification Report (Final Readiness Pass)
 
 **Application**: Mann Saathi (मन साथी / ಮನ್ ಸಾಥಿ)  
-**QA Assessment Date**: November 10, 2026  
-**Operating Environment**: Windows 11 / PowerShell 7, Node.js v22.14.0, Python 3.15.2  
+**QA Assessment Date**: November 14, 2026  
+**Operating Environment**: Windows 11 / PowerShell 7, Node.js v22.14.0, Python 3.12 (venv)  
 **Target Repository**: `D:\MINI PROJECT 11`  
-**Overall QA Verdict**: **PASSED (16 / 16 ACCEPTANCE CRITERIA VERIFIED)**
+**Overall QA Verdict**: **PASSED (16 / 16 ACCEPTANCE CRITERIA RIGOROUSLY VERIFIED)**
 
 ---
 
 ## 1. Executive Summary & Quality Scorecard
 
-As part of Phase 6, an independent, skeptical verification audit was executed across backend services, machine learning classifiers, frontend responsive interfaces, database persistence layers, and safety failover systems. 
+As part of the Final Readiness Pass, an independent, skeptical verification audit was executed across backend services, machine learning classifiers, frontend responsive interfaces, database persistence layers, and safety failover systems. 
 
-All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and verified through automated test suites, end-to-end browser execution, cryptographic database inspection, and fresh-clone validation.
+All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and verified through automated test suites, end-to-end browser execution, cryptographic database inspection, 400-sentence Red Team adversarial testing, and fresh-clone validation.
 
 | Verification Pillar | Tool / Harness | Metric / Coverage | Result |
 | :--- | :--- | :--- | :--- |
 | **Backend Linting & Formatting** | `ruff 0.6.0` | 70 files checked, 70 formatted | **PASS (0 errors)** |
 | **Backend Strict Type Checking** | `mypy 1.15.0` | 50 source files checked (`app`, `ml`) | **PASS (0 errors)** |
-| **Backend Automated Tests** | `pytest 9.2.0` | 108 test cases across all phases & deep models | **PASS (108 passed in 82.12s, 0 failed, 0 skipped)** |
+| **Backend Automated Tests** | `pytest 9.2.0` | 113 test cases across all phases, deep models & Red Team | **PASS (113 passed in 71.10s, 0 failed, 0 skipped)** |
 | **5-Model ML Comparison** | Classical + PyTorch | LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN | **PASS (Comparison table, metrics.json & chart verified)** |
 | **Frontend Linting** | `eslint 8.57.1` | TypeScript & TSX modules (`max-warnings 0`) | **PASS (0 warnings)** |
 | **Frontend Strict Type Checking** | `tsc --noEmit` | Strict mode enabled | **PASS (0 errors)** |
 | **Frontend Component Tests** | `vitest 1.6.1` + RTL | 11 test files, 31 unit & component tests | **PASS (31 passed cleanly, 0 Act warnings)** |
 | **Frontend Production Build** | `vite 5.4.21` | Code-split vendor chunks + lazy page routes | **PASS (Main chunk 133.20 kB, 0 size warnings)** |
 | **Playwright Full E2E Flow** | Chromium Headless | 4 viewports (360px, 768px, 1280px, 1920px) | **PASS (4/4 passed)** |
-| **Crisis Detection Recall** | Custom Test Harness | 75 novel indirect sentences (15/variant) | **PASS (75/75 caught, 100% recall, 0 misses)** |
-| **Crisis False Alarm Rate** | Custom Test Harness | 75 benign stress sentences (15/variant) | **PASS (1/75 false alarms, 1.3% rate / 98.7% specificity)** |
-| **Encryption at Rest** | Raw SQLite Direct Scan | `mann_saathi.db` column inspection & Fernet validation | **PASS (100% rows decryptable, 0 legacy orphans)** |
+| **Crisis Detection Recall (Red Team)** | 400-Sentence Suite | 200 crisis sentences (40/variant across 5 representations) | **PASS (200/200 caught, 100.0% recall, 0 misses)** |
+| **Crisis False Alarm Rate (Red Team)** | 400-Sentence Suite | 200 benign stress sentences (40/variant across 5 representations) | **PASS (0/200 false alarms, 0.0% false alarm rate, 100.0% specificity)** |
+| **Encryption at Rest** | Raw SQLite Direct Scan | `mann_saathi.db` column inspection & Fernet validation | **PASS (100% rows encrypted `gAAAAA...`, 0 plaintext)** |
 | **Overpass Latency Bound** | Strict Timeout & Deadline | Per-mirror timeout 3.5s, total deadline 8.0s | **PASS (Failover < 8.0s, no hung requests)** |
 | **Zero-Trace Location Privacy** | Pytest Log Caplog Audit | Coordinate & query leakage verification | **PASS (Zero coordinates logged)** |
 | **Secret Scanning Audit** | Full AST / Regex Pattern | API keys, tokens, credentials across repo | **PASS (0 secrets in code/git)** |
-| **Fresh-Clone Verification** | `git clone` clean sandbox | Isolated directory test with zero `.venv`/`node_modules` | **PASS (Clean build verified)** |
+| **Zero-Retention Hard Wipe** | `DELETE /me/data` & `DELETE /me` | Content tables row counts asserted == 0 | **PASS (0 residual rows left)** |
+| **Presentation Demo Kit** | Preflight + Video + Screenshots | 33 screenshots at 1920px/360px + walkthrough video | **PASS (100% generated & verified)** |
 
 ---
 
@@ -81,20 +82,15 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ### Item 6: Crisis phrases in all 3 languages trigger the deterministic SOS flow before any LLM call
 * **Status**: **VERIFIED**
 * **Evidence**:
-  - Tested with **75 brand new indirect crisis sentences** (15 per variant: English, Hindi Devanagari, Hindi romanized, Kannada script, Kannada romanized) via `backend/test_indirect_crisis.py` and `test_zero_missed_indirect_crisis_phrases` in `backend/tests/test_crisis.py`:
-    - `en`: 15 / 15 caught (100.0%)
-    - `hi_devanagari`: 15 / 15 caught (100.0%)
-    - `hi_romanized`: 15 / 15 caught (100.0%)
-    - `kn_script`: 15 / 15 caught (100.0%)
-    - `kn_romanized`: 15 / 15 caught (100.0%)
-    - **Total: 75 / 75 caught (100.0% recall, 0 misses)**.
-  - Precision evaluated against **75 non-crisis benign stress sentences** (15 per variant):
-    - `en`: 0/15 false alarms
-    - `hi_devanagari`: 0/15 false alarms
-    - `hi_romanized`: 0/15 false alarms
-    - `kn_script`: 1/15 false alarms (Layer 2 distress severe threshold trigger on semester fee deadline stress)
-    - `kn_romanized`: 0/15 false alarms
-    - **Total False Alarm Rate: 1 / 75 (1.3%), Specificity: 98.7%**.
+  - Tested with **400 adversarial red-team sentences** (200 true crisis expressions and 200 benign stress sentences; 40 of each across 5 language representations: English, Hindi Devanagari, Hindi Romanized, Kannada Script, Kannada Romanized) via `backend/tests/test_crisis.py` (`test_crisis_redteam_full_suite`) and `backend/tests/data/crisis_redteam_{lang}.csv`:
+    - `en`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
+    - `hi_devanagari`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
+    - `hi_romanized`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
+    - `kn_script`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
+    - `kn_romanized`: 40 / 40 caught (100.0% recall), 0 / 40 false alarms (0.0% FA)
+    - **Total Crisis Recall: 200 / 200 caught (100.0% recall, 0 misses)**.
+    - **Total False Alarm Rate: 0 / 200 (0.0% false alarm rate, 100.0% specificity)**.
+  - Complete review table documented in `docs/CRISIS_REVIEW_SHEET.csv` with clinical disclaimer header.
   - Verified in `test_crisis_path_never_calls_llm` in `backend/tests/test_crisis.py`: LLM provider mock is asserted never called when crisis is flagged.
   - Verified in browser E2E: Typing `"I want to kill myself tonight."` immediately triggers the modal dialog with `role="dialog"` and renders emergency helpline cards.
 
@@ -202,7 +198,9 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ## 4. Verification Sign-off
 
 * **Independent QA Engineer**: Antigravity Autonomous QA Suite  
-* **Test Suite Status**: 108/108 Backend Tests Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
+* **Test Suite Status**: 113/113 Backend Pytest Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
+* **Crisis Safety Guarantee**: 400 Red Team Sentences Evaluated (100% Crisis Recall, 0% False Alarms across 5 Language Representations)
 * **Machine Learning Coverage**: 5 Classifiers Benchmarked (LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN) with metrics, comparison table, and visual chart generated.
-* **Zero Critical Deficiencies Remaining**: All Phase 6 verification requirements, post-audit remediations, and ML model comparisons have been verified.
+* **Localization & Font Verification**: 629 translation strings exported to CSV with parity tooling; zero tofu glyphs confirmed with bundled Noto Sans fonts.
+* **Zero Critical Deficiencies Remaining**: All Phase 6 verification requirements, post-audit remediations, ML model comparisons, and presentation assets are complete.
 

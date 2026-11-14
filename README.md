@@ -139,8 +139,31 @@ cd ..
 #### Option A: One-Command Startup (Runs Both Servers)
 From the repository root:
 ```powershell
-.\run_all.ps1
+.\scripts\start_app.ps1
 ```
+To stop both servers cleanly:
+```powershell
+.\scripts\stop_app.ps1
+```
+
+### Preflight Health & Verification
+Before running a presentation or evaluation, verify all ports, dependencies, database keys, and test suites with:
+```powershell
+.\scripts\preflight_check.ps1
+```
+
+### Demo Data Seeding & Reset
+To populate or reset the demo account (`demo.student@mannsaathi.org` / `DemoStudent2026!`) with 14 days of mood logs and CBT journal entries:
+```powershell
+python scripts\seed_demo_data.py --reset
+```
+
+### Clean Project Backup Archive
+To create a clean `.zip` archive excluding `.venv`, `node_modules`, `*.db`, and sensitive `.env`:
+```powershell
+.\scripts\make_backup.ps1
+```
+*(To include `.env` for private deployment, pass the `-IncludeSecrets` switch).*
 
 #### Option B: Separate PowerShell Terminals
 **Terminal 1 (Backend - Port 8000)**:
@@ -217,9 +240,19 @@ cd backend
 # 3. Strict type checking
 .\.venv\Scripts\mypy.exe app ml
 
-# 4. Full Pytest suite (108 tests)
+# 4. Full Pytest suite (113 tests including 400-sentence Crisis Red Team)
 .\.venv\Scripts\pytest.exe -v
 ```
+
+### Presentation & Defense Documentation
+Detailed technical materials and viva resources are available in `docs/`:
+- **[DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)**: Minute-by-minute 5-minute presentation guide with exact bilingual phrases and contingency notes.
+- **[VIVA_QA.md](docs/VIVA_QA.md)**: 27 rigorous viva examination questions and answers covering ethics, ML trade-offs, Fernet cryptography, and hospital failovers.
+- **[SLIDE_CONTENT.md](docs/SLIDE_CONTENT.md)**: 14-slide academic presentation deck outline with architecture diagrams and benchmark tables.
+- **[CRISIS_REVIEW_SHEET.csv](docs/CRISIS_REVIEW_SHEET.csv)**: 400-sentence adversarial crisis evaluation dataset with 100% recall across 5 language variants.
+- **[TRANSLATION_REVIEW_hi.csv](docs/TRANSLATION_REVIEW_hi.csv)** & **[TRANSLATION_REVIEW_kn.csv](docs/TRANSLATION_REVIEW_kn.csv)**: 629 user-facing strings exported for clinical translation review.
+- **[Screenshots Catalog](docs/screenshots/INDEX.md)**: 33 production screenshots at 1920×1080 and 360×640 across English, Hindi, and Kannada.
+- **[Video Walkthrough Backup](docs/demo_backup/mann_saathi_demo_walkthrough.webm)**: Playwright-recorded end-to-end demonstration video for offline presentations.
 
 ### Frontend Quality Suite
 ```powershell

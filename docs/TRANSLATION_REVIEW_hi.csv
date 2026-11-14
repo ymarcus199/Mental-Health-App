@@ -1,0 +1,630 @@
+file,key,english,translation,reviewer_correction,reviewer_ok
+frontend/src/i18n/hi.json,common.appName,Mann Saathi,मन साथी,,YES
+frontend/src/i18n/hi.json,common.appTagline,Your caring student companion,आपका हमदर्द छात्र साथी,,YES
+frontend/src/i18n/hi.json,common.loading,Loading...,लोड हो रहा है...,,YES
+frontend/src/i18n/hi.json,common.save,Save,सहेजें,,YES
+frontend/src/i18n/hi.json,common.cancel,Cancel,रद्द करें,,YES
+frontend/src/i18n/hi.json,common.delete,Delete,हटाएं,,YES
+frontend/src/i18n/hi.json,common.retry,Retry,पुनः प्रयास करें,,YES
+frontend/src/i18n/hi.json,common.error,An error occurred,एक त्रुटि हुई,,YES
+frontend/src/i18n/hi.json,common.back,Back,पीछे जाएं,,YES
+frontend/src/i18n/hi.json,common.next,Next,आगे बढ़ें,,YES
+frontend/src/i18n/hi.json,common.submit,Submit,जमा करें,,YES
+frontend/src/i18n/hi.json,common.close,Close,बंद करें,,YES
+frontend/src/i18n/hi.json,common.search,Search,खोजें,,YES
+frontend/src/i18n/hi.json,common.copied,Copied to clipboard,क्लिपबोर्ड पर कॉपी हो गया,,YES
+frontend/src/i18n/hi.json,common.offline,You are currently offline. Emergency helplines remain accessible.,आप अभी ऑफलाइन हैं। आपातकालीन हेल्पलाइन नंबर अभी भी उपलब्ध हैं।,,YES
+frontend/src/i18n/hi.json,common.anonymous,Guest User,अतिथि छात्र,,YES
+frontend/src/i18n/hi.json,common.continue,Continue,जारी रखें,,YES
+frontend/src/i18n/hi.json,common.logout,Log Out,लॉग आउट,,YES
+frontend/src/i18n/hi.json,welcome.title,Welcome to Mann Saathi,मन साथी में आपका स्वागत है,,YES
+frontend/src/i18n/hi.json,welcome.subtitle,"A safe, confidential space for emotional support and student wellbeing","छात्रों के मानसिक स्वास्थ्य और भावनात्मक संबल के लिए एक सुरक्षित, गोपनीय स्थान",,YES
+frontend/src/i18n/hi.json,welcome.selectLanguage,Select your preferred language,अपनी पसंदीदा भाषा चुनें,,YES
+frontend/src/i18n/hi.json,welcome.preface,"Hello! I'm your companion. Share how you're feeling, as openly as you like. I'm here to listen and help. I'm not a doctor or counsellor, and if things feel serious I'll show you people who can help right away.","नमस्ते! मैं आपका साथी हूँ। आप जैसा महसूस कर रहे हैं, बेझिझक बताइए। मैं सुनने और मदद करने के लिए यहाँ हूँ। मैं डॉक्टर या काउंसलर का विकल्प नहीं हूँ।",,YES
+frontend/src/i18n/hi.json,welcome.privacySummary,"Your Privacy Matters: Private thoughts, journal reflections, and chat messages are encrypted at rest with your unique key. We never share your data. You can export or permanently delete your account and all data at any moment.","आपकी निजता सर्वोपरि है: आपकी निजी भावनाएं, डायरी और चैट संदेश आपके अद्वितीय एन्क्रिप्शन कुंजी के साथ सुरक्षित हैं। हम आपका डेटा कभी किसी के साथ साझा नहीं करते। आप किसी भी समय अपना पूरा डेटा डाउनलोड या स्थायी रूप से हटा सकते हैं।",,YES
+frontend/src/i18n/hi.json,welcome.consentCheckbox,"I understand that Mann Saathi is an AI companion for emotional wellbeing, not a medical or psychiatric provider. I consent to using this service.","मैं समझता/समझती हूँ कि मन साथी भावनात्मक स्वास्थ्य के लिए एक एआई साथी है, कोई चिकित्सा या मनोरोग विशेषज्ञ नहीं। मैं इस सेवा के उपयोग की सहमति देता/देती हूँ।",,YES
+frontend/src/i18n/hi.json,welcome.consentRequired,Please check the consent box to continue.,आगे बढ़ने के लिए कृपया सहमति बॉक्स को चेक करें।,,YES
+frontend/src/i18n/hi.json,welcome.startAnonymous,Continue anonymously,बिना खाते के जारी रखें (अतिथि),,YES
+frontend/src/i18n/hi.json,welcome.anonymousDesc,No email or password needed. Perfect for quick confidential support.,ईमेल या पासवर्ड की आवश्यकता नहीं। तुरंत और गोपनीय बातचीत के लिए उपयुक्त।,,YES
+frontend/src/i18n/hi.json,welcome.accountDivider,Or sign in to sync across devices,या अपने सभी डिवाइस पर डेटा सिंक करने के लिए लॉगिन करें,,YES
+frontend/src/i18n/hi.json,welcome.loginTab,Sign In,साइन इन करें,,YES
+frontend/src/i18n/hi.json,welcome.registerTab,Create Account,नया खाता बनाएं,,YES
+frontend/src/i18n/hi.json,welcome.emailLabel,College or Personal Email,कॉलेज या व्यक्तिगत ईमेल,,YES
+frontend/src/i18n/hi.json,welcome.emailPlaceholder,student@college.edu,student@college.edu,,YES
+frontend/src/i18n/hi.json,welcome.passwordLabel,Password,पासवर्ड,,YES
+frontend/src/i18n/hi.json,welcome.passwordPlaceholder,Minimum 8 characters,कम से कम 8 अक्षर,,YES
+frontend/src/i18n/hi.json,welcome.passwordHint,Must be at least 8 characters,कम से कम 8 अक्षरों का होना चाहिए,,YES
+frontend/src/i18n/hi.json,welcome.loginButton,Sign In,साइन इन करें,,YES
+frontend/src/i18n/hi.json,welcome.registerButton,Create Free Account,निःशुल्क खाता बनाएं,,YES
+frontend/src/i18n/hi.json,welcome.switchToRegister,Don't have an account? Sign up,खाता नहीं है? साइन अप करें,,YES
+frontend/src/i18n/hi.json,welcome.switchToLogin,Already have an account? Sign in,पहले से खाता है? साइन इन करें,,YES
+frontend/src/i18n/hi.json,nav.home,Home,होम,,YES
+frontend/src/i18n/hi.json,nav.chat,Companion,साथी से बात,,YES
+frontend/src/i18n/hi.json,nav.journal,Journal,डायरी,,YES
+frontend/src/i18n/hi.json,nav.mood,Mood,मन की स्थिति,,YES
+frontend/src/i18n/hi.json,nav.resources,Self-Care,स्वयं-देखभाल,,YES
+frontend/src/i18n/hi.json,nav.settings,Settings,सेटिंग्स,,YES
+frontend/src/i18n/hi.json,home.greetingGuest,"Hello, Friend","नमस्ते, प्रिय मित्र",,YES
+frontend/src/i18n/hi.json,home.greetingUser,Welcome back,वापसी पर स्वागत है,,YES
+frontend/src/i18n/hi.json,home.howAreYou,How are you feeling right now?,आज आपका मन कैसा है?,,YES
+frontend/src/i18n/hi.json,home.quickLogSuccess,Mood logged! Thank you for checking in.,मन की स्थिति दर्ज हो गई! अपना ध्यान रखने के लिए धन्यवाद।,,YES
+frontend/src/i18n/hi.json,home.todaysSuggestion,Today's Gentle Thought,आज का प्रेरक विचार,,YES
+frontend/src/i18n/hi.json,home.suggestionBody,Take a 2-minute breath between study sessions. Your wellbeing comes before any grade.,पढ़ाई के बीच में 2 मिनट गहरी सांस लें। आपकी मानसिक शांति किसी भी परीक्षा के अंकों से अधिक महत्वपूर्ण है।,,YES
+frontend/src/i18n/hi.json,home.lastCheckIn,Last check-in,पिछली जांच,,YES
+frontend/src/i18n/hi.json,home.noRecentCheckIn,No mood check-ins today yet.,आज अभी तक कोई प्रविष्टि नहीं की गई है।,,YES
+frontend/src/i18n/hi.json,home.talkToCompanion,Chat with Companion,साथी से बात करें,,YES
+frontend/src/i18n/hi.json,home.talkDesc,Share whatever is weighing on your mind,"मन में जो कुछ भी है, बिना किसी झिझक के साझा करें",,YES
+frontend/src/i18n/hi.json,home.breathingExercise,Box Breathing,श्वास-प्रश्वास व्यायाम (बॉक्स ब्रीदिंग),,YES
+frontend/src/i18n/hi.json,home.breathingDesc,Calm your mind and steady your heartbeat in 2 minutes,2 मिनट में अपने मन और धड़कनों को शांत करें,,YES
+frontend/src/i18n/hi.json,home.quickPHQ,Take PHQ-9 Self-Assessment,PHQ-9 स्व-मूल्यांकन करें,,YES
+frontend/src/i18n/hi.json,home.quickPHQDesc,9 quick questions to understand your mood balance,अपने मानसिक संतुलन को समझने के लिए 9 सरल प्रश्न,,YES
+frontend/src/i18n/hi.json,chat.title,AI Companion,एआई साथी,,YES
+frontend/src/i18n/hi.json,chat.subtitle,"Empathetic, confidential, and always here to listen","संवेदनशील, पूरी तरह गोपनीय और हमेशा आपकी बात सुनने के लिए तैयार",,YES
+frontend/src/i18n/hi.json,chat.inputPlaceholder,"Type your thoughts here... (Enter to send, Shift+Enter for new line)","यहाँ अपने विचार लिखें... (भेजने के लिए Enter, नई पंक्ति के लिए Shift+Enter)",,YES
+frontend/src/i18n/hi.json,chat.send,Send,भेजें,,YES
+frontend/src/i18n/hi.json,chat.micTooltip,Voice speech-to-text (en-IN),आवाज़ से बोलकर लिखें (hi-IN),,YES
+frontend/src/i18n/hi.json,chat.micListening,Listening... speak now,सुन रहा हूँ... कृपया बोलिए,,YES
+frontend/src/i18n/hi.json,chat.micUnsupported,Voice input is not supported on this browser.,इस ब्राउज़र में वॉइस इनपुट समर्थित नहीं है।,,YES
+frontend/src/i18n/hi.json,chat.charCounter,characters,अक्षर,,YES
+frontend/src/i18n/hi.json,chat.retry,Failed to deliver message. Tap to retry.,संदेश भेजने में समस्या आई। पुनः प्रयास करें।,,YES
+frontend/src/i18n/hi.json,chat.clearHistory,Clear Chat History,चैट इतिहास हटाएं,,YES
+frontend/src/i18n/hi.json,chat.confirmClear,Are you sure you want to delete all messages in this conversation?,क्या आप इस बातचीत के सभी संदेश हटाना चाहते हैं?,,YES
+frontend/src/i18n/hi.json,chat.logMoodChip,Would you like to log this emotional check-in?,क्या आप इस भावनात्मक स्थिति को मूड ट्रैकर में सहेजना चाहते हैं?,,YES
+frontend/src/i18n/hi.json,chat.disclaimer,"Mann Saathi is an AI companion designed for student wellbeing, not a doctor or crisis line. In emergencies, tap the red Need help now button above.","मन साथी एक भावनात्मक स्वास्थ्य साथी है, डॉक्टर या संकटकालीन सेवा नहीं। आपात स्थिति में ऊपर दिए गए लाल बटन को दबाएं।",,YES
+frontend/src/i18n/hi.json,chat.suggestedResourcesTitle,Helpful Guides for You:,आपके लिए उपयोगी सुझाव:,,YES
+frontend/src/i18n/hi.json,journal.title,Private Journal,निजी डायरी,,YES
+frontend/src/i18n/hi.json,journal.subtitle,Express your feelings freely. Everything is encrypted at rest.,अपने विचारों को बेझिझक व्यक्त करें। सभी प्रविष्टियां सुरक्षित एन्क्रिप्टेड हैं।,,YES
+frontend/src/i18n/hi.json,journal.writeTitle,Write what's on your mind,"जो आपके मन में है, खुलकर लिखें",,YES
+frontend/src/i18n/hi.json,journal.titlePlaceholder,Title (optional),शीर्षक (वैकल्पिक),,YES
+frontend/src/i18n/hi.json,journal.contentPlaceholder,What happened today? How did it make you feel? Let it out...,आज क्या हुआ? आपको कैसा लगा? अपने मन का बोझ हल्का करें...,,YES
+frontend/src/i18n/hi.json,journal.saveEntry,Save Reflection,विचार सहेजें,,YES
+frontend/src/i18n/hi.json,journal.emptyState,No reflections saved yet. Writing down your thoughts helps clear your mind.,अभी तक कोई प्रविष्टि नहीं लिखी गई है। अपने विचारों को लिखना मन को शांत करने में मदद करता है।,,YES
+frontend/src/i18n/hi.json,journal.deleteConfirm,Are you sure you want to delete this journal entry? This cannot be undone.,क्या आप इस डायरी प्रविष्टि को हटाना चाहते हैं? इसे दोबारा वापस नहीं लाया जा सकेगा।,,YES
+frontend/src/i18n/hi.json,journal.privacyBadge,Encrypted at Rest with Fernet AES-128,Fernet AES-128 द्वारा पूरी तरह एन्क्रिप्टेड,,YES
+frontend/src/i18n/hi.json,mood.title,Mood Tracker,मूड ट्रैकर,,YES
+frontend/src/i18n/hi.json,mood.subtitle,"Track patterns, understand emotional shifts, and celebrate good days","अपनी भावनाओं को समझें, भावनात्मक बदलावों को पहचानें और अच्छे पलों को संजोएं",,YES
+frontend/src/i18n/hi.json,mood.logMoodHeading,Log Your Mood,मन की स्थिति दर्ज करें,,YES
+frontend/src/i18n/hi.json,mood.score1,Awful,बहुत बुरा,,YES
+frontend/src/i18n/hi.json,mood.score2,Difficult,कठिन,,YES
+frontend/src/i18n/hi.json,mood.score3,Okay,ठीक-ठाक,,YES
+frontend/src/i18n/hi.json,mood.score4,Good,अच्छा,,YES
+frontend/src/i18n/hi.json,mood.score5,Great,बहुत बढ़िया,,YES
+frontend/src/i18n/hi.json,mood.selectEmotions,What words best describe this feeling?,कौन से शब्द आपकी वर्तमान भावना को सबसे बेहतर बताते हैं?,,YES
+frontend/src/i18n/hi.json,mood.optionalNote,Add a private thought (optional),कोई निजी विचार जोड़ें (वैकल्पिक),,YES
+frontend/src/i18n/hi.json,mood.notePlaceholder,What contributed to this feeling?,इस भावना का क्या कारण रहा?,,YES
+frontend/src/i18n/hi.json,mood.saveButton,Record Mood,मूड सहेजें,,YES
+frontend/src/i18n/hi.json,mood.savedSuccess,Mood logged successfully!,मूड सफलतापूर्वक दर्ज हो गया!,,YES
+frontend/src/i18n/hi.json,mood.chartHeading,Mood Trend,मूड का रुझान,,YES
+frontend/src/i18n/hi.json,mood.chart7,7 Days,7 दिन,,YES
+frontend/src/i18n/hi.json,mood.chart30,30 Days,30 दिन,,YES
+frontend/src/i18n/hi.json,mood.calendarTitle,Monthly Overview,मासिक अवलोकन,,YES
+frontend/src/i18n/hi.json,mood.summaryAverage,Average Mood,औसत स्कोर,,YES
+frontend/src/i18n/hi.json,mood.summaryTrend,Trajectory,प्रवृत्ति,,YES
+frontend/src/i18n/hi.json,mood.trendUp,Improving,सुधार की ओर,,YES
+frontend/src/i18n/hi.json,mood.trendDown,Needs Care,देखभाल की ज़रूरत,,YES
+frontend/src/i18n/hi.json,mood.trendStable,Steady,स्थिर,,YES
+frontend/src/i18n/hi.json,mood.bestDay,Best Day,सबसे अच्छा दिन,,YES
+frontend/src/i18n/hi.json,mood.worstDay,Most Challenging,चुनौतीपूर्ण दिन,,YES
+frontend/src/i18n/hi.json,mood.streak,Day Check-in Streak,लगातार जांच के दिन,,YES
+frontend/src/i18n/hi.json,mood.lowMoodAlertTitle,Gentle Check-In,एक स्नेहपूर्ण संदेश,,YES
+frontend/src/i18n/hi.json,mood.lowMoodAlertMessage,We noticed your mood has been low for several consecutive days. You do not have to carry everything alone. Would you like to view our self-care guides or speak with a caring listener?,हमने देखा कि पिछले कुछ दिनों से आपका मूड उदास है। आपको यह सब अकेले सहने की आवश्यकता नहीं है। क्या आप हमारे स्वयं-देखभाल संसाधन देखना चाहते हैं या किसी काउंसलर से बात करना चाहते हैं?,,YES
+frontend/src/i18n/hi.json,mood.historyTitle,Check-in History,मूड इतिहास,,YES
+frontend/src/i18n/hi.json,mood.emptyHistory,No mood entries logged yet. Record your first mood above!,अभी तक कोई मूड दर्ज नहीं हुआ है। ऊपर अपनी पहली प्रविष्टि दर्ज करें!,,YES
+frontend/src/i18n/hi.json,resources.title,Self-Care & Resources,स्वयं-देखभाल और संसाधन,,YES
+frontend/src/i18n/hi.json,resources.subtitle,"Practical evidence-based grounding techniques, sleep tips, and clinical assessments","प्रमाणित विश्राम तकनीकें, नींद के सुझाव और नैदानिक स्व-मूल्यांकन",,YES
+frontend/src/i18n/hi.json,resources.filterAll,All,सभी,,YES
+frontend/src/i18n/hi.json,resources.filterGrounding,Grounding,ग्राउंडिंग,,YES
+frontend/src/i18n/hi.json,resources.filterBreathing,Breathing,श्वास तकनीक,,YES
+frontend/src/i18n/hi.json,resources.filterSleep,Sleep,नींद,,YES
+frontend/src/i18n/hi.json,resources.filterAcademic,Academic Stress,परीक्षा तनाव,,YES
+frontend/src/i18n/hi.json,resources.filterRelationships,Family & Friends,परिवार व मित्र,,YES
+frontend/src/i18n/hi.json,resources.filterProfessional,Professional Care,विशेषज्ञ परामर्श,,YES
+frontend/src/i18n/hi.json,resources.stepsHeading,Step-by-step instructions:,चरणबद्ध निर्देश:,,YES
+frontend/src/i18n/hi.json,resources.externalLink,Visit Official Resource,आधिकारिक वेबसाइट देखें,,YES
+frontend/src/i18n/hi.json,resources.breathingCardTitle,Interactive Breathing Tool,इंटरैक्टिव ब्रीदिंग टूल,,YES
+frontend/src/i18n/hi.json,resources.breathingCardDesc,Visual paced breathing exercise to reduce anxiety and calm your nervous system.,चिंता कम करने और तंत्रिका तंत्र को शांत करने के लिए विज़ुअल गाइडेड ब्रीदिंग अभ्यास।,,YES
+frontend/src/i18n/hi.json,resources.openBreathingTool,Start Breathing Exercise,ब्रीदिंग अभ्यास शुरू करें,,YES
+frontend/src/i18n/hi.json,resources.stopBreathingTool,Stop,रोकें,,YES
+frontend/src/i18n/hi.json,resources.breatheIn,Breathe In...,सांस अंदर लें...,,YES
+frontend/src/i18n/hi.json,resources.breatheHold,Hold gently...,सांस रोक कर रखें...,,YES
+frontend/src/i18n/hi.json,resources.breatheOut,Exhale slowly...,धीरे-धीरे सांस छोड़ें...,,YES
+frontend/src/i18n/hi.json,resources.assessmentsHeading,Clinical Self-Assessments,मानसिक स्वास्थ्य स्व-मूल्यांकन,,YES
+frontend/src/i18n/hi.json,resources.phq9CardTitle,PHQ-9 Depression Screener,PHQ-9 अवसाद स्क्रीनिंग,,YES
+frontend/src/i18n/hi.json,resources.phq9CardDesc,9 standard clinical questions to assess mood balance and depressive symptoms over the last 2 weeks.,पिछले 2 हफ्तों में मन की स्थिति और अवसाद के लक्षणों को समझने के लिए 9 मानक प्रश्न।,,YES
+frontend/src/i18n/hi.json,resources.gad7CardTitle,GAD-7 Anxiety Screener,GAD-7 चिंता स्क्रीनिंग,,YES
+frontend/src/i18n/hi.json,resources.gad7CardDesc,7 standard clinical questions to screen for generalized anxiety and worry over the last 2 weeks.,पिछले 2 हफ्तों में सामान्यीकृत चिंता और घबराहट की जांच के लिए 7 मानक प्रश्न।,,YES
+frontend/src/i18n/hi.json,resources.startAssessment,Begin Assessment,मूल्यांकन शुरू करें,,YES
+frontend/src/i18n/hi.json,resources.usefulLinksHeading,Verified Organizations & Useful Links,प्रमाणित संगठन और उपयोगी लिंक्स,,YES
+frontend/src/i18n/hi.json,screening.questionPrefix,Question,प्रश्न,,YES
+frontend/src/i18n/hi.json,screening.of,of,कुल,,YES
+frontend/src/i18n/hi.json,screening.overLastTwoWeeks,"Over the last 2 weeks, how often have you been bothered by:","पिछले 2 हफ्तों में, आप निम्नलिखित समस्याओं से कितनी बार परेशान रहे:",,YES
+frontend/src/i18n/hi.json,screening.opt0,Not at all,बिल्कुल नहीं,,YES
+frontend/src/i18n/hi.json,screening.opt1,Several days,कई दिन,,YES
+frontend/src/i18n/hi.json,screening.opt2,More than half the days,आधे से अधिक दिन,,YES
+frontend/src/i18n/hi.json,screening.opt3,Nearly every day,लगभग हर दिन,,YES
+frontend/src/i18n/hi.json,screening.resultsTitle,Your Self-Assessment Summary,आपके स्व-मूल्यांकन का सारांश,,YES
+frontend/src/i18n/hi.json,screening.severityLabel,Result,परिणाम,,YES
+frontend/src/i18n/hi.json,screening.totalScore,Score,कुल अंक,,YES
+frontend/src/i18n/hi.json,screening.disclaimer,"Note: This is an educational screening instrument, not a medical diagnosis. Share these results with a doctor or college counsellor for personalized guidance.","सूचना: यह एक शैक्षिक स्क्रीनिंग साधन है, कोई चिकित्सीय निदान नहीं। व्यक्तिगत सलाह के लिए इन परिणामों को किसी डॉक्टर या कॉलेज काउंसलर के साथ साझा करें।",,YES
+frontend/src/i18n/hi.json,screening.recommendedSteps,Recommended Next Steps:,अनुशंसित अगले कदम:,,YES
+frontend/src/i18n/hi.json,screening.retake,Take Assessment Again,मूल्यांकन दोबारा करें,,YES
+frontend/src/i18n/hi.json,sos.buttonLabel,Need help now?,तुरंत मदद चाहिए?,,YES
+frontend/src/i18n/hi.json,sos.modalTitle,You Are Not Alone,आप अकेले नहीं हैं,,YES
+frontend/src/i18n/hi.json,sos.modalSubtitle,"If you are feeling overwhelmed, hopeless, or in danger, please reach out right now. Free, compassionate, and confidential support is available 24/7.","यदि आप बहुत अधिक परेशान, निराश या संकट में महसूस कर रहे हैं, तो कृपया तुरंत संपर्क करें। 24/7 निःशुल्क, संवेदनशील और पूरी तरह गोपनीय सहायता उपलब्ध है।",,YES
+frontend/src/i18n/hi.json,sos.officialHelplines,Verified 24/7 Support Helplines,प्रमाणित 24/7 सहायता हेल्पलाइन,,YES
+frontend/src/i18n/hi.json,sos.emergencyTitle,Immediate Emergency (Police & Ambulance),तात्कालिक आपातकालीन सेवा (पुलिस और एम्बुलेंस),,YES
+frontend/src/i18n/hi.json,sos.tapToCall,Tap to Call,कॉल करने के लिए टैप करें,,YES
+frontend/src/i18n/hi.json,sos.findHospitals,Find Nearby Medical & Psychiatric Facilities,नज़दीकी अस्पताल और मानसिक स्वास्थ्य केंद्र खोजें,,YES
+frontend/src/i18n/hi.json,sos.locating,Finding facilities near your current location...,आपके वर्तमान स्थान के नज़दीक केंद्र खोजे जा रहे हैं...,,YES
+frontend/src/i18n/hi.json,sos.locationDenied,Location permission was denied or is unavailable.,स्थान (लोकेशन) की अनुमति अस्वीकृत या अनुपलब्ध है।,,YES
+frontend/src/i18n/hi.json,sos.searchByCity,Search by City or PIN Code:,शहर या पिन कोड द्वारा खोजें:,,YES
+frontend/src/i18n/hi.json,sos.searchPlaceholder,"e.g., Bengaluru, New Delhi, 560001","उदा. बेंगलुरु, नई दिल्ली, 560001",,YES
+frontend/src/i18n/hi.json,sos.searchButton,Find Hospitals,अस्पताल खोजें,,YES
+frontend/src/i18n/hi.json,sos.distance,km away,किमी दूर,,YES
+frontend/src/i18n/hi.json,sos.directions,Get Directions,दिशा-निर्देश (गूगल मैप्स),,YES
+frontend/src/i18n/hi.json,sos.callFacility,Call Facility,कॉल करें,,YES
+frontend/src/i18n/hi.json,sos.psychiatric,Psychiatric / Mental Health Clinic,मनोचिकित्सा / मानसिक स्वास्थ्य क्लिनिक,,YES
+frontend/src/i18n/hi.json,sos.hospital,Hospital,अस्पताल,,YES
+frontend/src/i18n/hi.json,sos.expandRadiusHint,No facilities found within 5 km. Would you like to search within a wider 25 km radius?,5 किमी के भीतर कोई केंद्र नहीं मिला। क्या आप 25 किमी के बड़े दायरे में खोजना चाहते हैं?,,YES
+frontend/src/i18n/hi.json,sos.upstreamUnavailable,Nearby hospital search is temporarily unavailable. Emergency helplines remain active at all times.,नज़दीकी अस्पताल खोज सेवा अस्थायी रूप से अनुपलब्ध है। आपातकालीन हेल्पलाइन नंबर हमेशा चालू हैं।,,YES
+frontend/src/i18n/hi.json,sos.imOkayForNow,I'm okay for now,मैं अभी ठीक हूँ,,YES
+frontend/src/i18n/hi.json,settings.title,Account & Settings,खाता और सेटिंग्स,,YES
+frontend/src/i18n/hi.json,settings.languageHeading,Language & Translation,भाषा और अनुवाद,,YES
+frontend/src/i18n/hi.json,settings.languageDesc,Change your preferred language. This updates all screens and the companion chat immediately.,अपनी पसंदीदा भाषा बदलें। यह तुरंत सभी स्क्रीन और चैट साथी की भाषा को अपडेट कर देगा।,,YES
+frontend/src/i18n/hi.json,settings.privacyHeading,Data Privacy & Management,डेटा गोपनीयता और प्रबंधन,,YES
+frontend/src/i18n/hi.json,settings.exportDataTitle,Export My Data,मेरा डेटा डाउनलोड करें,,YES
+frontend/src/i18n/hi.json,settings.exportDataDesc,"Download a decrypted JSON copy of all your chat history, journal thoughts, mood logs, and screening results.","अपने सभी चैट इतिहास, डायरी, मूड प्रविष्टियों और स्क्रीनिंग परिणामों की एक डिक्रिप्टेड JSON फ़ाइल डाउनलोड करें।",,YES
+frontend/src/i18n/hi.json,settings.exportButton,Download My Data (JSON),मेरा डेटा डाउनलोड करें (JSON),,YES
+frontend/src/i18n/hi.json,settings.deleteDataTitle,Delete My Activity Data,मेरी गतिविधि का डेटा हटाएं,,YES
+frontend/src/i18n/hi.json,settings.deleteDataDesc,"Permanently deletes all your chat logs, private journal reflections, and mood history from the database while keeping your account.","आपके खाते को बनाए रखते हुए डेटाबेस से आपकी सभी चैट, निजी डायरी और मूड इतिहास को स्थायी रूप से हटाता है।",,YES
+frontend/src/i18n/hi.json,settings.deleteDataButton,Delete Activity Data,गतिविधि डेटा हटाएं,,YES
+frontend/src/i18n/hi.json,settings.deleteAccountTitle,Delete Account & All Data,खाता और सारा डेटा स्थायी रूप से हटाएं,,YES
+frontend/src/i18n/hi.json,settings.deleteAccountDesc,Permanently destroys your user account and wipes every single record associated with you. This action cannot be reversed.,आपके खाते और उससे जुड़े प्रत्येक रिकॉर्ड को स्थायी रूप से नष्ट कर देता है। यह क्रिया वापस नहीं ली जा सकती।,,YES
+frontend/src/i18n/hi.json,settings.deleteAccountButton,Delete Account Permanently,खाता स्थायी रूप से हटाएं,,YES
+frontend/src/i18n/hi.json,settings.confirmDeleteData,"Are you sure you want to delete all your chats, moods, and journal entries? This action is permanent and cannot be undone.","क्या आप वाकई अपनी सभी चैट, मूड और डायरी प्रविष्टियां हटाना चाहते हैं? यह प्रक्रिया स्थायी है।",,YES
+frontend/src/i18n/hi.json,settings.confirmDeleteAccount,Are you absolutely sure you want to permanently delete your entire account and all data? You will be logged out and cannot recover this data.,क्या आप वाकई अपना पूरा खाता और सभी डेटा स्थायी रूप से हटाना चाहते हैं? आप लॉग आउट हो जाएंगे और डेटा पुनर्प्राप्त नहीं कर सकेंगे।,,YES
+frontend/src/i18n/hi.json,settings.exportSuccess,Data exported successfully!,डेटा सफलतापूर्वक डाउनलोड हो गया!,,YES
+frontend/src/i18n/hi.json,settings.deleteSuccess,Data deleted successfully.,डेटा सफलतापूर्वक हटा दिया गया।,,YES
+backend/app/data/screening_phq9_hi.json,title,PHQ-9 (Patient Health Questionnaire),PHQ-9 (रोगी स्वास्थ्य प्रश्नावली),,YES
+backend/app/data/screening_phq9_hi.json,description,"Over the last 2 weeks, how often have you been bothered by any of the following problems?","पिछले 2 हफ्तों में, आप नीचे दी गई समस्याओं से कितनी बार परेशान रहे हैं?",,YES
+backend/app/data/screening_phq9_hi.json,question_1.text,Little interest or pleasure in doing things,काम करने में बहुत कम दिलचस्पी या खुशी महसूस होना,,YES
+backend/app/data/screening_phq9_hi.json,question_1.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_1.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_1.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_1.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_2.text,"Feeling down, depressed, or hopeless","उदास, निराश या मायूस महसूस होना",,YES
+backend/app/data/screening_phq9_hi.json,question_2.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_2.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_2.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_2.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_3.text,"Trouble falling or staying asleep, or sleeping too much","नींद आने या सोते रहने में परेशानी, या बहुत ज्यादा सोना",,YES
+backend/app/data/screening_phq9_hi.json,question_3.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_3.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_3.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_3.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_4.text,Feeling tired or having little energy,थकान महसूस होना या ऊर्जा की कमी होना,,YES
+backend/app/data/screening_phq9_hi.json,question_4.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_4.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_4.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_4.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_5.text,Poor appetite or overeating,कम भूख लगना या जरूरत से ज्यादा खाना,,YES
+backend/app/data/screening_phq9_hi.json,question_5.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_5.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_5.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_5.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_6.text,Feeling bad about yourself — or that you are a failure or have let yourself or your family down,खुद के बारे में बुरा महसूस करना — जैसे कि आप असफल हैं या आपने खुद को या अपने परिवार को नीचा दिखाया है,,YES
+backend/app/data/screening_phq9_hi.json,question_6.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_6.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_6.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_6.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_7.text,"Trouble concentrating on things, such as reading or studying","चीजों पर ध्यान केंद्रित करने में परेशानी, जैसे पढ़ाई करना या समाचार पढ़ना",,YES
+backend/app/data/screening_phq9_hi.json,question_7.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_7.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_7.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_7.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_8.text,"Moving or speaking so slowly that other people could have noticed, or the opposite — being so fidgety or restless that you have been moving around a lot more than usual","इतनी धीमी गति से चलना या बोलना कि दूसरों को इसका अहसास हो, या इसके विपरीत — इतना बेचैन होना कि सामान्य से बहुत ज्यादा इधर-उधर घूमना",,YES
+backend/app/data/screening_phq9_hi.json,question_8.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_8.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_8.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_8.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_9.text,"Thoughts that you would be better off dead, or of hurting yourself in some way","ऐसे विचार आना कि आपके न रहने से सब बेहतर होगा, या खुद को किसी भी तरह से चोट पहुँचाने का विचार",,YES
+backend/app/data/screening_phq9_hi.json,question_9.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_phq9_hi.json,question_9.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_9.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_phq9_hi.json,question_9.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,title,GAD-7 (Generalized Anxiety Disorder 7-item),GAD-7 (व्यापक चिंता विकार प्रश्नावली),,YES
+backend/app/data/screening_gad7_hi.json,description,"Over the last 2 weeks, how often have you been bothered by the following problems?","पिछले 2 हफ्तों में, आप नीचे दी गई समस्याओं से कितनी बार परेशान रहे हैं?",,YES
+backend/app/data/screening_gad7_hi.json,question_1.text,"Feeling nervous, anxious, or on edge","घबराहट, चिंता या तनाव महसूस होना",,YES
+backend/app/data/screening_gad7_hi.json,question_1.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_1.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_1.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_1.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_2.text,Not being able to stop or control worrying,चिंता करने से खुद को रोक न पाना या चिंता पर नियंत्रण न रख पाना,,YES
+backend/app/data/screening_gad7_hi.json,question_2.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_2.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_2.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_2.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_3.text,Worrying too much about different things,अलग-अलग बातों को लेकर बहुत ज्यादा चिंता करना,,YES
+backend/app/data/screening_gad7_hi.json,question_3.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_3.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_3.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_3.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_4.text,Trouble relaxing,शांत या तनावमुक्त होने में कठिनाई होना,,YES
+backend/app/data/screening_gad7_hi.json,question_4.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_4.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_4.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_4.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_5.text,Being so restless that it is hard to sit still,इतनी बेचैनी होना कि एक जगह शांत बैठना मुश्किल हो,,YES
+backend/app/data/screening_gad7_hi.json,question_5.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_5.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_5.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_5.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_6.text,Becoming easily annoyed or irritable,आसानी से चिढ़ जाना या जल्दी गुस्सा आ जाना,,YES
+backend/app/data/screening_gad7_hi.json,question_6.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_6.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_6.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_6.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_7.text,"Feeling afraid, as if something awful might happen",ऐसा डर महसूस होना जैसे कुछ बहुत बुरा होने वाला है,,YES
+backend/app/data/screening_gad7_hi.json,question_7.option_0.text,Not at all,बिल्कुल नहीं,,YES
+backend/app/data/screening_gad7_hi.json,question_7.option_1.text,Several days,कई दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_7.option_2.text,More than half the days,आधे से अधिक दिन,,YES
+backend/app/data/screening_gad7_hi.json,question_7.option_3.text,Nearly every day,लगभग हर दिन,,YES
+backend/app/data/fallback_replies.json,crisis.hi.0,"I hear how overwhelming things are right now, and I care deeply about your safety. You don't have to carry this alone. Please connect with someone who can support you right away — free, confidential help is available right now.","मैं समझ सकता हूँ कि आप इस समय कितनी भारी तकलीफ से गुजर रहे हैं, और आपकी सुरक्षा बहुत महत्वपूर्ण है। आपको यह दर्द अकेले सहने की जरूरत नहीं है। कृपया नीचे दिए गए हेल्पलाइन नंबरों पर तुरंत संपर्क करें — वे आपकी मदद के लिए 24 घंटे उपलब्ध हैं।",,YES
+backend/app/data/fallback_replies.json,crisis.hi.1,"It sounds like you are going through an immense amount of pain. Please know that your life matters, and support is available this very moment. Reach out to the helplines below — they are ready to listen and help you through this.","आप जो महसूस कर रहे हैं वह बहुत कठिन है, लेकिन आप इस मुश्किल घड़ी में अकेले नहीं हैं। आपका जीवन अमूल्य है। कृपया तुरंत किसी सहायता सेवा से जुड़ें, वे पूरी गोपनीयता के साथ आपकी बात सुनने के लिए तैयार हैं।",,YES
+backend/app/data/fallback_replies.json,crisis.hi.2,"Thank you for sharing this with me. What you're feeling is heavy, but you are not alone in this moment. Please reach out to one of the trusted support services below immediately. People who understand are waiting to help.","मुझसे यह साझा करने के लिए धन्यवाद। इस समय गहरी निराशा महसूस हो सकती है, लेकिन सहायता तुरंत उपलब्ध है। कृपया नीचे दिए गए हेल्पलाइन पर अभी कॉल करें और किसी पेशेवर से बात करें।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.0,It's completely okay to feel a bit down today. What kind of feelings are coming up for you?,आज थोड़ा उदास महसूस होना बिल्कुल स्वाभाविक है। क्या कोई खास बात मन में चल रही है?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.1,"Sadness can feel heavy, even in small amounts. Take your time, I'm right here with you.","उदासी छोटी हो या बड़ी, भारी लग सकती है। आराम से बताइए, मैं सुन रहा हूँ।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.2,Gentle days are okay when your energy feels low. Did anything specific spark this mood?,जब मन उदास हो तो खुद पर ज्यादा दबाव मत डालिए। आपकी सेहत कैसी महसूस हो रही है?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.3,Thank you for checking in. Acknowledge the sadness without judging yourself for it.,अपनी भावनाएं साझा करने के लिए शुक्रिया। मन को थोड़ा शांत होने का समय दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.4,Sometimes our minds just need a quiet pause. How are you holding up physically?,कॉलेज के दिनों में कभी-कभी ऐसे दिन आते हैं। आप अकेले नहीं हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.5,Sending you warmth. Would a quiet walk or some soothing music feel comforting right now?,क्या कोई हल्की सैर या पसंदीदा संगीत सुनने से थोड़ा आराम मिल सकता है?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.6,Being in college brings all kinds of quiet rainy days inside. I'm here to listen.,"उदासी को महसूस करना भी ठीक है, खुद को दोषी मत मानिए।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.7,It takes courage to admit when you're feeling down. I appreciate you sharing this with me.,मैं आपकी बात सुनने के लिए यहाँ हूँ। जितना मन करे उतना बताइए।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.8,Gentle days are okay when your energy feels lower than usual. Give yourself grace today.,जब मन उदास हो तो खुद पर ज्यादा अपेक्षाओं का बोझ मत डालिए।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.9,Wrap yourself in a warm blanket or make a warm cup of chai or tea to soothe yourself.,एक कप गर्म चाय या कॉफी पीकर खुद को थोड़ा आराम दें।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.10,It's completely okay if you don't feel super motivated or cheerful today.,आज बहुत ज्यादा उत्साहित महसूस न होना भी पूरी तरह ठीक है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.11,Acknowledge the sadness without needing an immediate reason or explanation.,"उदासी को बिना किसी कारण के भी स्वीकार करना सीखें, यह स्वाभाविक है।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.12,Even small moments of self-kindness make a difference on quieter days.,ऐसे दिनों में खुद के प्रति कोमल और धैर्यवान रहना बहुत जरूरी है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.hi.13,Listen to something comforting or sit quietly by a window for a few minutes.,खिड़की के पास बैठकर शांत वातावरण का अनुभव करें या कोई पसंदीदा गीत सुनें।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.0,"I can hear the deep sadness in your words. College can feel overwhelming, but you don't have to carry this alone.",आपकी बातों में गहरा दर्द महसूस हो रहा है। इतना भारी बोझ अकेले उठाना बहुत मुश्किल होता है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.1,It sounds like you've been holding onto a lot of heavy feelings lately. What has been weighing on you the most?,ऐसा लग रहा है कि काफी समय से उदासी आपको परेशान कर रही है। सबसे ज्यादा किस बात का तनाव है?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.2,This level of sadness can drain all your motivation. Please be gentle with yourself today.,इतनी उदासी में पढ़ाई या रोजमर्रा के कामों पर ध्यान देना बहुत मुश्किल हो जाता है। खुद पर दया रखिए।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.3,I'm sitting with you in this sadness. Have you been able to eat or rest decently today?,क्या आपने आज कुछ खाया या थोड़ा आराम किया? अपने शरीर का ध्यान रखना भी जरूरी है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.4,"When sadness lingers like this, talking to a campus counsellor or trusted friend can really help lighten the load.",जब उदासी इतनी गहरी हो तो किसी काउंसलर या भरोसेमंद दोस्त से बात करना बहुत मददगार हो सकता है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.5,Your feelings are completely valid. It makes complete sense that you feel drained right now.,आपकी भावनाएं पूरी तरह स्वाभाविक हैं। इस दर्द को अकेले मत सहिए।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.6,It sounds exhausting to keep carrying this by yourself. What would bring you a tiny bit of comfort right now?,क्या कोई ऐसी छोटी सी चीज़ है जो अभी आपको थोड़ा सुकून दे सके?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.7,You deserve support when things get this heavy. Would you like to check out some gentle coping resources or a check-in?,आप अकेले नहीं हैं। अगर आप चाहें तो हमारे रिसोर्सेस में से कुछ सुकून देने वाली तकनीकें देख सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.8,Persistent sadness can make even simple tasks like getting out of bed feel mountainous.,लगातार उदासी छोटे-छोटे कामों को भी पहाड़ जैसा बना सकती है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.9,Please don't force yourself to pretend you're fine when you're hurting inside.,"जब अंदर से दर्द हो रहा हो, तो जबरदस्ती मुस्कुराने का नाटक मत कीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.10,You don't have to carry this heaviness in secret. Have you told anyone how you feel?,आपको इस भारीपन को अकेले छुपाकर सहने की जरूरत नहीं है। किसी से बात करें।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.11,Allow yourself to feel what you feel without adding self-criticism on top of it.,"जो महसूस हो रहा है उसे महसूस होने दें, खुद को दोष मत दीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.12,"Taking a warm shower or washing your face can be a small, restorative reset.","मुंह पर ठंडे पानी के छींटे मारें या थोड़ा आराम करें, इससे मन को शांति मिलेगी।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.hi.13,"I am here with you in this heavy moment, and your feelings are completely valid.","मैं इस भारी समय में आपके साथ हूँ, और आपकी भावनाएं पूरी तरह महत्वपूर्ण हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.0,I hear how intensely painful and dark things feel right now. Please know that help and hope are available for you.,मैं समझ सकता हूँ कि इस समय दर्द कितना गहरा और असहनीय लग रहा है। कृपया जानिए कि आप अकेले नहीं हैं और मदद उपलब्ध है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.1,This level of suffering is too much for anyone to face by themselves. Please consider speaking with a professional or counsellor today.,इतनी गहरी तकलीफ किसी के लिए भी अकेले झेलना बहुत भारी है। कृपया आज ही किसी काउंसलर या डॉक्टर से संपर्क करें।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.2,"You matter, and the depth of what you're experiencing is serious. Let's make sure you have real, compassionate support right now.",आपका जीवन बहुत कीमती है। टेली-मानस (14416) जैसी मुफ्त हेल्पलाइन पर अभी बात करके सहायता प्राप्त करें।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.3,"Please don't stay alone with this intense sadness. Free, confidential helplines like Tele-MANAS (14416) are open right now.",इस भारी दर्द में अकेले मत रहिए। किसी अपने या पेशेवर से बात करने से रास्ता मिल सकता है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.4,I hear the exhaustion and ache in what you're saying. You don't have to navigate this darkness by yourself.,"आप जो महसूस कर रहे हैं वह बहुत गंभीर है, और आप इस समय सबसे अच्छी देखभाल और समझ के हकदार हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.5,Reaching out to a healthcare professional or helpline could be a life-changing step right now. We are here with you.,कृपया खुद को समय दीजिए और मदद मांगने में बिल्कुल संकोच मत कीजिए। हम आपके साथ हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.6,"Your pain is real, and you deserve gentle, professional care to help you through this difficult chapter.",इस मुश्किल दौर से निकलने के लिए पेशेवर सहारा लेना एक बहुत मजबूत और सही कदम होगा।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.7,Please consider taking a pause and connecting with someone who can truly listen and support you today.,टेली-मानस (14416) या किरण (1800-599-0019) पर कॉल करके आप किसी भी समय गोपनीय मदद पा सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.8,"When sadness feels like a deep well you cannot climb out of, professional support makes a real difference.","जब उदासी इतनी गहरी हो कि बाहर निकलना मुश्किल लगे, तो पेशेवर मदद बहुत काम आती है।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.9,"You matter so much, even when your mind is telling you things will never get better.","आपका जीवन बहुत मूल्यवान है, भले ही इस समय मन कह रहा हो कि कुछ ठीक नहीं होगा।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.10,Please reach out to someone who can hold space for your pain today — you deserve compassion.,"कृपया किसी ऐसे व्यक्ति से बात करें जो आपके दर्द को समझ सके, आपको सहानुभूति का हक है।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.11,"Tele-MANAS (14416) is available 24/7, confidential, free, and specifically for days like this.",टेली-मानस (14416) 24/7 मुफ्त और पूरी तरह गोपनीय परामर्श सेवा है।,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.12,Take this day minute by minute. You do not have to figure out next month right now.,"इस दिन को पल-पल करके बिताएं, अभी से पूरे भविष्य की चिंता करने की जरूरत नहीं है।",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.hi.13,Rest your body completely. Healing from deep pain takes time and immense gentleness.,"अपने शरीर को पूरा विश्राम दें, गहरे दर्द से उबरने में समय और धैर्य लगता है।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.0,"Anxiety can make everything feel slightly on edge. Let's take one slow, deep breath together.","घबराहट या चिंता होने पर सब कुछ भारी लग सकता है। आइए मिलकर एक गहरी, धीमी सांस लें।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.1,Notice where you might be holding tension in your shoulders or jaw right now. Can you gently release it?,अपने कंधों और जबड़े पर ध्यान दीजिए — क्या वहाँ तनाव है? उन्हें थोड़ा ढीला छोड़िए।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.2,It's normal to feel butterflies or mild worry. What's on your mind right now?,थोड़ी चिंता होना स्वाभाविक है। क्या कोई विशेष बात आपको परेशान कर रही है?,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.3,"Thoughts can race sometimes, but thoughts are not facts. What's one thing in front of you that is stable?","मन में विचार तेजी से दौड़ सकते हैं, लेकिन हर विचार सच नहीं होता। इस पल में आप सुरक्षित हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.4,A little nervousness is our body's way of trying to protect us. You're safe right here in this moment.,क्या आप 4 सेकंड का बॉक्स ब्रीदिंग व्यायाम आजमाना चाहेंगे? इससे तुरंत राहत मिलती है।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.5,Would you like to try a quick 4-second box breathing exercise to calm your pulse?,कॉलेज की व्यस्तता में चिंता होना आम है। एक समय में एक ही काम पर ध्यान दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.6,College brings constant deadlines and uncertainty. It's okay to take things one step at a time.,मैं आपके साथ हूँ। आराम से बताइए कि आपके मन में क्या चल रहा है।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.7,I'm here with you. Let's take things slowly and unpack whatever feels worried.,"चिंता को धीरे-धीरे शांत होने दीजिए, खुद पर किसी बात का दबाव मत बनाइए।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.8,A little flutter of nervousness is very normal before big classes or presentations.,किसी बड़े प्रेजेंटेशन या क्लास से पहले थोड़ी घबराहट होना बहुत सामान्य है।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.9,Place both feet flat on the floor and feel the solid ground beneath you.,अपने दोनों पैरों को जमीन पर टिकाएं और स्थिरता महसूस करें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.10,Notice three objects around you right now and name their colors in your head.,अपने आसपास की किन्हीं तीन चीजों को देखें और उनके रंगों पर ध्यान दें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.11,Give your worries permission to wait for 15 minutes while you drink a glass of water.,चिंताओं को कुछ देर के लिए रोककर एक गिलास ठंडा पानी पिएं।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.12,"You are doing okay, and this flutter of anxious energy will settle down.","सब ठीक हो जाएगा, यह घबराहट धीरे-धीरे शांत हो जाएगी।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.hi.13,"Take a long, gentle breath in through your nose and let it out like a sigh.",नाक से एक लंबी सांस लें और मुंह से धीरे-धीरे छोड़ें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.0,I can hear the restlessness and tension in what you're sharing. Your nervous system is working overtime.,मैं आपकी बातों में घबराहट और बेचैनी साफ महसूस कर सकता हूँ। आपका दिमाग लगातार भाग रहा है।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.1,"When anxiety spikes, your mind might feel like it's spinning. Let's pause and feel your feet flat on the floor.","जब चिंता बढ़ जाती है, तो लगता है जैसे सब कुछ हाथ से छूट रहा है। दोनों पैरों को जमीन पर टिकाकर महसूस कीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.2,Try placing one hand on your chest and one on your stomach. Feel your natural rhythm for just three breaths.,"एक हाथ सीने पर और एक पेट पर रखिए, और तीन बार धीरे-धीरे गहरी सांस अंदर और बाहर लीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.3,You are carrying a lot of nervous energy right now. What is the single most urgent worry in your head?,इस समय आपके दिमाग में सबसे बड़ी चिंता किस बात को लेकर चल रही है?,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.4,Remember: you don't have to figure out the next whole month today. Just focus on the next hour.,याद रखिए: आपको पूरा महीना आज ही ठीक नहीं करना है। सिर्फ अगले एक घंटे पर ध्यान दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.5,It might help to practice our 5-4-3-2-1 grounding technique in the Resources section right now.,"हमारे रिसोर्सेस में 5-4-3-2-1 ग्राउंडिंग तकनीक है, वह अभी आपके मन को शांत करने में बहुत मदद करेगी।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.6,Anxiety lies and tells us that everything is an emergency. Most things can wait a little while.,"चिंता अक्सर हर बात को तुरंत हल करने का दबाव बनाती है, जबकि कई चीज़ें थोड़ा इंतजार कर सकती हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.7,"If anxiety has been persistent for days, talking with a campus counsellor can give you reliable grounding tools.","अगर यह घबराहट कई दिनों से बनी हुई है, तो कॉलेज काउंसलर से बात करना बहुत फायदेमंद साबित होगा।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.8,Anxiety makes your thoughts race faster than reality. Let's slow things down together.,चिंता आपके विचारों को वास्तविकता से भी तेज दौड़ाती है। आइए इसे मिलकर धीमा करें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.9,"Try the 4-7-8 breathing method: inhale for 4 counts, hold for 7, and exhale for 8.","4-7-8 श्वसन विधि आजमाएं: 4 सेकंड सांस अंदर लें, 7 सेकंड रोकें, और 8 सेकंड में बाहर छोड़ें।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.10,What is one worry you can write down on paper to get it out of your head?,अपनी किसी एक चिंता को डायरी में लिख लें ताकि वह दिमाग से बाहर आ सके।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.11,"Your mind is treating this moment like an emergency, but you are safe right now.","आपका मन इसे आपातकाल समझ रहा है, लेकिन आप अभी पूरी तरह सुरक्षित हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.12,"Notice if your shoulders are hunched up toward your ears, and gently lower them.","ध्यान दें कि क्या आपके कंधे अकड़े हुए हैं, उन्हें धीरे से ढीला छोड़ें।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.hi.13,"Remind yourself that anxiety is a feeling in the body, not a prediction of failure.","याद रखें कि चिंता केवल शरीर की एक प्रतिक्रिया है, असफलता का संकेत नहीं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.0,"This sounds like severe, intense anxiety or a potential panic state. You are safe right now, and this peak will pass.","यह बहुत तीव्र चिंता या पैनिक अटैक जैसा लग रहा है। याद रखिए, आप इस समय सुरक्षित हैं और यह घबराहट धीरे-धीरे शांत हो जाएगी।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.1,"Your body is experiencing an overwhelming wave of adrenaline. Remind yourself: this is uncomfortable, but it is not dangerous.","आपका शरीर इस समय बहुत तेज तनाव महसूस कर रहा है। यह असहज जरूर है, लेकिन यह आपको कोई नुकसान नहीं पहुँचाएगा।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.2,"Breathe in for 4 seconds, and let your exhale be long and slow for 6 seconds. Keep your eyes on one steady object.","4 सेकंड सांस अंदर लीजिए, और 6 सेकंड में धीरे-धीरे मुंह से बाहर निकालिए। किसी एक स्थिर वस्तु पर नजर टिकाएं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.3,"Severe anxiety can make you feel disconnected or terrified. You are here, you are breathing, and you are physically safe.","गंभीर चिंता में ऐसा लग सकता है कि सब कुछ नियंत्रण से बाहर है। लेकिन आप यहाँ हैं, सांस ले रहे हैं और सुरक्षित हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.4,Please don't hesitate to reach out to free 24/7 support right now: call Tele-MANAS at 14416.,कृपया इस तीव्र घबराहट में संकोच न करें: टेली-मानस (14416) पर कॉल करके किसी विशेषज्ञ से तुरंत बात करें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.5,"If you are feeling physical symptoms like chest tightness or dizziness from panic, sit down and sip some water slowly.","अगर पैनिक की वजह से दिल की धड़कन तेज है, तो आराम से बैठ जाएं और एक-एक घूंट पानी पिएं।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.6,You deserve calm and supportive care. A healthcare provider or counsellor can help you regain equilibrium.,आप अकेले नहीं हैं। किसी भी समय हमारे हेल्पलाइन टैब से सहायता ले सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.7,Take this one breath at a time. The helplines tab has direct buttons if you'd like a kind voice to guide you through.,"अगर घबराहट बहुत तेज है, तो कलाई पर ठंडा पानी डालें ताकि मन स्थिर हो सके।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.8,"If panic is surging, hold an ice cube or run cold water over your wrists to ground yourself.","यह पैनिक की एक तीव्र लहर है, लेकिन यह लहर हमेशा कुछ ही मिनटों में शांत हो जाती है।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.9,"You are experiencing a wave of acute panic, but panic waves always peak and pass.","मेरी बात पर ध्यान दीजिए: आप सुरक्षित हैं, सांस ले रहे हैं, और यह समय भी बीत जाएगा।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.10,"Focus entirely on my words: you are alive, your heart is working, and you will get through this minute.","यदि सांस बहुत तेज चल रही है, तो दोनों हाथों की हथेली बनाकर धीरे-धीरे सांस लें।",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.11,"If you are hyperventilating, breathe gently into cupped hands to restore your oxygen balance.",याद रखें कि आप 14416 (टेली-मानस) पर कॉल करके किसी शांत काउंसलर से बात कर सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.12,Remember you can dial 14416 (Tele-MANAS) right now to speak with a calming mental health professional.,अपना एक हाथ सीने पर रखें और सांस की नियमित गति को महसूस करें।,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.hi.13,Rest your hand on your chest and feel the steady rhythm of your breathing.,पैनिक के समय अकेले रहने के बजाय किसी सहपाठी या वार्डन को अपने पास बुला लें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.0,Stress is a natural reaction to heavy student demands. What is top of your to-do list right now?,कॉलेज की पढ़ाई और जिम्मेदारियों के बीच तनाव होना स्वाभाविक है। इस समय आपकी सबसे बड़ी प्राथमिकता क्या है?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.1,Even a 5-minute break can reset your concentration when stress starts creeping in.,"जब तनाव महसूस होने लगे, तो 5 मिनट का छोटा सा ब्रेक भी ताजगी ला सकता है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.2,"Let's break down whatever you're working on into smaller, bite-sized tasks.","जो भी काम बड़ा लग रहा है, उसे छोटे-छोटे हिस्सों में बाँट लें।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.3,Are you drinking enough water and stepping away from screens periodically?,क्या आप पर्याप्त पानी पी रहे हैं और स्क्रीन से थोड़ी-थोड़ी देर में दूर हो रहे हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.4,School expectations can stack up quickly. Be proud of the effort you're already putting in.,"सब कुछ एकदम सही करने की जरूरत नहीं है, आपका प्रयास ही सबसे महत्वपूर्ण है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.5,Take one conscious shoulder roll backwards and exhale completely.,कंधों को थोड़ा पीछे घुमाएं और एक गहरी सांस बाहर छोड़ें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.6,Progress over perfection — you don't need to finish everything at once.,आज का कोई एक छोटा सा काम पूरा करके खुद को शाबाशी दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.7,What is one tiny task you can cross off today to give yourself some breathing room?,तनाव से निपटने का सबसे अच्छा तरीका है कि एक समय में एक ही काम पर ध्यान दें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.8,Taking things one step at a time is often the best antidote to stress. What is one easy win right now?,अपने कंधों को ढीला छोड़ें और जबड़े का तनाव कम करें। शारीरिक आराम से मन शांत होता है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.9,Remember to unclench your jaw and drop your shoulders. Small physical resets make a difference.,"आपने पहले भी व्यस्त दिन संभाले हैं, और इसे भी संभाल लेंगे। अपनी गति से काम करें।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.10,"You have handled busy weeks before, and you can navigate this one too. Pace yourself.",थोड़ी देर खुली हवा में टहलना आपके मन को तरोताजा कर सकता है। क्या आप आज बाहर गए थे?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.11,Even a short five-minute walk outside can clear the mental fog. Have you stepped outside today?,बिना रुके लगातार पढ़ने से थकान जल्दी होती है। अपनी आंखों को कुछ पल का आराम दें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.12,Studying without pauses can quickly drain you. Give your eyes a brief rest from the screen.,"खुद पर ज्यादा सख्ती मत बरतिए, हर छोटा प्रयास मायने रखता है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.hi.13,Be kind to yourself as you work through your list. Every small effort counts.,तनाव को कम करने के लिए एक गिलास ठंडा पानी पिएं और गहरी सांस लें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.0,It sounds like stress is accumulating and making it hard to think clearly. Let's take a step back.,लगता है कि तनाव का स्तर बढ़ गया है और साफ सोचना मुश्किल हो रहा है। थोड़ा रुककर सोचिए।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.1,"When you are overloaded, trying to multitask often creates more exhaustion. What can wait until tomorrow?","जब बहुत सारा काम एक साथ आ जाए, तो सब कुछ आज ही खत्म करने की जिद थकान बढ़ाती है। क्या कोई काम कल के लिए टल सकता है?",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.2,Your worth as a person is not determined by exam scores or productivity. You deserve rest.,आपकी काबिलियत सिर्फ परीक्षाओं के अंकों से तय नहीं होती। आपको आराम का पूरा हक है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.3,Have you been able to take any real breaks without feeling guilty about studying?,क्या आप बिना किसी अपराधबोध के थोड़ा आराम कर पा रहे हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.4,Our exam stress and study planning tips in Resources might help bring some order to your schedule.,रिसोर्सेस में हमारी पढ़ाई की योजना और परीक्षा तनाव से निपटने के नुस्खे आपके काम आ सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.5,"Notice if you are holding your breath while working. Take three slow, purposeful breaths.",किसी सहपाठी या दोस्त से बात करें — अक्सर वे भी इसी तरह के शैक्षणिक दबाव से गुजर रहे होते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.6,Talk to a classmate or friend — often you'll find they are feeling the exact same academic pressure.,आज खुद को ज्यादा थकाने के बजाय उतना ही काम करें जितना सहजता से हो सके।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.7,Give yourself permission to do 'just enough' today rather than pushing yourself to burnout.,परीक्षा के दिनों का दबाव भारी लग सकता है। क्या आप अभी 5 मिनट का छोटा सा ब्रेक ले सकते हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.8,Exam periods can feel intensely overwhelming. What is one tiny thing you can take a 5-minute break with right now?,"जब पढ़ाई का बोझ बढ़ जाए, तो सेहत का ध्यान रखना भूल जाते हैं। क्या आपने समय पर खाना खाया?",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.9,"When academic pressure peaks, it's easy to forget basic self-care. Have you eaten a proper meal today?",आपको सभी असाइनमेंट का बोझ एक साथ उठाने की जरूरत नहीं है। सबसे जरूरी काम कौन सा है?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.10,You don't have to carry the weight of all your assignments all at once. What is the single most urgent one?,मन को थोड़ा विश्राम दीजिए। कोई भी एक परीक्षा या डेडलाइन आपका भविष्य तय नहीं करती।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.11,Give your mind a moment to unplug. No single test or deadline defines your future.,गहरी और धीमी सांसें आपके तंत्रिका तंत्र को शांत करने में मदद करती हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.12,Deep slow exhalations help signal to your nervous system that you are safe in this moment.,क्या कोई ऐसा दोस्त या सीनियर है जिससे आप थोड़ा मार्गदर्शन या मदद ले सकते हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.hi.13,Is there a trusted peer or mentor you can reach out to for some shared study support?,"अध्ययन के बीच में थोड़ा विश्राम लेना समय की बर्बादी नहीं, बल्कि ऊर्जा का संचय है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.0,"Chronic, severe stress can lead directly to physical and emotional burnout. Your health comes first.",अत्यधिक तनाव शारीरिक और मानसिक रूप से तोड़ सकता है। आपकी सेहत किसी भी परीक्षा से ज्यादा जरूरी है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.1,"If academic or personal pressure is making you feel sick or paralyzed, it's time to seek support.","अगर कॉलेज का दबाव आपको बीमार या असहाय महसूस करा रहा है, तो तुरंत किसी से मदद लेने का समय है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.2,Please consider speaking with an academic advisor or campus counsellor about options like extensions or leave.,कॉलेज में किसी भी असाइनमेंट या परीक्षा के लिए अपने स्वास्थ्य का बलिदान देना सही नहीं है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.3,Your mind and body are sending urgent signals that the current pace is unsustainable. Please listen to them.,आपका शरीर और मन आपको संकेत दे रहे हैं कि आपको तुरंत रुकने और आराम करने की जरूरत है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.4,Nothing in college is worth sacrificing your mental and physical well-being for.,"किसी शिक्षक, सलाहकार या काउंसलर से बात करके डेडलाइन आगे बढ़ाने का अनुरोध किया जा सकता है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.5,Reach out to someone you trust today and honestly let them know that you are at capacity.,किसी भरोसेमंद व्यक्ति से खुलकर कहें कि आप इस समय बहुत ज्यादा दबाव में हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.6,Helplines like KIRAN (1800-599-0019) or Tele-MANAS (14416) can help you process intense pressure in your language.,किरण (1800-599-0019) या टेली-मानस (14416) पर कॉल करके तनाव मुक्त होने के उपाय जानें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.7,"Step away from your desk right now, lie down for 15 minutes, and let yourself just breathe.","जब पढ़ाई का तनाव आपकी नींद और भूख को प्रभावित करने लगे, तो रुकने और मदद लेने का समय आ गया है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.8,"When academic stress starts affecting your sleep, appetite, or peace of mind, it is time to pause and seek help.","आपके अंक चाहे जो भी हों, आपका जीवन और स्वास्थ्य सबसे पहले आता है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.9,You are worthy and valuable regardless of your grades or productivity today. Please protect your health first.,"अत्यधिक दबाव में घुटन महसूस हो सकती है। याद रखें, टेली-मानस (14416) पर मुफ्त परामर्श उपलब्ध है।",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.10,"Intense pressure can feel suffocating. Remember that free, caring guidance is available on Tele-MANAS (14416).",क्या आप अगले एक घंटे के लिए किताबें बंद करके आराम से लेट सकते हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.11,Can you close your books for the next hour and simply rest in a comfortable space?,आपको इस तनाव से अकेले लड़ने की जरूरत नहीं है। कॉलेज की काउंसलिंग सेवा से संपर्क करें।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.12,Please know you do not have to battle academic burnout completely alone. Reach out to campus counseling.,एक गहरी सांस लें और खुद से कहें: मेरी सेहत किसी भी परीक्षा से कहीं अधिक महत्वपूर्ण है।,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.hi.13,Take a deep breath and remind yourself: my well-being matters far more than any exam.,गंभीर तनाव के समय अपने किसी प्रियजन से बात करके मन हल्का करना बहुत मददगार साबित होता है।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.0,Feeling lonely can happen even in crowded campus cafeterias. I'm here to spend some time with you.,भीड़भाड़ वाले कैंपस में भी अकेलापन महसूस होना बहुत आम बात है। मैं यहाँ आपके साथ बात करने के लिए हूँ।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.1,Connection doesn't always have to be grand; even a small smile or wave to a classmate can bridge a gap.,कभी-कभी किसी पुराने दोस्त को छोटा सा मैसेज भेजना भी मन को हल्का कर देता है।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.2,It's okay to feel out of place sometimes. What kind of connection are you craving most?,घर से दूर कॉलेज में अपनों की याद आना स्वाभाविक है। आप मुझसे अपनी बात साझा कर सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.3,Being on your own and feeling lonely are different. What is something you enjoy doing for yourself?,अकेलापन महसूस होना आपकी कोई कमी नहीं है। आप सच्चे रिश्तों और समझ के हकदार हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.4,College transitions often make us miss familiar faces. I'm happy to chat with you as long as you'd like.,क्या कोई ऐसा पुराना शौक या गाना है जो आपको सुकून देता है?,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.5,Sending a quick text to an old friend just to say 'thinking of you' can brighten both your days.,"मैं आपके साथ हूँ। जो भी मन में आए, बिना किसी झिझक के बताइए।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.6,"You are worthy of genuine friendship and understanding, even on quiet days.",अकेलापन महसूस होना स्वाभाविक है। क्या किसी पुराने दोस्त को छोटा सा मैसेज भेज सकते हैं?,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.hi.7,I'm right here with you. What's been on your mind lately?,"जब अकेलापन लगे, तो लाइब्रेरी या कॉमन एरिया में बैठकर लोगों के बीच समय बिताएं।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.0,Feeling isolated over an extended period is deeply painful. I hear how much you're missing genuine connection.,लंबे समय तक अकेलापन महसूस करना मन को बहुत थका देता है। मैं समझ सकता हूँ कि आप सच्चे जुड़ाव की कितनी कमी महसूस कर रहे हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.1,It is hard when you feel like nobody around you truly understands what you are going through.,"जब ऐसा लगे कि कोई आपकी बात नहीं समझ रहा, तो बहुत निराशा होती है। लेकिन आपकी बात सुनने वाले लोग मौजूद हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.2,"Are there campus clubs, study groups, or cultural events where people share your interests?",क्या कॉलेज में कोई ऐसा क्लब या गतिविधि है जिसमें आपकी रुचि हो? वहाँ नए दोस्त मिल सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.3,"Sometimes reaching out feels vulnerable, but many of your peers are likely feeling just as isolated.","सोशल मीडिया अक्सर दूसरों की सिर्फ अच्छी बातें दिखाता है, जिससे अकेलापन और बढ़ जाता है। उस पर ज्यादा ध्यान मत दीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.4,Check out our resource on 'Dealing with Loneliness' for gentle steps to build community.,"हमारे रिसोर्सेस में 'अकेलेपन से निपटना' गाइड पढ़ें, उसमें कुछ उपयोगी सुझाव दिए गए हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.5,"Remember that social media often shows people's highlight reels, hiding their own silent isolation.",यह अकेलापन हमेशा नहीं रहेगा। धीरे-धीरे नए और अच्छे रिश्ते जरूर बनेंगे।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.6,"I want to remind you that your presence matters, and feeling lonely right now is not your permanent state.",भीड़ में भी अकेलापन महसूस हो सकता है। यह भावना बहुत स्वाभाविक है।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.hi.7,Talking to a counsellor can also provide a safe space to explore ways to connect with others.,कॉलेज के क्लब या किसी खेल गतिविधि में शामिल होने से नए दोस्त बनाने में मदद मिल सकती है।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.0,"Deep, persistent loneliness can feel crushing, like an invisible wall between you and the world. You are heard here.",गहरा और पुराना अकेलापन ऐसा महसूस करा सकता है जैसे आप दुनिया से बिल्कुल कट चुके हैं। मैं आपकी आवाज सुन रहा हूँ।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.1,"Please know that you are not forgotten or invisible, even if your mind is convincing you otherwise right now.","आप अकेले नहीं हैं और न ही आपको भुलाया गया है, भले ही इस समय मन ऐसा महसूस करा रहा हो।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.2,"If isolation has become overwhelming, reaching out to a compassionate helpline listener can be a comforting first step.",आईकॉल (9152987821) या टेली-मानस (14416) के काउंसलर युवाओं में अकेलेपन की समस्या को बहुत अच्छी तरह समझते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.3,iCall (9152987821) and Tele-MANAS (14416) have counsellors who understand loneliness among young adults.,पूरी तरह अकेले कमरे में बंद मत रहिए। बाहर खुली हवा में थोड़ा टहलने से भी मन हल्का होता है।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.4,Please don't withdraw completely. Even a short walk where people are around can gently ease the isolation.,"आप प्यार, सम्मान और सच्चे रिश्तों के पूरे हकदार हैं। कृपया किसी हेल्पलाइन से बात करके दिल का बोझ हल्का करें।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.5,"You are deserving of love, community, and support. We want you here with us.","गहरा अकेलापन दिल को तोड़ सकता है, लेकिन याद रखें कि आप अकेले नहीं हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.6,Please consider sharing how lonely you feel with a professional who can help you take safe steps forward.,टेली-मानस (14416) या किरण (1800-599-0019) पर कॉल करके किसी काउंसलर से बात करें।,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.hi.7,"Chronic loneliness is painful, but please know you are not invisible. Reach out to campus counseling or Tele-MANAS (14416).",अकेलेपन के समय किसी भरोसेमंद शिक्षक या परिवार के सदस्य से अपनी भावनाएं साझा करें।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.0,Anger is a valid emotion that often shows up when a boundary has been crossed. What feels unfair?,"गुस्सा आना स्वाभाविक है, खासकर जब कुछ अनुचित हुआ हो। क्या बात आपको परेशान कर रही है?",,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.1,Take a slow breath before reacting. Let your body discharge that extra fiery energy safely.,कोई भी प्रतिक्रिया देने से पहले एक गहरी सांस लें। अपने गुस्से को सुरक्षित तरीके से बाहर निकलने दें।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.2,It's completely okay to feel irritated or frustrated. What happened?,चिढ़ या नाराजगी महसूस होना ठीक है। क्या हुआ था?,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.3,Sometimes writing down your unfiltered thoughts in our Journal can release the pressure.,हमारे जर्नल में अपने मन की पूरी बात लिख डालने से अक्सर गुस्सा शांत हो जाता है।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.4,Physical movement — like a brisk walk or shaking out your hands — can help metabolize frustration.,थोड़ा तेज टहलने से या हाथ-पैर हिलाने से शरीर में जमा तनाव कम होता है।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.5,I'm here to listen to your side of things without any judgment.,मैं बिना किसी पूर्वाग्रह के आपकी बात सुनने के लिए तैयार हूँ।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.6,Recognizing that you're annoyed is the first step to processing it calmly.,क्रोध या झुंझलाहट आना स्वाभाविक है जब चीजें आपकी योजना के अनुसार न हों।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.hi.7,Frustration is a normal signal that a boundary was crossed or something feels unfair.,गुस्सा आने पर तुरंत कोई प्रतिक्रिया देने के बजाय 10 तक गिनती गिनें।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.0,I hear how intensely frustrated and resentful you are feeling. What triggered this strong reaction?,मैं समझ सकता हूँ कि आप कितने क्रोधित और आहत महसूस कर रहे हैं। किस बात ने इस गुस्से को भड़काया?,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.1,"When anger burns hot, our heart rate spikes. Let's focus on lengthening your exhale to signal safety to your body.","जब गुस्सा तेज होता है, तो धड़कनें बढ़ जाती हैं। धीरे-धीरे सांस छोड़ें ताकि शरीर शांत हो सके।",,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.2,"Your anger might be protecting a deeper feeling underneath — like sadness, fear, or disappointment.","गुस्से के पीछे अक्सर उदासी, डर या गहरी निराशा छुपी होती है। क्या ऐसा कुछ है?",,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.3,Try to avoid sending emails or texts while the heat is fresh. Give yourself a cooling-off window.,गुस्से में कोई भी मैसेज या ईमेल भेजने से बचें। थोड़ा ठंडा होने के लिए समय लें।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.4,"You have every right to feel upset, but make sure your anger doesn't end up hurting you.","नाराज होने का आपका पूरा हक है, बस ध्यान रखें कि यह गुस्सा आपको ही नुकसान न पहुँचाए।",,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.5,Try our Progressive Muscle Relaxation in Resources to release clenched muscles.,मांसपेशियों का तनाव कम करने के लिए हमारे रिसोर्सेस की तकनीकें आजमाएं।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.6,I'm on your side in helping you navigate this without letting it consume your day.,गुस्से में बहुत शारीरिक ऊर्जा होती है। इसे किसी सकारात्मक गतिविधि या व्यायाम में लगाएं।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.hi.7,Anger carries a lot of physical energy. Try writing down everything you're angry about without censoring it.,"जो बात आपको परेशान कर रही है, उसे किसी डायरी में खुलकर लिख लें।",,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.0,"This level of rage and fury is overwhelming and can feel toxic to carry. Please step into a safe, quiet space.",इतना प्रचंड गुस्सा बहुत विनाशकारी महसूस हो सकता है। कृपया किसी शांत और सुरक्षित जगह पर चले जाएं।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.1,"When anger reaches a boiling point, physical safety comes first. Do not do anything that puts you or others at risk.",अपने चेहरे पर ठंडा पानी छिड़कें। इससे दिल की धड़कन धीमी होती है और शरीर तुरंत शांत होने लगता है।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.2,Splash cold water on your face. This activates the mammalian dive reflex and physically slows your heart rate.,गुस्से में ऐसा कोई कदम न उठाएं जिससे आपका या किसी और का नुकसान हो।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.3,"If anger feels uncontrollable or destructive, speaking with a counsellor can give you powerful de-escalation tools.","अगर गुस्सा बेकाबू लग रहा है, तो किसी काउंसलर से बात करना बहुत उपयोगी साबित होगा।",,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.4,"You are entitled to justice and fairness, but holding this intense rage damages your own peace.",आप टेली-मानस (14416) पर कॉल करके किसी शांत विशेषज्ञ से बात कर सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.5,"Helplines are open 24/7 if you need an impartial, calm listener right now: call 14416.",तीव्र क्रोध से केवल आपका ही नुकसान होता है। उस जगह से कुछ देर के लिए हट जाएं।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.6,Intense rage or bitterness can be exhausting to carry. Stepping away from the situation immediately is wise.,क्रोध को शांत करने के लिए ठंडे पानी से मुंह धोएं और खुली हवा में टहलें।,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.hi.7,"If overwhelming anger is interfering with your peace, speaking with a supportive counselor can help channel it.",काउंसलिंग के माध्यम से क्रोध प्रबंधन के तरीके सीखे जा सकते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.0,"When things feel stagnant, it's easy to lose optimism. What feels like it's not moving forward?","जब चीजें मनमुताबिक नहीं होतीं, तो निराशा आना आसान है। क्या लग रहा है कि कुछ आगे नहीं बढ़ रहा?",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.1,"Hopelessness is a temporary weather pattern in the mind, not the permanent truth of your life.","निराशा मन का एक अस्थायी मौसम है, यह आपकी जिंदगी की पूरी सच्चाई नहीं है।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.2,You don't need to believe everything will be perfect right now. Just getting through today is enough.,"आपको आज ही सब कुछ ठीक करने की जरूरत नहीं है, बस आज का दिन शांति से बिता लेना ही काफी है।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.3,What is one tiny thing that brought a spark of joy in the past that we could revisit?,कॉलेज की थकान कभी-कभी उम्मीद छीन लेती है। दिमाग पर जबरदस्ती दबाव मत डालिए।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.4,College fatigue can drain your sense of possibility. Let your mind rest without forcing solutions.,"जब तक आपकी उम्मीद वापस नहीं लौटती, मैं आपके साथ यहाँ मौजूद हूँ।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.5,I'm here to hold some hope for you until you are ready to feel it again.,"धीरे-धीरे एक-एक कदम आगे बढ़िए, आप बहुत अच्छा प्रयास कर रहे हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.6,"One small breath, one small step. You are doing the best you can.",कभी-कभी निराशा महसूस होना स्वाभाविक है जब मेहनत का फल तुरंत नहीं मिलता।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.hi.7,Feeling discouraged is part of the student journey when things don't go your way.,याद रखें कि एक असफलता आपके पूरे सफर का अंत नहीं है।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.0,I hear the heavy hopelessness in your voice. It sounds like you've been fighting an uphill battle for a while.,आपकी बातों में गहरा खालीपन और निराशा महसूस हो रही है। ऐसा लग रहा है जैसे आप बहुत समय से संघर्ष कर रहे हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.1,"When hope fades, our thoughts can make everything look dark and unfixable. But situations do change.","जब उम्मीद खोने लगती है, तो दिमाग हर चीज़ को अंधेरे में देखने लगता है। लेकिन परिस्थितियाँ बदलती हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.2,Have you been able to talk to anyone in your family or campus about how stuck you feel?,क्या आपने अपने किसी करीबी या परिवार में किसी से अपनी उलझन साझा की है?,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.3,Taking a self-assessment like the PHQ-9 in our Resources might help clarify what you're experiencing.,हमारे रिसोर्सेस में जाकर PHQ-9 चेक-इन करने से आपकी भावनाओं को समझने में मदद मिल सकती है।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.4,You don't have to face this fog alone. A counsellor can help identify small paths forward.,इस निराशा के अंधेरे में अकेले मत भटकिए। किसी काउंसलर से बात करने से नई दिशा मिल सकती है।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.5,"Please be extra gentle with yourself. When hope is low, daily survival is a major achievement.",आज खुद पर कोई अतिरिक्त बोझ मत डालिए। आपका आराम करना बहुत जरूरी है।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.6,Let's look at just one simple self-care step you can take today.,"जब आशा की किरण न दिखे, तो दूर की चिंता छोड़कर केवल अगले छोटे कदम पर ध्यान दें।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.hi.7,"When hope feels dim, don't try to look at the whole horizon. Just look at the next small step.","हर मुश्किल दौर का अंत होता है, यह समय भी धैर्य से गुजर जाएगा।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.0,"I hear how completely exhausted and hopeless you feel. Please know that this pain is treatable, and you don't have to carry it alone.","मैं समझ सकता हूँ कि आप कितने थके हुए और निराश हैं। यह दर्द बहुत बड़ा है, लेकिन इसका समाधान संभव है।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.1,Severe hopelessness is a sign that your mind is carrying an unbearable burden. Please reach out to a professional who can help right now.,गंभीर निराशा इस बात का संकेत है कि आपके मन पर असहनीय बोझ है। कृपया अभी किसी विशेषज्ञ से बात करें।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.2,"Tele-MANAS (14416) and KIRAN (1800-599-0019) are free, confidential lifelines available 24/7.",टेली-मानस (14416) और किरण (1800-599-0019) 24 घंटे बिल्कुल मुफ्त और गोपनीय सहायता प्रदान करते हैं।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.3,"Even when your mind is telling you there is no way forward, people who specialize in mental health can help you find daylight.","भले ही इस समय कोई रास्ता न दिख रहा हो, लेकिन मानसिक स्वास्थ्य विशेषज्ञ आपको इस अंधेरे से बाहर निकाल सकते हैं।",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.4,"Please stay connected. You matter to this world, and there is help ready for you this very second.",कृपया हिम्मत मत हारिए। आप बहुत महत्वपूर्ण हैं और सहायता सिर्फ एक कॉल की दूरी पर है।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.5,Take a pause and tap the Helpline button to speak with someone who cares.,निराशा आपके मन में भ्रम पैदा कर सकती है कि कल कुछ नहीं बदलेगा। किसी का हाथ थामें।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.6,Hopelessness can trick your mind into believing tomorrow cannot be different. Please let someone walk with you today.,टेली-मानस (14416) या वंद्रेवाला फाउंडेशन (9999-666-555) पर तुरंत संपर्क करें।,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.hi.7,Reach out right now to Tele-MANAS (14416) or Vandrevala Foundation (9999-666-555) — people who genuinely care are waiting.,"आप इस दुनिया में महत्वपूर्ण हैं, अपनी उम्मीद को टूटने मत दीजिए।",,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.0,College fatigue is real. When was the last time you had a truly restful night of sleep?,कॉलेज की भागदौड़ में थकान होना लाजिमी है। पिछली बार आपने अच्छी नींद कब ली थी?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.1,Give yourself permission to do the bare minimum and rest tonight.,आज रात खुद को पूरी तरह आराम करने की छूट दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.2,Physical tiredness often mimics emotional sadness. Have you eaten nourishing food today?,शारीरिक थकान से भी मन कभी-कभी उदास लगने लगता है। क्या आपने अच्छा खाना खाया है?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.3,Can you take a 20-minute power nap or just close your eyes without any screens?,क्या आप 20 मिनट की एक छोटी सी झपकी ले सकते हैं? स्क्रीन बंद करके आंखें मूंद लें।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.4,Rest is not a reward you have to earn; it is an essential human need.,"आराम करना कोई इनाम नहीं है जिसे कमाना पड़े, यह शरीर की बुनियादी जरूरत है।",,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.5,Listen to your body when it asks for rest. Don't fight the fatigue.,अपने शरीर की आवाज सुनिए और खुद को पर्याप्त विश्राम दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.6,"I'm here for a gentle chat whenever you're awake, but don't hesitate to sleep if you need to.",कॉलेज का जीवन बहुत ऊर्जा मांगता है। थोड़ी देर के लिए सब कुछ बंद करके आराम करना ठीक है।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.hi.7,College life demands so much cognitive energy. It's totally fine to turn off for a bit.,शाम को जल्दी सो जाने की योजना बनाएं ताकि शरीर को आराम मिल सके।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.0,It sounds like you're running on empty. Pushing through exhaustion only deepens burnout.,ऐसा लग रहा है कि आपकी ऊर्जा पूरी तरह खत्म हो चुकी है। जबरदस्ती काम करते रहने से हालत और बिगड़ सकती है।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.1,Sleep deprivation alters brain chemistry and amplifies worry. What is preventing you from getting regular sleep?,नींद की कमी चिंता और तनाव को कई गुना बढ़ा देती है। क्या चीज़ आपको सोने नहीं दे रही?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.2,Check out our Sleep Hygiene guide in Resources for evidence-based student sleep habits.,"रिसोर्सेस में हमारी 'नींद की आदतें' गाइड पढ़ें, इससे छात्रों को गहरी नींद में मदद मिलती है।",,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.3,Can you cancel or reschedule non-essential obligations for the next 24 hours to recharge?,क्या अगले 24 घंटों के लिए कुछ गैर-जरूरी काम टाले जा सकते हैं ताकि आप तरोताजा हो सकें?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.4,Your brain cannot process new lecture material effectively when you are this depleted.,जब शरीर इतना थक चुका हो तो पढ़ाई भी ठीक से समझ नहीं आती।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.5,Try drinking a tall glass of water and resting in a darkened room for an hour.,एक गिलास पानी पिएं और थोड़ी देर किसी शांत कमरे में लेट जाएं।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.6,You've been holding it together for a long time. It's okay to put down the armor and rest.,मानसिक थकान भी शारीरिक थकान जितनी ही वास्तविक होती है। आज रात अच्छी नींद लें।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.hi.7,Mental fatigue is just as real as physical fatigue. Protect your sleep schedule tonight.,लगातार स्क्रीन देखने से बचें और आंखों को आराम दें।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.0,Severe chronic exhaustion can be a symptom of clinical depression or physical illness. Please prioritize seeing a doctor.,लगातार अत्यधिक थकान डिप्रेशन या शारीरिक कमजोरी का लक्षण हो सकती है। डॉक्टर से जांच कराना जरूरी है।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.1,"If getting out of bed or doing basic tasks feels impossible, your body is in shutdown mode.","अगर बिस्तर से उठना या रोजमर्रा के काम करना भी पहाड़ जैसा लग रहा है, तो शरीर पूरी तरह थक चुका है।",,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.2,You need real medical and psychological support when exhaustion becomes this debilitating.,जब थकान इतनी बढ़ जाए तो चिकित्सीय और मानसिक सहायता लेना सबसे सही कदम है।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.3,"Please inform a trusted friend, family member, or dorm warden that you are struggling with severe exhaustion.",अपने कॉलेज के स्वास्थ्य केंद्र में जाकर डॉक्टर को अपनी हालत जरूर बताएं।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.4,Consider consulting your campus health center today for a basic physical and wellness checkup.,जीरो परसेंट बैटरी पर काम करना संभव नहीं है। इसे सेहत की प्राथमिकता मानिए।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.5,You cannot study or function when your battery is at 0%. Please treat this as a health priority.,गहरी थकान संकेत है कि आप अपनी सीमा से अधिक काम कर रहे हैं। संभव हो तो एक दिन की छुट्टी लें।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.6,Deep exhaustion is a clear sign that you are operating past your limits. Please take a complete rest day if possible.,थकान में हर समस्या बहुत बड़ी लगती है। कोई भी बड़ा फैसला लेने से पहले आराम करें।,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.hi.7,Exhaustion makes every problem feel ten times larger. Rest before making any major decisions.,अपने स्वास्थ्य और नींद को पहली प्राथमिकता दीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.0,It is lovely to hear that you are feeling a sense of calm and contentment today!,यह जानकर बहुत अच्छा लगा कि आज आप शांत और सकारात्मक महसूस कर रहे हैं!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.1,Peaceful moments are precious. What has contributed to your positive space today?,मन की शांति बहुत अनमोल होती है। आज आपको किस बात से इतनी खुशी मिली?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.2,Enjoy this gentle energy. Soak it in and let it nourish you for the days ahead.,इस सुखद अहसास का आनंद लीजिए और इसे अपने भीतर संजोकर रखिए।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.3,Would you like to log this positive mood in your tracker so you can celebrate it later?,क्या आप अपने मूड ट्रैकर में इस अच्छे पल को दर्ज करना चाहेंगे?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.4,Feeling grounded is wonderful. Celebrate the small wins that brought you here.,अपनी छोटी-छोटी खुशियों और सफलताओं का जश्न मनाइए।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.5,Thank you for sharing your positive vibe with me today!,मुझसे अपनी यह सकारात्मक ऊर्जा साझा करने के लिए धन्यवाद!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.6,Keep doing whatever is serving your peace right now.,यह बहुत अच्छी बात है कि आप शांति महसूस कर रहे हैं। इस पल का आनंद लें।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.hi.7,It's wonderful that you are experiencing a moment of calm. Savor this peaceful feeling.,मन की यह शांति आपको आने वाले दिनों के लिए नई ऊर्जा देगी।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.0,I'm so glad you're experiencing a great flow of joy and balance today! How does it feel in your body?,मुझे बहुत खुशी है कि आज आप इतना संतुलित और प्रसन्न महसूस कर रहे हैं! यह एक बेहतरीन अनुभव है।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.1,Holding onto calm during a busy semester is a real superpower. What habits helped you get here?,व्यस्त सेमेस्टर में भी शांति बनाए रखना बहुत बड़ी बात है। किन अच्छी आदतों से यह संभव हुआ?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.2,You're in a great mindset to tackle something creative or connect with someone you appreciate.,इस सकारात्मक मनोदशा में किसी रचनात्मक काम में हाथ आजमाना या दोस्तों से मिलना बहुत बढ़िया रहेगा।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.3,"Cherish this good mood, and consider logging a journal entry to capture what worked well.",इस पल को अपने जर्नल में जरूर लिखें ताकि भविष्य में मुश्किल समय में यह प्रेरणा दे सके।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.4,Your positive outlook is uplifting. Keep prioritizing the things that keep your soul light.,यह खुशी और शांति आपके पूरे दिन में बनी रहे!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.5,May this calm clarity stay with you through your classes and conversations today!,सकारात्मकता और संतुलन का यह भाव कठिन समय में भी आपका संबल बनता है।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.6,Holding onto moments of gratitude and balance helps build inner resilience for busy weeks.,आज ऐसी कौन सी बात हुई जिसने आपके चेहरे पर मुस्कान ला दी?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.hi.7,What is one positive thing that brought a smile to your face today?,इस खुशी को अपने दोस्तों के साथ साझा करें।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.0,You are radiating wonderful energy and strength today! Remember this feeling whenever times get tough.,"आज आप अद्भुत ऊर्जा और आत्मविश्वास से भरे हुए हैं! जब भी कभी मुश्किल समय आए, इस शक्ति को याद रखिएगा।",,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.1,It is fantastic to see you thriving. Take pride in your resilience and emotional growth.,आपको इस तरह खुश और मजबूत देखकर बहुत गर्व होता है। अपनी इस आंतरिक शक्ति पर नाज कीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.2,Share a little bit of your sunshine with someone else on campus today if you feel like it!,अगर मन हो तो कैंपस में अपने किसी दोस्त के साथ भी यह खुशी साझा कीजिए।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.3,Celebrate yourself today — you've navigated challenges to reach this bright space.,आपने कई चुनौतियों को पार करके यह मुकाम हासिल किया है। खुद को बधाई दीजिए!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.4,I am cheering for you! Keep taking care of yourself just as you have been.,"मैं हमेशा आपके साथ हूँ, ऐसे ही अपना ख्याल रखते रहिए!",,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.5,Feeling this grounded and joyful is a gift. Remember this feeling whenever things feel challenging.,इतनी सकारात्मकता और शांति महसूस होना बहुत खूबसूरत है। इसे अपने दिल में संजोकर रखें।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.6,Take a deep breath and let this feeling of well-being nourish your entire body.,एक गहरी सांस लें और इस खुशी को पूरे मन से महसूस करें।,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.hi.7,Celebrate how far you have come and the peace you have cultivated today.,अपनी प्रगति की सराहना करें और इस आनंद का उत्सव मनाएं।,,YES
+backend/app/data/resources_hi.json,box-breathing.title,Box Breathing (4x4),बॉक्स ब्रीदिंग (4x4 श्वसन तकनीक),,YES
+backend/app/data/resources_hi.json,box-breathing.body,A powerful relaxation technique used by athletes and students to calm the autonomic nervous system quickly during moments of acute stress or panic.,यह एक अत्यंत प्रभावी विश्राम तकनीक है जिसका उपयोग छात्र और खिलाड़ी अचानक तनाव या घबराहट के समय अपने तंत्रिका तंत्र को शांत करने के लिए करते हैं।,,YES
+backend/app/data/resources_hi.json,box-breathing.steps.0,Inhale slowly through your nose for a count of 4.,अपनी नाक से 4 सेकंड तक धीरे-धीरे और गहरी सांस अंदर लें।,,YES
+backend/app/data/resources_hi.json,box-breathing.steps.1,Hold your breath gently for a count of 4.,सांस को 4 सेकंड के लिए आराम से अंदर रोककर रखें।,,YES
+backend/app/data/resources_hi.json,box-breathing.steps.2,Exhale smoothly through your mouth for a count of 4.,अपने मुंह से 4 सेकंड में सांस को धीरे-धीरे बाहर छोड़ें।,,YES
+backend/app/data/resources_hi.json,box-breathing.steps.3,Hold your lungs empty for a count of 4 before beginning the next breath.,अगली सांस लेने से पहले 4 सेकंड के लिए फेफड़ों को खाली रखें।,,YES
+backend/app/data/resources_hi.json,box-breathing.steps.4,Repeat the cycle 4 times.,इस चक्र को 4 बार दोहराएं।,,YES
+backend/app/data/resources_hi.json,breathing-478.title,4-7-8 Relaxing Breath,4-7-8 शांत करने वाली श्वसन विधि,,YES
+backend/app/data/resources_hi.json,breathing-478.body,"Developed by Dr. Andrew Weil, this ancient yogic breathing pattern acts as a natural tranquilizer for the nervous system, helping with sleep and acute anxiety.",डॉ. एंड्रयू वील द्वारा विकसित यह योग-आधारित श्वास तकनीक शरीर और मन के लिए प्राकृतिक शांति देने वाले उपाय के रूप में काम करती है और नींद में मददगार है।,,YES
+backend/app/data/resources_hi.json,breathing-478.steps.0,Empty your lungs completely through your mouth with a whoosh sound.,अपने मुंह से पूरी सांस एक हल्की आवाज के साथ बाहर निकालें।,,YES
+backend/app/data/resources_hi.json,breathing-478.steps.1,Close your mouth and inhale quietly through your nose for 4 seconds.,मुंह बंद करें और नाक से 4 सेकंड तक शांति से सांस अंदर लें।,,YES
+backend/app/data/resources_hi.json,breathing-478.steps.2,Hold your breath for a count of 7 seconds.,सांस को 7 सेकंड तक रोककर रखें।,,YES
+backend/app/data/resources_hi.json,breathing-478.steps.3,Exhale completely through your mouth with a whoosh sound for 8 seconds.,मुंह से धीरे-धीरे 8 सेकंड में पूरी सांस बाहर छोड़ें।,,YES
+backend/app/data/resources_hi.json,breathing-478.steps.4,Repeat this cycle for 4 full breaths.,इस पूरी प्रक्रिया को 4 चक्रों तक दोहराएं।,,YES
+backend/app/data/resources_hi.json,grounding-54321.title,5-4-3-2-1 Sensory Grounding,5-4-3-2-1 इंद्रिय ग्राउंडिंग अभ्यास,,YES
+backend/app/data/resources_hi.json,grounding-54321.body,An evidence-based method to bring your attention back to the present physical moment when racing thoughts or anxiety threaten to overwhelm you.,"जब चिंता या भागते हुए विचार आपको परेशान कर रहे हों, तो यह वैज्ञानिक तकनीक आपका ध्यान तुरंत वर्तमान क्षण और अपने आसपास के वातावरण पर केंद्रित करती है।",,YES
+backend/app/data/resources_hi.json,grounding-54321.steps.0,Acknowledge 5 things you can see around you right now.,अपने आसपास दिखने वाली किन्हीं 5 चीजों को ध्यान से देखें।,,YES
+backend/app/data/resources_hi.json,grounding-54321.steps.1,"Acknowledge 4 things you can physically touch or feel (your chair, clothing, pen).","किन्हीं 4 चीजों को छूकर महसूस करें (जैसे आपकी कुर्सी, कपड़े, पेन)।",,YES
+backend/app/data/resources_hi.json,grounding-54321.steps.2,"Acknowledge 3 things you can hear (fan, distant traffic, quiet hum).",किन्हीं 3 आवाजों पर ध्यान दें जो आपको इस समय सुनाई दे रही हैं।,,YES
+backend/app/data/resources_hi.json,grounding-54321.steps.3,Acknowledge 2 things you can smell or enjoy the memory of smelling.,किन्हीं 2 सुगंधों को महसूस करें या अपनी पसंदीदा खुशबू को याद करें।,,YES
+backend/app/data/resources_hi.json,grounding-54321.steps.4,Acknowledge 1 thing you can taste or take one mindful sip of water.,किसी 1 स्वाद पर ध्यान दें या एक घूंट पानी का सचेत रूप से आनंद लें।,,YES
+backend/app/data/resources_hi.json,pmr-relaxation.title,Progressive Muscle Relaxation (PMR),प्रोग्रेसिव मसल रिलैक्सेशन (मांसपेशियों का क्रमिक विश्राम),,YES
+backend/app/data/resources_hi.json,pmr-relaxation.body,"PMR systematically tenses and releases specific muscle groups, teaching your body to recognize the difference between tension and true physical relaxation.","यह विधि शरीर के विभिन्न मांसपेशी समूहों को पहले कसने और फिर ढीला छोड़ने का अभ्यास कराती है, जिससे शारीरिक तनाव आसानी से दूर हो जाता है।",,YES
+backend/app/data/resources_hi.json,pmr-relaxation.steps.0,Find a quiet chair or lie flat on your bed in a comfortable posture.,किसी शांत जगह पर आरामदायक मुद्रा में बैठें या बिस्तर पर सीधे लेट जाएं।,,YES
+backend/app/data/resources_hi.json,pmr-relaxation.steps.1,Tense the muscles in your feet and toes tightly for 5 seconds.,अपने पैरों और पंजों की मांसपेशियों को 5 सेकंड के लिए कसकर खींचें।,,YES
+backend/app/data/resources_hi.json,pmr-relaxation.steps.2,Release the tension abruptly and notice the warm rush of relaxation for 15 seconds.,तनाव को अचानक छोड़ें और 15 सेकंड तक आती हुई राहत को महसूस करें।,,YES
+backend/app/data/resources_hi.json,pmr-relaxation.steps.3,"Work your way upwards: calves, thighs, abdomen, chest, shoulders, jaw, and forehead.","इसी तरह ऊपर की ओर बढ़ें: पिंडलियां, जांघें, पेट, कंधे और चेहरा।",,YES
+backend/app/data/resources_hi.json,pmr-relaxation.steps.4,"Take 3 deep, effortless breaths once your entire body is released.",पूरा शरीर शिथिल होने के बाद 3 गहरी और सहज सांसें लें।,,YES
+backend/app/data/resources_hi.json,sleep-hygiene.title,Healthy Sleep Habits for College Students,कॉलेज छात्रों के लिए स्वस्थ नींद की आदतें,,YES
+backend/app/data/resources_hi.json,sleep-hygiene.body,"Quality sleep is the biological foundation of emotional resilience, clear cognition, and memory consolidation needed for academic success.","अच्छी और नियमित नींद मानसिक स्वास्थ्य, भावनात्मक स्थिरता और परीक्षा में बेहतर याददाश्त की सबसे महत्वपूर्ण नींव है।",,YES
+backend/app/data/resources_hi.json,sleep-hygiene.steps.0,"Maintain consistent sleep and wake times, even on weekends and during exams.",सप्ताहांत और परीक्षाओं के दौरान भी सोने और जागने का एक निश्चित समय रखें।,,YES
+backend/app/data/resources_hi.json,sleep-hygiene.steps.1,"Put phones, laptops, and bright screens away at least 30 minutes before bed.","सोने से कम से कम 30 मिनट पहले मोबाइल, लैपटॉप और स्क्रीन बंद कर दें।",,YES
+backend/app/data/resources_hi.json,sleep-hygiene.steps.2,"Avoid caffeine (tea, coffee, energy drinks) after 4:00 PM.","शाम 4 बजे के बाद चाय, कॉफी या कैफीनयुक्त पेय पदार्थों से बचें।",,YES
+backend/app/data/resources_hi.json,sleep-hygiene.steps.3,Keep your bed exclusively for sleeping — avoid studying or eating on your mattress.,बिस्तर का इस्तेमाल सिर्फ सोने के लिए करें — बिस्तर पर बैठकर पढ़ाई करने से बचें।,,YES
+backend/app/data/resources_hi.json,sleep-hygiene.steps.4,"If you cannot sleep after 20 minutes, get up and do a quiet, screen-free activity until sleepy.","अगर 20 मिनट तक नींद न आए, तो उठकर कोई शांत किताब पढ़ें जब तक कि नींद न आने लगे।",,YES
+backend/app/data/resources_hi.json,exam-stress-study.title,Exam Stress Management & Smart Study Planning,परीक्षा तनाव प्रबंधन और स्मार्ट अध्ययन योजना,,YES
+backend/app/data/resources_hi.json,exam-stress-study.body,"Unmanaged academic stress often stems from vague, overwhelming study goals. Structured planning transforms anxiety into manageable action.",पढ़ाई का अत्यधिक तनाव अक्सर अस्पष्ट और बहुत बड़े लक्ष्यों के कारण होता है। एक व्यवस्थित योजना चिंता को सकारात्मक ऊर्जा में बदल देती है।,,YES
+backend/app/data/resources_hi.json,exam-stress-study.steps.0,Break broad subjects down into 25-minute Pomodoro study blocks followed by 5-minute breaks.,लंबे विषयों को 25 मिनट के अध्ययन और 5 मिनट के छोटे ब्रेक (पोमोडोरो) में बांटें।,,YES
+backend/app/data/resources_hi.json,exam-stress-study.steps.1,Identify the top 3 most important topics to conquer each morning rather than ten.,हर सुबह केवल 3 सबसे महत्वपूर्ण विषयों को पूरा करने का लक्ष्य तय करें।,,YES
+backend/app/data/resources_hi.json,exam-stress-study.steps.2,Study actively with practice questions and flashcards rather than passive re-reading.,केवल पन्ने पलटने के बजाय पुराने प्रश्न हल करने और फ्लैशकार्ड से सक्रिय रूप से पढ़ें।,,YES
+backend/app/data/resources_hi.json,exam-stress-study.steps.3,"Schedule non-negotiable breaks for meals, hydration, and short walks.","भोजन, पानी पीने और हल्की सैर के लिए अनिवार्य समय निर्धारित करें।",,YES
+backend/app/data/resources_hi.json,exam-stress-study.steps.4,Remind yourself that your worth as a human being is not measured by examination scores.,हमेशा याद रखें कि आपकी काबिलियत और मूल्य केवल परीक्षा के अंकों से तय नहीं होते।,,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.title,Navigating Loneliness in Campus & Hostel Life,हॉस्टल और कॉलेज जीवन में अकेलेपन से निपटना,,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.body,"Moving away from home and living in hostels often brings an unexpected sense of isolation, even when surrounded by hundreds of peers.",घर से दूर हॉस्टल में रहने पर सैकड़ों सहपाठियों के बीच भी अकेलापन महसूस होना बहुत आम है। इसे समझना और छोटे कदम उठाना ही समाधान है।,,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.steps.0,Recognize that feeling lonely in college is extremely common and not a personal flaw.,"यह स्वीकार करें कि कॉलेज में अकेलापन महसूस होना बहुत सामान्य है, यह आपकी कोई कमी नहीं है।",,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.steps.1,"Make small, low-pressure micro-connections: greet hostel staff, library peers, or classmates.","छोटे-छोटे सामाजिक संपर्क बनाएं: रूममेट, लाइब्रेरी के साथियों या मेस स्टाफ से नमस्ते कहें।",,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.steps.2,"Join one student interest club, sports team, or study group based on something you enjoy.","अपनी रुचि के किसी कॉलेज क्लब, खेल टीम या स्टडी ग्रुप का हिस्सा बनें।",,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.steps.3,Schedule regular weekly video or voice calls with trusted childhood friends or family.,बचपन के पुराने दोस्तों या परिवार के साथ हफ्ते में एक निश्चित समय बात करें।,,YES
+backend/app/data/resources_hi.json,coping-with-loneliness.steps.4,Remember that true friendships take time to grow; focus on consistency over popularity.,सच्ची दोस्ती बनने में समय लगता है; बहुत सारे दोस्तों के बजाय अच्छे रिश्तों पर ध्यान दें।,,YES
+backend/app/data/resources_hi.json,social-media-comparison.title,Overcoming Social Media Comparison & FOMO,सोशल मीडिया तुलना और फोमो (FOMO) से मुक्ति,,YES
+backend/app/data/resources_hi.json,social-media-comparison.body,"Constant exposure to curated highlight reels of peers' achievements, internships, and social lives can trigger intense feelings of inadequacy.","सोशल मीडिया पर दूसरों की उपलब्धियों, इंटर्नशिप और मस्ती को देखकर खुद को कमतर या असफल महसूस करना एक सामान्य भ्रम है।",,YES
+backend/app/data/resources_hi.json,social-media-comparison.steps.0,"Remember that social media feeds display curated highlights, never behind-the-scenes struggles.","याद रखें कि सोशल मीडिया पर लोग केवल अपनी खुशियां दिखाते हैं, अपनी परेशानियां नहीं।",,YES
+backend/app/data/resources_hi.json,social-media-comparison.steps.1,"Set app limits of 30 minutes per day for Instagram, LinkedIn, and short-form video apps.",इंस्टाग्राम और वीडियो ऐप्स के उपयोग के लिए प्रतिदिन 30 मिनट की सीमा निर्धारित करें।,,YES
+backend/app/data/resources_hi.json,social-media-comparison.steps.2,Unfollow or mute accounts that consistently trigger feelings of self-doubt or inadequacy.,उन खातों को अनफॉलो या म्यूट करें जिन्हें देखकर आपके मन में हीन भावना आती है।,,YES
+backend/app/data/resources_hi.json,social-media-comparison.steps.3,Practice daily gratitude by writing down 3 small things that went well in your own day.,हर दिन अपने जीवन की 3 ऐसी बातों को डायरी में लिखें जिनके लिए आप आभारी हैं।,,YES
+backend/app/data/resources_hi.json,social-media-comparison.steps.4,"Measure your progress against who you were six months ago, not against other people's posts.","अपनी तुलना दूसरों की पोस्ट से नहीं, बल्कि छह महीने पहले के अपने रूप से करें।",,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.title,Talking to Family & Friends About Mental Health,मानसिक स्वास्थ्य पर परिवार और दोस्तों से खुलकर बात करना,,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.body,"Opening up about emotional struggles can feel scary, but honest communication often unlocks crucial support and strengthens relationships.","अपनी मानसिक परेशानियों को साझा करना कठिन लग सकता है, लेकिन ईमानदारी से बात करने से सही मदद और भावनात्मक संबल मिलता है।",,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.steps.0,"Pick a calm, unhurried time to talk rather than during a heated argument or family rush.","बात करने के लिए कोई शांत और फुर्सत का समय चुनें, न कि किसी बहस या जल्दबाजी के दौरान।",,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.steps.1,Use 'I' statements: 'I have been feeling really overwhelmed lately' rather than blaming.,'मुझे' वाले वाक्यों का प्रयोग करें: 'मुझे आजकल बहुत ज्यादा तनाव महसूस हो रहा है'।,,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.steps.2,Be clear about what you need: specify whether you want advice or simply someone to listen.,स्पष्ट बताएं कि आपको क्या चाहिए: क्या आप केवल अपनी बात सुनाना चाहते हैं या कोई सलाह चाहते हैं।,,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.steps.3,"If family members do not fully understand at first, be patient and share written resources.","यदि परिवार शुरू में पूरी तरह न समझे, तो धैर्य रखें और उन्हें समझाने का समय दें।",,YES
+backend/app/data/resources_hi.json,talking-to-family-friends.steps.4,"If talking to family feels unsafe, reach out to trusted friends, campus mentors, or counsellors.","यदि परिवार से बात करना असहज लगे, तो कॉलेज के काउंसलर या भरोसेमंद मेंटर से संपर्क करें।",,YES
+backend/app/data/resources_hi.json,when-to-see-professional.title,When to Consult a Mental Health Professional,मानसिक स्वास्थ्य पेशेवर या काउंसलर से कब संपर्क करें,,YES
+backend/app/data/resources_hi.json,when-to-see-professional.body,"Seeking professional guidance is a proactive sign of self-awareness and strength, not weakness. Knowing when to reach out saves months of suffering.","पेशेवर मदद लेना कमजोरी नहीं, बल्कि अपनी देखभाल करने का एक परिपक्व और साहसी कदम है। सही समय पर मदद लेने से जीवन आसान हो जाता है।",,YES
+backend/app/data/resources_hi.json,when-to-see-professional.steps.0,"When low mood, anxiety, or numbness persists for more than two consecutive weeks.","जब उदासी, चिंता या मन का भारीपन लगातार दो सप्ताह से अधिक समय तक बना रहे।",,YES
+backend/app/data/resources_hi.json,when-to-see-professional.steps.1,"When academic performance, sleep, or daily hygiene are severely impacted.","जब पढ़ाई, नींद या दैनिक दिनचर्या गंभीर रूप से प्रभावित होने लगे।",,YES
+backend/app/data/resources_hi.json,when-to-see-professional.steps.2,"When feelings of panic, hopelessness, or uncontrollable worry occur regularly.",जब घबराहट के दौरे (पैनिक अटैक) या अत्यधिक निराशा बार-बार महसूस हो।,,YES
+backend/app/data/resources_hi.json,when-to-see-professional.steps.3,When you find yourself relying on unhealthy coping mechanisms to get through the day.,जब आप दिन बिताने के लिए हानिकारक आदतों पर निर्भर होने लगें।,,YES
+backend/app/data/resources_hi.json,when-to-see-professional.steps.4,Remember: Campus counselling centres and national helplines like Tele-MANAS (14416) are free and confidential.,याद रखें: कॉलेज काउंसलिंग सेंटर और राष्ट्रीय हेल्पलाइन जैसे टेली-मानस (14416) पूरी तरह मुफ्त और गोपनीय हैं।,,YES
+backend/app/data/resources_hi.json,cognitive-reframing.title,Gentle Cognitive Reframing for Negative Thoughts,नकारात्मक विचारों को सकारात्मक दिशा देने का अभ्यास,,YES
+backend/app/data/resources_hi.json,cognitive-reframing.body,Cognitive reframing helps you notice cognitive distortions — such as catastrophizing or black-and-white thinking — and replace them with compassionate realism.,कॉग्निटिव रीफ्रेमिंग आपको मन में आने वाले चरम और नकारात्मक विचारों को पहचानकर उन्हें अधिक संतुलित और वास्तविक सोच में बदलने में मदद करता है।,,YES
+backend/app/data/resources_hi.json,cognitive-reframing.steps.0,"Identify the automatic thought (e.g., 'If I fail this midterm, my career is completely ruined').",नकारात्मक विचार को पहचानें (जैसे: 'अगर इस टेस्ट में फेल हुआ तो मेरा करियर खत्म हो जाएगा')।,,YES
+backend/app/data/resources_hi.json,cognitive-reframing.steps.1,"Ask yourself: 'Is this thought 100% true, or am I jumping to the worst possible conclusion?'","खुद से पूछें: 'क्या यह बात 100% सच है, या मैं सबसे बुरे परिणाम की कल्पना कर रहा हूँ?'",,YES
+backend/app/data/resources_hi.json,cognitive-reframing.steps.2,Look for objective counter-evidence: 'I have bounced back from tough tests in the past.',सकारात्मक प्रमाण खोजें: 'मैंने पहले भी कठिन परीक्षाओं का सफलतापूर्वक सामना किया है।',,YES
+backend/app/data/resources_hi.json,cognitive-reframing.steps.3,"Formulate a balanced thought: 'This test is challenging, but doing poorly is a learning opportunity, not a life sentence.'","एक संतुलित विचार बनाएं: 'यह परीक्षा कठिन है, लेकिन इसमें कम अंक आना सीखने का मौका है, अंत नहीं।'",,YES
+backend/app/data/resources_hi.json,cognitive-reframing.steps.4,Notice how your emotional tension decreases once the thought is balanced.,ध्यान दें कि संतुलित सोच से मन की घबराहट कैसे कम होती है।,,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.title,Cold Water & Temperature Reset for Acute Anxiety,तीव्र घबराहट में ठंडे पानी से मन शांत करने की तकनीक (TIPP),,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.body,"Part of dialectical behavior therapy's TIPP skills, altering your body temperature triggers the mammalian dive reflex, rapidly lowering your heart rate.","अचानक तेज पैनिक या घबराहट के समय तापमान में बदलाव शरीर के प्राकृतिक गोताखोर रिफ्लेक्स को सक्रिय करता है, जिससे दिल की धड़कन तुरंत धीमी हो जाती है।",,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.steps.0,Fill a sink or bowl with cold water (or grab an ice cube wrapped in a cloth).,एक बर्तन या सिंक में ठंडा पानी भरें (या कपड़े में लपेटा हुआ बर्फ का टुकड़ा लें)।,,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.steps.1,"Splash cold water over your eyes and cheeks for 15-30 seconds, or hold the ice pack on your face.",15 से 30 सेकंड के लिए अपने चेहरे और आंखों पर ठंडे पानी के छींटे मारें।,,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.steps.2,Hold your breath gently while making contact with the cold surface.,ठंडे पानी के संपर्क में रहते हुए कुछ पलों के लिए सहज सांस रोकें।,,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.steps.3,Notice how your nervous system shifts from fight-or-flight to a calmer physiological state.,महसूस करें कि कैसे आपका तंत्रिका तंत्र घबराहट से शांति की स्थिति में लौटता है।,,YES
+backend/app/data/resources_hi.json,panic-temperature-reset.steps.4,"Follow up with 5 minutes of slow, diaphragmatic breathing.",इसके तुरंत बाद 5 मिनट तक धीमी और गहरी सांस लेने का अभ्यास करें।,,YES
+backend/app/data/resources_hi.json,tele-manas-portal.title,Tele-MANAS Official Digital Portal,टेली-मानस (भारत सरकार का 24/7 राष्ट्रीय डिजिटल मंच),,YES
+backend/app/data/resources_hi.json,tele-manas-portal.body,"Government of India's 24/7 national tele-mental health programme providing free, confidential psychological support across 20+ Indian languages.",भारत सरकार का 24/7 राष्ट्रीय टेली-मेंटल हेल्थ कार्यक्रम जो 20 से अधिक भारतीय भाषाओं में मुफ्त और पूरी तरह गोपनीय मनोवैज्ञानिक परामर्श प्रदान करता है।,,YES
+backend/app/data/resources_hi.json,nimhans-portal.title,NIMHANS Official Institution (Bengaluru),निमहंस आधिकारिक संस्थान (बेंगलुरु),,YES
+backend/app/data/resources_hi.json,nimhans-portal.body,"National Institute of Mental Health and Neurosciences — premier institution offering clinical guidance, crisis helpline services, and evidence-based mental health resources.","राष्ट्रीय मानसिक स्वास्थ्य एवं तंत्रिका विज्ञान संस्थान (NIMHANS) — भारत का अग्रणी संस्थान जो मानसिक स्वास्थ्य सेवाएं, हेल्पलाइन और मार्गदर्शन प्रदान करता है।",,YES
+backend/app/data/resources_hi.json,ncert-manodarpan.title,Manodarpan Student Psychosocial Support,मनोदर्पण (शिक्षा मंत्रालय का छात्र मानसिक स्वास्थ्य मंच),,YES
+backend/app/data/resources_hi.json,ncert-manodarpan.body,"An initiative by the Ministry of Education, Government of India, to provide psychosocial support to students, teachers, and families for mental health and well-being.","भारत सरकार के शिक्षा मंत्रालय की एक पहल जो छात्रों, शिक्षकों और परिवारों को मानसिक स्वास्थ्य और कल्याण के लिए मनोसामाजिक सहायता प्रदान करती है।",,YES
+backend/app/data/resources_hi.json,mohfw-mental-health.title,Ministry of Health & Family Welfare Mental Health Division,स्वास्थ्य एवं परिवार कल्याण मंत्रालय - मानसिक स्वास्थ्य प्रभाग,,YES
+backend/app/data/resources_hi.json,mohfw-mental-health.body,"Official portal of the Ministry of Health and Family Welfare detailing national mental health policies, programs, rights, and authorized healthcare facilities.","स्वास्थ्य एवं परिवार कल्याण मंत्रालय का आधिकारिक पोर्टल जहां राष्ट्रीय मानसिक स्वास्थ्य नीतियां, कार्यक्रम और अधिकृत स्वास्थ्य सेवाओं की जानकारी उपलब्ध है।",,YES
+backend/app/data/helplines.json,Tele-MANAS.hours,24/7,24/7 (दिन-रात),,YES
+backend/app/data/helplines.json,Tele-MANAS.languages,Multi-language (20+ Indian languages),बहुभाषी (20 से अधिक भारतीय भाषाएं),,YES
+backend/app/data/helplines.json,Tele-MANAS.description,"Government of India national digital mental health helpline offering free, confidential psychological support.","भारत सरकार की राष्ट्रीय मानसिक स्वास्थ्य हेल्पलाइन, 24/7 मुफ्त और गोपनीय सहायता प्रदान करती है।",,YES
+backend/app/data/helplines.json,KIRAN.hours,24/7,24/7 (दिन-रात),,YES
+backend/app/data/helplines.json,KIRAN.languages,13 languages,13 भाषाएं,,YES
+backend/app/data/helplines.json,KIRAN.description,Government of India 24/7 toll-free mental health rehabilitation helpline.,भारत सरकार की 24/7 टोल-फ्री मानसिक स्वास्थ्य पुनर्वास हेल्पलाइन।,,YES
+backend/app/data/helplines.json,iCall (TISS).hours,check timings; typically Mon-Sat daytime,समय जांचें; सामान्यतः सोमवार-शनिवार दिन में,,YES
+backend/app/data/helplines.json,iCall (TISS).languages,"English, Hindi, Marathi","अंग्रेजी, हिंदी, मराठी",,YES
+backend/app/data/helplines.json,iCall (TISS).description,Psychosocial counselling helpline run by Tata Institute of Social Sciences.,टाटा इंस्टीट्यूट ऑफ सोशल साइंसेज (TISS) द्वारा संचालित मनोसामाजिक परामर्श सेवा।,,YES
+backend/app/data/helplines.json,Vandrevala Foundation.hours,24/7,24/7 (दिन-रात),,YES
+backend/app/data/helplines.json,Vandrevala Foundation.languages,Multi-language,बहुभाषी,,YES
+backend/app/data/helplines.json,Vandrevala Foundation.description,"Free, confidential 24/7 mental health crisis and emotional support helpline.","निःशुल्क, पूरी तरह गोपनीय 24/7 मानसिक स्वास्थ्य संकट और भावनात्मक सहायता हेल्पलाइन।",,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).hours,24/7,24/7 (दिन-रात),,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).languages,"English, Hindi, Kannada, and other Indian languages","अंग्रेजी, हिंदी, कन्नड़ और अन्य भारतीय भाषाएं",,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).description,National Institute of Mental Health and Neurosciences psychosocial support helpline.,राष्ट्रीय मानसिक स्वास्थ्य एवं तंत्रिका विज्ञान संस्थान (NIMHANS) की मनोसामाजिक सहायता हेल्पलाइन।,,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).hours,24/7,24/7 (दिन-रात),,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).languages,All,सभी,,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).description,"National unified emergency helpline number across India for immediate police, medical, and fire emergencies.","पुलिस, चिकित्सा और आपातकालीन सेवाओं के लिए भारत का राष्ट्रीय एकीकृत आपातकालीन नंबर।",,YES

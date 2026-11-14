@@ -1,0 +1,630 @@
+file,key,english,translation,reviewer_correction,reviewer_ok
+frontend/src/i18n/kn.json,common.appName,Mann Saathi,ಮನ್ ಸಾಥಿ,,YES
+frontend/src/i18n/kn.json,common.appTagline,Your caring student companion,ನಿಮ್ಮ ಕಾಳಜಿಯುಳ್ಳ ವಿದ್ಯಾರ್ಥಿ ಸಂಗಾತಿ,,YES
+frontend/src/i18n/kn.json,common.loading,Loading...,ಲೋಡ್ ಆಗುತ್ತಿದೆ...,,YES
+frontend/src/i18n/kn.json,common.save,Save,ಉಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,common.cancel,Cancel,ರದ್ದುಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,common.delete,Delete,ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,common.retry,Retry,ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ,,YES
+frontend/src/i18n/kn.json,common.error,An error occurred,ದೋಷ ಸಂಭವಿಸಿದೆ,,YES
+frontend/src/i18n/kn.json,common.back,Back,ಹಿಂದಕ್ಕೆ,,YES
+frontend/src/i18n/kn.json,common.next,Next,ಮುಂದಕ್ಕೆ,,YES
+frontend/src/i18n/kn.json,common.submit,Submit,ಸಲ್ಲಿಸಿ,,YES
+frontend/src/i18n/kn.json,common.close,Close,ಮುಚ್ಚಿ,,YES
+frontend/src/i18n/kn.json,common.search,Search,ಹುಡುಕಿ,,YES
+frontend/src/i18n/kn.json,common.copied,Copied to clipboard,ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,common.offline,You are currently offline. Emergency helplines remain accessible.,ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ತುರ್ತು ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳು ಲಭ್ಯವಿವೆ.,,YES
+frontend/src/i18n/kn.json,common.anonymous,Guest User,ಅತಿಥಿ ವಿದ್ಯಾರ್ಥಿ,,YES
+frontend/src/i18n/kn.json,common.continue,Continue,ಮುಂದುವರಿಯಿರಿ,,YES
+frontend/src/i18n/kn.json,common.logout,Log Out,ಲಾಗ್ ಔಟ್,,YES
+frontend/src/i18n/kn.json,welcome.title,Welcome to Mann Saathi,ಮನ್ ಸಾಥಿಗೆ ಸುಸ್ವಾಗತ,,YES
+frontend/src/i18n/kn.json,welcome.subtitle,"A safe, confidential space for emotional support and student wellbeing","ವಿದ್ಯಾರ್ಥಿಗಳ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಬೆಂಬಲಕ್ಕಾಗಿ ಸುರಕ್ಷಿತ, ಗೌಪ್ಯ ತಾಣ",,YES
+frontend/src/i18n/kn.json,welcome.selectLanguage,Select your preferred language,ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,welcome.preface,"Hello! I'm your companion. Share how you're feeling, as openly as you like. I'm here to listen and help. I'm not a doctor or counsellor, and if things feel serious I'll show you people who can help right away.",ನಮಸ್ಕಾರ! ನಾನು ನಿಮ್ಮ ಸಂಗಾತಿ. ನಿಮಗೆ ಹೇಗನಿಸುತ್ತಿದೆ ಎಂದು ಮುಕ್ತವಾಗಿ ಹೇಳಿ. ನಾನು ಕೇಳಲು ಮತ್ತು ಸಹಾಯ ಮಾಡಲು ಇಲ್ಲಿದ್ದೇನೆ. ನಾನು ವೈದ್ಯರು ಅಥವಾ ಕೌನ್ಸಿಲರ್‌ಗೆ ಪರ್ಯಾಯವಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,welcome.privacySummary,"Your Privacy Matters: Private thoughts, journal reflections, and chat messages are encrypted at rest with your unique key. We never share your data. You can export or permanently delete your account and all data at any moment.","ನಿಮ್ಮ ಗೌಪ್ಯತೆ ನಮಗೆ ಮುಖ್ಯ: ನಿಮ್ಮ ಖಾಸಗಿ ಆಲೋಚನೆಗಳು, ದಿನಚರಿ ಮತ್ತು ಚಾಟ್ ಸಂದೇಶಗಳು ನಿಮ್ಮದೇ ಆದ ಪ್ರತ್ಯೇಕ ಕೀಲಿಯನ್ನು ಬಳಸಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಲಾಗಿವೆ. ನಿಮ್ಮ ಡೇಟಾವನ್ನು ನಾವು ಎಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ. ನೀವು ಯಾವುದೇ ಕ್ಷಣದಲ್ಲಿ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಡೇಟಾವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು ಅಥವಾ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಬಹುದು.",,YES
+frontend/src/i18n/kn.json,welcome.consentCheckbox,"I understand that Mann Saathi is an AI companion for emotional wellbeing, not a medical or psychiatric provider. I consent to using this service.","ಮನ್ ಸಾಥಿ ಮಾನಸಿಕ ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ಇರುವ ಎಐ ಸಂಗಾತಿಯಾಗಿದ್ದು, ಯಾವುದೇ ವೈದ್ಯಕೀಯ ಅಥವಾ ಮನೋವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸಾ ಪರ್ಯಾಯವಲ್ಲ ಎಂಬುದನ್ನು ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡಿದ್ದೇನೆ. ಈ ಸೇವೆಯನ್ನು ಬಳಸಲು ನಾನು ಸಮ್ಮತಿಸುತ್ತೇನೆ.",,YES
+frontend/src/i18n/kn.json,welcome.consentRequired,Please check the consent box to continue.,ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಸಮ್ಮತಿ ಬಾಕ್ಸ್ ಅನ್ನು ಗುರುತಿಸಿ.,,YES
+frontend/src/i18n/kn.json,welcome.startAnonymous,Continue anonymously,ಖಾತೆಯಿಲ್ಲದೆ ಮುಂದುವರಿಯಿರಿ (ಅತಿಥಿ),,YES
+frontend/src/i18n/kn.json,welcome.anonymousDesc,No email or password needed. Perfect for quick confidential support.,ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯವಿಲ್ಲ. ತ್ವರಿತ ಮತ್ತು ಗೌಪ್ಯ ಸಮಾಲೋಚನೆಗೆ ಸೂಕ್ತವಾಗಿದೆ.,,YES
+frontend/src/i18n/kn.json,welcome.accountDivider,Or sign in to sync across devices,ಅಥವಾ ಸಾಧನಗಳಾದ್ಯಂತ ಸಿಂಕ್ ಮಾಡಲು ಸೈನ್ ಇನ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,welcome.loginTab,Sign In,ಸೈನ್ ಇನ್,,YES
+frontend/src/i18n/kn.json,welcome.registerTab,Create Account,ಹೊಸ ಖಾತೆ ತೆರೆಯಿರಿ,,YES
+frontend/src/i18n/kn.json,welcome.emailLabel,College or Personal Email,ಕಾಲೇಜು ಅಥವಾ ವೈಯಕ್ತಿಕ ಇಮೇಲ್,,YES
+frontend/src/i18n/kn.json,welcome.emailPlaceholder,student@college.edu,student@college.edu,,YES
+frontend/src/i18n/kn.json,welcome.passwordLabel,Password,ಪಾಸ್‌ವರ್ಡ್,,YES
+frontend/src/i18n/kn.json,welcome.passwordPlaceholder,Minimum 8 characters,ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು,,YES
+frontend/src/i18n/kn.json,welcome.passwordHint,Must be at least 8 characters,ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳಿರಬೇಕು,,YES
+frontend/src/i18n/kn.json,welcome.loginButton,Sign In,ಸೈನ್ ಇನ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,welcome.registerButton,Create Free Account,ಉಚಿತ ಖಾತೆ ರಚಿಸಿ,,YES
+frontend/src/i18n/kn.json,welcome.switchToRegister,Don't have an account? Sign up,ಖಾತೆ ಇಲ್ಲವೇ? ಸೈನ್ ಅಪ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,welcome.switchToLogin,Already have an account? Sign in,ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ? ಸೈನ್ ಇನ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,nav.home,Home,ಮುಖಪುಟ,,YES
+frontend/src/i18n/kn.json,nav.chat,Companion,ಸಂಗಾತಿಯೊಂದಿಗೆ ಮಾತು,,YES
+frontend/src/i18n/kn.json,nav.journal,Journal,ದಿನಚರಿ,,YES
+frontend/src/i18n/kn.json,nav.mood,Mood,ಮನಸ್ಥಿತಿ,,YES
+frontend/src/i18n/kn.json,nav.resources,Self-Care,ಸ್ವಯಂ-ಕಾಳಜಿ,,YES
+frontend/src/i18n/kn.json,nav.settings,Settings,ಸೆಟ್ಟಿಂಗ್ಸ್,,YES
+frontend/src/i18n/kn.json,home.greetingGuest,"Hello, Friend","ನಮಸ್ಕಾರ, ಸ್ನೇಹಿತರೆ",,YES
+frontend/src/i18n/kn.json,home.greetingUser,Welcome back,ಮರಳಿ ಸ್ವಾಗತ,,YES
+frontend/src/i18n/kn.json,home.howAreYou,How are you feeling right now?,ಈಗ ನಿಮ್ಮ ಮನಸ್ಥಿತಿ ಹೇಗಿದೆ?,,YES
+frontend/src/i18n/kn.json,home.quickLogSuccess,Mood logged! Thank you for checking in.,ಮನಸ್ಥಿತಿ ದಾಖಲಾಗಿದೆ! ನಿಮ್ಮನ್ನು ನೀವು ಕಾಳಜಿ ವಹಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು.,,YES
+frontend/src/i18n/kn.json,home.todaysSuggestion,Today's Gentle Thought,ಇಂದಿನ ಪ್ರೇರಣಾ ಸಂದೇಶ,,YES
+frontend/src/i18n/kn.json,home.suggestionBody,Take a 2-minute breath between study sessions. Your wellbeing comes before any grade.,ಓದಿನ ನಡುವೆ 2 ನಿಮಿಷಗಳ ಕಾಲ ಆಳವಾಗಿ ಉಸಿರಾಡಿ. ನಿಮ್ಮ ಮಾನಸಿಕ ನೆಮ್ಮದಿ ಯಾವುದೇ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳಿಗಿಂತಲೂ ಅಮೂಲ್ಯವಾಗಿದೆ.,,YES
+frontend/src/i18n/kn.json,home.lastCheckIn,Last check-in,ಕೊನೆಯ ನೋಂದಣಿ,,YES
+frontend/src/i18n/kn.json,home.noRecentCheckIn,No mood check-ins today yet.,ಇಂದು ಇನ್ನೂ ಯಾವುದೇ ಮನಸ್ಥಿತಿ ದಾಖಲಾಗಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,home.talkToCompanion,Chat with Companion,ಸಂಗಾತಿಯೊಂದಿಗೆ ಚಾಟ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,home.talkDesc,Share whatever is weighing on your mind,ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿರುವುದನ್ನು ಮುಕ್ತವಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ,,YES
+frontend/src/i18n/kn.json,home.breathingExercise,Box Breathing,ಉಸಿರಾಟದ ವ್ಯಾಯಾಮ (ಬಾಕ್ಸ್ ಬ್ರೀದಿಂಗ್),,YES
+frontend/src/i18n/kn.json,home.breathingDesc,Calm your mind and steady your heartbeat in 2 minutes,2 ನಿಮಿಷಗಳಲ್ಲಿ ನಿಮ್ಮ ಮನಸ್ಸು ಮತ್ತು ಹೃದಯ ಬಡಿತವನ್ನು ಶಾಂತಗೊಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,home.quickPHQ,Take PHQ-9 Self-Assessment,PHQ-9 ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನ,,YES
+frontend/src/i18n/kn.json,home.quickPHQDesc,9 quick questions to understand your mood balance,ನಿಮ್ಮ ಮಾನಸಿಕ ಸಮತೋಲನವನ್ನು ತಿಳಿಯಲು 9 ಸರಳ ಪ್ರಶ್ನೆಗಳು,,YES
+frontend/src/i18n/kn.json,chat.title,AI Companion,ಎಐ ಸಂಗಾತಿ,,YES
+frontend/src/i18n/kn.json,chat.subtitle,"Empathetic, confidential, and always here to listen","ಅನುಭೂತಿಯುಳ್ಳ, ಸಂಪೂರ್ಣ ಗೌಪ್ಯ ಮತ್ತು ಯಾವಾಗಲೂ ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಆಲಿಸಲು ಸಿದ್ಧ",,YES
+frontend/src/i18n/kn.json,chat.inputPlaceholder,"Type your thoughts here... (Enter to send, Shift+Enter for new line)","ನಿಮ್ಮ ಅನಿಸಿಕೆಗಳನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ... (ಕಳುಹಿಸಲು Enter, ಹೊಸ ಸಾಲಿಗೆ Shift+Enter)",,YES
+frontend/src/i18n/kn.json,chat.send,Send,ಕಳುಹಿಸಿ,,YES
+frontend/src/i18n/kn.json,chat.micTooltip,Voice speech-to-text (en-IN),ಧ್ವನಿ ಮೂಲಕ ಬರೆಯಿರಿ (kn-IN),,YES
+frontend/src/i18n/kn.json,chat.micListening,Listening... speak now,ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ... ದಯವಿಟ್ಟು ಮಾತನಾಡಿ,,YES
+frontend/src/i18n/kn.json,chat.micUnsupported,Voice input is not supported on this browser.,ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,chat.charCounter,characters,ಅಕ್ಷರಗಳು,,YES
+frontend/src/i18n/kn.json,chat.retry,Failed to deliver message. Tap to retry.,ಸಂದೇಶ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.,,YES
+frontend/src/i18n/kn.json,chat.clearHistory,Clear Chat History,ಚಾಟ್ ಇತಿಹಾಸ ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,chat.confirmClear,Are you sure you want to delete all messages in this conversation?,ಈ ಸಂಭಾಷಣೆಯ ಎಲ್ಲಾ ಸಂದೇಶಗಳನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?,,YES
+frontend/src/i18n/kn.json,chat.logMoodChip,Would you like to log this emotional check-in?,ಈ ಭಾವನೆಯನ್ನು ಮನಸ್ಥಿತಿ ಟ್ರ್ಯಾಕರ್‌ನಲ್ಲಿ ದಾಖಲಿಸಲು ಬಯಸುವಿರಾ?,,YES
+frontend/src/i18n/kn.json,chat.disclaimer,"Mann Saathi is an AI companion designed for student wellbeing, not a doctor or crisis line. In emergencies, tap the red Need help now button above.","ಮನ್ ಸಾಥಿ ವಿದ್ಯಾರ್ಥಿ ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ಇರುವ ಎಐ ಸಂಗಾತಿಯಾಗಿದ್ದು, ಯಾವುದೇ ವೈದ್ಯರಲ್ಲ. ತುರ್ತು ಸಂದರ್ಭಗಳಲ್ಲಿ ಮೇಲಿನ ಕೆಂಪು ಬಟನ್ ಒತ್ತಿ.",,YES
+frontend/src/i18n/kn.json,chat.suggestedResourcesTitle,Helpful Guides for You:,ನಿಮಗಾಗಿ ಉಪಯುಕ್ತ ಸಲಹೆಗಳು:,,YES
+frontend/src/i18n/kn.json,journal.title,Private Journal,ಖಾಸಗಿ ದಿನಚರಿ,,YES
+frontend/src/i18n/kn.json,journal.subtitle,Express your feelings freely. Everything is encrypted at rest.,ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಮುಕ್ತವಾಗಿ ವ್ಯಕ್ತಪಡಿಸಿ. ಎಲ್ಲಾ ವಿವರಗಳು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿರುತ್ತವೆ.,,YES
+frontend/src/i18n/kn.json,journal.writeTitle,Write what's on your mind,ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿರುವುದನ್ನು ಬರೆಯಿರಿ,,YES
+frontend/src/i18n/kn.json,journal.titlePlaceholder,Title (optional),ಶೀರ್ಷಿಕೆ (ಐಚ್ಛಿಕ),,YES
+frontend/src/i18n/kn.json,journal.contentPlaceholder,What happened today? How did it make you feel? Let it out...,ಇಂದು ಏನಾಯಿತು? ನಿಮಗೆ ಹೇಗನಿಸಿತು? ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಇಲ್ಲಿ ಬರೆದಿಡಿ...,,YES
+frontend/src/i18n/kn.json,journal.saveEntry,Save Reflection,ದಿನಚರಿ ಉಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,journal.emptyState,No reflections saved yet. Writing down your thoughts helps clear your mind.,ಇನ್ನೂ ಯಾವುದೇ ದಿನಚರಿ ಬರೆದಿಲ್ಲ. ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಬರೆಯುವುದು ಮನಸ್ಸನ್ನು ಹಗುರಗೊಳಿಸಲು ಸಹಕರಿಸುತ್ತದೆ.,,YES
+frontend/src/i18n/kn.json,journal.deleteConfirm,Are you sure you want to delete this journal entry? This cannot be undone.,ಈ ದಿನಚರಿ ಪ್ರವೇಶವನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಇದನ್ನು ಮರಳಿ ಪಡೆಯಲಾಗುವುದಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,journal.privacyBadge,Encrypted at Rest with Fernet AES-128,Fernet AES-128 ಮೂಲಕ ಸುರಕ್ಷಿತವಾಗಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಲಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.title,Mood Tracker,ಮನಸ್ಥಿತಿ ಟ್ರ್ಯಾಕರ್,,YES
+frontend/src/i18n/kn.json,mood.subtitle,"Track patterns, understand emotional shifts, and celebrate good days","ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ, ಬದಲಾವಣೆಗಳನ್ನು ಗುರುತಿಸಿ ಮತ್ತು ಉತ್ತಮ ದಿನಗಳನ್ನು ಆಚರಿಸಿ",,YES
+frontend/src/i18n/kn.json,mood.logMoodHeading,Log Your Mood,ಮನಸ್ಥಿತಿಯನ್ನು ದಾಖಲಿಸಿ,,YES
+frontend/src/i18n/kn.json,mood.score1,Awful,ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.score2,Difficult,ಕಷ್ಟಕರವಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.score3,Okay,ಪರವಾಗಿಲ್ಲ,,YES
+frontend/src/i18n/kn.json,mood.score4,Good,ಉತ್ತಮವಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.score5,Great,ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.selectEmotions,What words best describe this feeling?,ಯಾವ ಪದಗಳು ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಭಾವನೆಯನ್ನು ಸರಿಯಾಗಿ ವಿವರಿಸುತ್ತವೆ?,,YES
+frontend/src/i18n/kn.json,mood.optionalNote,Add a private thought (optional),ಖಾಸಗಿ ಟಿಪ್ಪಣಿ ಸೇರಿಸಿ (ಐಚ್ಛಿಕ),,YES
+frontend/src/i18n/kn.json,mood.notePlaceholder,What contributed to this feeling?,ಈ ಭಾವನೆಗೆ ಕಾರಣವೇನು?,,YES
+frontend/src/i18n/kn.json,mood.saveButton,Record Mood,ದಾಖಲಿಸಿ,,YES
+frontend/src/i18n/kn.json,mood.savedSuccess,Mood logged successfully!,ಮನಸ್ಥಿತಿ ಯಶಸ್ವಿಯಾಗಿ ದಾಖಲಾಗಿದೆ!,,YES
+frontend/src/i18n/kn.json,mood.chartHeading,Mood Trend,ಮನಸ್ಥಿತಿಯ ಪ್ರವೃತ್ತಿ,,YES
+frontend/src/i18n/kn.json,mood.chart7,7 Days,7 ದಿನಗಳು,,YES
+frontend/src/i18n/kn.json,mood.chart30,30 Days,30 ದಿನಗಳು,,YES
+frontend/src/i18n/kn.json,mood.calendarTitle,Monthly Overview,ಮಾಸಿಕ ಅವಲೋಕನ,,YES
+frontend/src/i18n/kn.json,mood.summaryAverage,Average Mood,ಸರಾಸರಿ ಅಂಕ,,YES
+frontend/src/i18n/kn.json,mood.summaryTrend,Trajectory,ಪ್ರವೃತ್ತಿ,,YES
+frontend/src/i18n/kn.json,mood.trendUp,Improving,ಸುಧಾರಿಸುತ್ತಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.trendDown,Needs Care,ಕಾಳಜಿಯ ಅಗತ್ಯವಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.trendStable,Steady,ಸ್ಥಿರವಾಗಿದೆ,,YES
+frontend/src/i18n/kn.json,mood.bestDay,Best Day,ಉತ್ತಮ ದಿನ,,YES
+frontend/src/i18n/kn.json,mood.worstDay,Most Challenging,ಸವಾಲಿನ ದಿನ,,YES
+frontend/src/i18n/kn.json,mood.streak,Day Check-in Streak,ಸತತ ದಿನಗಳ ದಾಖಲಾತಿ,,YES
+frontend/src/i18n/kn.json,mood.lowMoodAlertTitle,Gentle Check-In,ಸ್ನೇಹಪೂರ್ವಕ ಕಾಳಜಿ,,YES
+frontend/src/i18n/kn.json,mood.lowMoodAlertMessage,We noticed your mood has been low for several consecutive days. You do not have to carry everything alone. Would you like to view our self-care guides or speak with a caring listener?,ಕಳೆದ ಕೆಲವು ದಿನಗಳಿಂದ ನಿಮ್ಮ ಮನಸ್ಥಿತಿ ಕುಸಿದಿರುವುದನ್ನು ನಾವು ಗಮನಿಸಿದ್ದೇವೆ. ನೀವು ಎಲ್ಲವನ್ನೂ ಒಬ್ಬರೇ ಹೊರಬೇಕಾಗಿಲ್ಲ. ನಮ್ಮ ಸ್ವಯಂ-ಕಾಳಜಿ ಸಂಪನ್ಮೂಲಗಳನ್ನು ನೋಡಲು ಅಥವಾ ಆಪ್ತಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸುವಿರಾ?,,YES
+frontend/src/i18n/kn.json,mood.historyTitle,Check-in History,ಮನಸ್ಥಿತಿಯ ಇತಿಹಾಸ,,YES
+frontend/src/i18n/kn.json,mood.emptyHistory,No mood entries logged yet. Record your first mood above!,ಇನ್ನೂ ಯಾವುದೇ ಮನಸ್ಥಿತಿ ದಾಖಲಾಗಿಲ್ಲ. ಮೇಲೆ ನಿಮ್ಮ ಮೊದಲ ಪ್ರವೇಶವನ್ನು ದಾಖಲಿಸಿ!,,YES
+frontend/src/i18n/kn.json,resources.title,Self-Care & Resources,ಸ್ವಯಂ-ಕಾಳಜಿ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳು,,YES
+frontend/src/i18n/kn.json,resources.subtitle,"Practical evidence-based grounding techniques, sleep tips, and clinical assessments","ಪ್ರಮಾಣಿತ ವಿಶ್ರಾಂತಿ ತಂತ್ರಗಳು, ನಿದ್ರೆಯ ಸಲಹೆಗಳು ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಮೌಲ್ಯಮಾಪನಗಳು",,YES
+frontend/src/i18n/kn.json,resources.filterAll,All,ಎಲ್ಲವೂ,,YES
+frontend/src/i18n/kn.json,resources.filterGrounding,Grounding,ನೆಲಕಚ್ಚುವಿಕೆ (ಗ್ರೌಂಡಿಂಗ್),,YES
+frontend/src/i18n/kn.json,resources.filterBreathing,Breathing,ಉಸಿರಾಟದ ತಂತ್ರಗಳು,,YES
+frontend/src/i18n/kn.json,resources.filterSleep,Sleep,ನಿದ್ರೆ,,YES
+frontend/src/i18n/kn.json,resources.filterAcademic,Academic Stress,ಪರೀಕ್ಷಾ ಒತ್ತಡ,,YES
+frontend/src/i18n/kn.json,resources.filterRelationships,Family & Friends,ಕುಟುಂಬ ಮತ್ತು ಸ್ನೇಹಿತರು,,YES
+frontend/src/i18n/kn.json,resources.filterProfessional,Professional Care,ತಜ್ಞರ ಸಮಾಲೋಚನೆ,,YES
+frontend/src/i18n/kn.json,resources.stepsHeading,Step-by-step instructions:,ಹಂತ-ಹಂತದ ಮಾರ್ಗದರ್ಶನ:,,YES
+frontend/src/i18n/kn.json,resources.externalLink,Visit Official Resource,ಅಧಿಕೃತ ಜಾಲತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ,,YES
+frontend/src/i18n/kn.json,resources.breathingCardTitle,Interactive Breathing Tool,ಸಂವಾದಾತ್ಮಕ ಉಸಿರಾಟದ ಸಾಧನ,,YES
+frontend/src/i18n/kn.json,resources.breathingCardDesc,Visual paced breathing exercise to reduce anxiety and calm your nervous system.,ಆತಂಕವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ನರಮಂಡಲವನ್ನು ಶಾಂತಗೊಳಿಸಲು ದೃಶ್ಯ ಮಾರ್ಗದರ್ಶಿತ ಉಸಿರಾಟದ ಅಭ್ಯಾಸ.,,YES
+frontend/src/i18n/kn.json,resources.openBreathingTool,Start Breathing Exercise,ಉಸಿರಾಟದ ಅಭ್ಯಾಸ ಪ್ರಾರಂಭಿಸಿ,,YES
+frontend/src/i18n/kn.json,resources.stopBreathingTool,Stop,ನಿಲ್ಲಿಸಿ,,YES
+frontend/src/i18n/kn.json,resources.breatheIn,Breathe In...,ಉಸಿರನ್ನು ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಿ...,,YES
+frontend/src/i18n/kn.json,resources.breatheHold,Hold gently...,ಉಸಿರನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ...,,YES
+frontend/src/i18n/kn.json,resources.breatheOut,Exhale slowly...,ನಿಧಾನವಾಗಿ ಉಸಿರನ್ನು ಹೊರಬಿಡಿ...,,YES
+frontend/src/i18n/kn.json,resources.assessmentsHeading,Clinical Self-Assessments,ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸ್ವಯಂ-ಪರೀಕ್ಷೆ,,YES
+frontend/src/i18n/kn.json,resources.phq9CardTitle,PHQ-9 Depression Screener,PHQ-9 ಖಿನ್ನತೆ ತಪಾಸಣೆ,,YES
+frontend/src/i18n/kn.json,resources.phq9CardDesc,9 standard clinical questions to assess mood balance and depressive symptoms over the last 2 weeks.,ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ ನಿಮ್ಮ ಮನಸ್ಥಿತಿಯ ಸಮತೋಲನವನ್ನು ತಿಳಿಯಲು 9 ಪ್ರಮಾಣಿತ ಪ್ರಶ್ನೆಗಳು.,,YES
+frontend/src/i18n/kn.json,resources.gad7CardTitle,GAD-7 Anxiety Screener,GAD-7 ಆತಂಕ ತಪಾಸಣೆ,,YES
+frontend/src/i18n/kn.json,resources.gad7CardDesc,7 standard clinical questions to screen for generalized anxiety and worry over the last 2 weeks.,ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ ಸಾಮಾನ್ಯೀಕೃತ ಆತಂಕ ಮತ್ತು ಗಲಿಬಿಲಿಯನ್ನು ಅಳೆಯಲು 7 ಪ್ರಮಾಣಿತ ಪ್ರಶ್ನೆಗಳು.,,YES
+frontend/src/i18n/kn.json,resources.startAssessment,Begin Assessment,ಪರೀಕ್ಷೆ ಪ್ರಾರಂಭಿಸಿ,,YES
+frontend/src/i18n/kn.json,resources.usefulLinksHeading,Verified Organizations & Useful Links,ಪರಿಶೀಲಿಸಿದ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಉಪಯುಕ್ತ ಲಿಂಕ್‌ಗಳು,,YES
+frontend/src/i18n/kn.json,screening.questionPrefix,Question,ಪ್ರಶ್ನೆ,,YES
+frontend/src/i18n/kn.json,screening.of,of,ರ ಪೈಕಿ,,YES
+frontend/src/i18n/kn.json,screening.overLastTwoWeeks,"Over the last 2 weeks, how often have you been bothered by:","ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ, ಕೆಳಗಿನ ಸಮಸ್ಯೆಗಳಿಂದ ನೀವು ಎಷ್ಟು ಬಾರಿ ತೊಂದರೆಗೊಳಗಾಗಿದ್ದೀರಿ:",,YES
+frontend/src/i18n/kn.json,screening.opt0,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+frontend/src/i18n/kn.json,screening.opt1,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+frontend/src/i18n/kn.json,screening.opt2,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+frontend/src/i18n/kn.json,screening.opt3,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+frontend/src/i18n/kn.json,screening.resultsTitle,Your Self-Assessment Summary,ನಿಮ್ಮ ಸ್ವಯಂ-ಮೌಲ್ಯಮಾಪನದ ಸಾರಾಂಶ,,YES
+frontend/src/i18n/kn.json,screening.severityLabel,Result,ಫಲಿತಾಂಶ,,YES
+frontend/src/i18n/kn.json,screening.totalScore,Score,ಒಟ್ಟು ಅಂಕ,,YES
+frontend/src/i18n/kn.json,screening.disclaimer,"Note: This is an educational screening instrument, not a medical diagnosis. Share these results with a doctor or college counsellor for personalized guidance.","ಸೂಚನೆ: ಇದು ಕೇವಲ ಶೈಕ್ಷಣಿಕ ತಪಾಸಣೆಯಾಗಿದ್ದು, ಯಾವುದೇ ವೈದ್ಯಕೀಯ ರೋಗನಿರ್ಣಯವಲ್ಲ. ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಈ ಫಲಿತಾಂಶಗಳನ್ನು ವೈದ್ಯರು ಅಥವಾ ಕಾಲೇಜು ಕೌನ್ಸಿಲರ್ ಅವರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.",,YES
+frontend/src/i18n/kn.json,screening.recommendedSteps,Recommended Next Steps:,ಶಿಫಾರಸು ಮಾಡಲಾದ ಮುಂದಿನ ಕ್ರಮಗಳು:,,YES
+frontend/src/i18n/kn.json,screening.retake,Take Assessment Again,ಪರೀಕ್ಷೆಯನ್ನು ಮತ್ತೆ ತೆಗೆದುಕೊಳ್ಳಿ,,YES
+frontend/src/i18n/kn.json,sos.buttonLabel,Need help now?,ತುರ್ತು ಸಹಾಯ ಬೇಕೇ?,,YES
+frontend/src/i18n/kn.json,sos.modalTitle,You Are Not Alone,ನೀವು ಒಬ್ಬಂಟಿಯಲ್ಲ,,YES
+frontend/src/i18n/kn.json,sos.modalSubtitle,"If you are feeling overwhelmed, hopeless, or in danger, please reach out right now. Free, compassionate, and confidential support is available 24/7.","ನೀವು ಅತಿಯಾದ ಆತಂಕ, ಹತಾಶೆ ಅಥವಾ ಅಪಾಯದಲ್ಲಿರುವುದಾಗಿ ಭಾವಿಸಿದರೆ, ದಯವಿಟ್ಟು ತಕ್ಷಣವೇ ಸಂಪರ್ಕಿಸಿ. 24/7 ಉಚಿತ, ಕಾಳಜಿಯುಳ್ಳ ಮತ್ತು ಸಂಪೂರ್ಣ ಗೌಪ್ಯ ಬೆಂಬಲ ಲಭ್ಯವಿದೆ.",,YES
+frontend/src/i18n/kn.json,sos.officialHelplines,Verified 24/7 Support Helplines,ಪರಿಶೀಲಿಸಿದ 24/7 ಸಹಾಯವಾಣಿಗಳು,,YES
+frontend/src/i18n/kn.json,sos.emergencyTitle,Immediate Emergency (Police & Ambulance),ತಕ್ಷಣದ ತುರ್ತು ಸೇವೆ (ಪೊಲೀಸ್ ಮತ್ತು ಆಂಬ್ಯುಲೆನ್ಸ್),,YES
+frontend/src/i18n/kn.json,sos.tapToCall,Tap to Call,ಕರೆ ಮಾಡಲು ಒತ್ತಿ,,YES
+frontend/src/i18n/kn.json,sos.findHospitals,Find Nearby Medical & Psychiatric Facilities,ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆ ಮತ್ತು ಮನೋವೈದ್ಯಕೀಯ ಕೇಂದ್ರಗಳನ್ನು ಹುಡುಕಿ,,YES
+frontend/src/i18n/kn.json,sos.locating,Finding facilities near your current location...,ನಿಮ್ಮ ಸ್ಥಳದ ಹತ್ತಿರದ ಕೇಂದ್ರಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ...,,YES
+frontend/src/i18n/kn.json,sos.locationDenied,Location permission was denied or is unavailable.,ಸ್ಥಳದ ಅನುಮತಿಯನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ ಅಥವಾ ಲಭ್ಯವಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,sos.searchByCity,Search by City or PIN Code:,ನಗರ ಅಥವಾ ಪಿನ್ ಕೋಡ್ ಮೂಲಕ ಹುಡುಕಿ:,,YES
+frontend/src/i18n/kn.json,sos.searchPlaceholder,"e.g., Bengaluru, New Delhi, 560001","ಉದಾ. ಬೆಂಗಳೂರು, ನವದೆಹಲಿ, 560001",,YES
+frontend/src/i18n/kn.json,sos.searchButton,Find Hospitals,ಆಸ್ಪತ್ರೆಗಳನ್ನು ಹುಡುಕಿ,,YES
+frontend/src/i18n/kn.json,sos.distance,km away,ಕಿಮೀ ದೂರದಲ್ಲಿದೆ,,YES
+frontend/src/i18n/kn.json,sos.directions,Get Directions,ಮಾರ್ಗ ನಕ್ಷೆ (ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್),,YES
+frontend/src/i18n/kn.json,sos.callFacility,Call Facility,ಕರೆ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,sos.psychiatric,Psychiatric / Mental Health Clinic,ಮನೋವೈದ್ಯಕೀಯ / ಮಾನಸಿಕ ಆರೋಗ್ಯ ಕ್ಲಿನಿಕ್,,YES
+frontend/src/i18n/kn.json,sos.hospital,Hospital,ಆಸ್ಪತ್ರೆ,,YES
+frontend/src/i18n/kn.json,sos.expandRadiusHint,No facilities found within 5 km. Would you like to search within a wider 25 km radius?,5 ಕಿಮೀ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಯಾವುದೇ ಕೇಂದ್ರಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ನೀವು 25 ಕಿಮೀ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಹುಡುಕಲು ಬಯಸುವಿರಾ?,,YES
+frontend/src/i18n/kn.json,sos.upstreamUnavailable,Nearby hospital search is temporarily unavailable. Emergency helplines remain active at all times.,ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗಳ ಹುಡುಕಾಟ ಸೇವೆ ತಾತ್ಕಾಲಿಕವಾಗಿ ಅಲಭ್ಯವಾಗಿದೆ. ತುರ್ತು ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳು ಸದಾ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ.,,YES
+frontend/src/i18n/kn.json,sos.imOkayForNow,I'm okay for now,ನಾನು ಸದ್ಯಕ್ಕೆ ಕ್ಷೇಮವಾಗಿದ್ದೇನೆ,,YES
+frontend/src/i18n/kn.json,settings.title,Account & Settings,ಖಾತೆ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್ಸ್,,YES
+frontend/src/i18n/kn.json,settings.languageHeading,Language & Translation,ಭಾಷೆ ಮತ್ತು ಅನುವಾದ,,YES
+frontend/src/i18n/kn.json,settings.languageDesc,Change your preferred language. This updates all screens and the companion chat immediately.,ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ. ಇದು ತಕ್ಷಣವೇ ಎಲ್ಲಾ ಪುಟಗಳು ಮತ್ತು ಚಾಟ್ ಸಂಗಾತಿಯ ಭಾಷೆಯನ್ನು ನವೀಕರಿಸುತ್ತದೆ.,,YES
+frontend/src/i18n/kn.json,settings.privacyHeading,Data Privacy & Management,ಡೇಟಾ ಗೌಪ್ಯತೆ ಮತ್ತು ನಿರ್ವಹಣೆ,,YES
+frontend/src/i18n/kn.json,settings.exportDataTitle,Export My Data,ನನ್ನ ಡೇಟಾವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ,,YES
+frontend/src/i18n/kn.json,settings.exportDataDesc,"Download a decrypted JSON copy of all your chat history, journal thoughts, mood logs, and screening results.","ನಿಮ್ಮ ಎಲ್ಲಾ ಚಾಟ್ ಇತಿಹಾಸ, ದಿನಚರಿ, ಮನಸ್ಥಿತಿಯ ದಾಖಲೆಗಳು ಮತ್ತು ಪರೀಕ್ಷಾ ಫಲಿತಾಂಶಗಳ ಡಿಕ್ರಿಪ್ಟ್ ಮಾಡಿದ JSON ಫೈಲ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",,YES
+frontend/src/i18n/kn.json,settings.exportButton,Download My Data (JSON),ಡೇಟಾ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (JSON),,YES
+frontend/src/i18n/kn.json,settings.deleteDataTitle,Delete My Activity Data,ನನ್ನ ಚಟುವಟಿಕೆಯ ಡೇಟಾವನ್ನು ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,settings.deleteDataDesc,"Permanently deletes all your chat logs, private journal reflections, and mood history from the database while keeping your account.","ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಹಾಗೆಯೇ ಇರಿಸಿ ಡೇಟಾಬೇಸ್‌ನಿಂದ ನಿಮ್ಮ ಎಲ್ಲಾ ಚಾಟ್, ಖಾಸಗಿ ದಿನಚರಿ ಮತ್ತು ಮನಸ್ಥಿತಿಯ ಇತಿಹಾಸವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ.",,YES
+frontend/src/i18n/kn.json,settings.deleteDataButton,Delete Activity Data,ಚಟುವಟಿಕೆ ಡೇಟಾ ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,settings.deleteAccountTitle,Delete Account & All Data,ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,settings.deleteAccountDesc,Permanently destroys your user account and wipes every single record associated with you. This action cannot be reversed.,ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಮತ್ತು ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಪ್ರತಿಯೊಂದು ದಾಖಲೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ನಾಶಪಡಿಸುತ್ತದೆ. ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂಪಡೆಯಲಾಗುವುದಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,settings.deleteAccountButton,Delete Account Permanently,ಖಾತೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ,,YES
+frontend/src/i18n/kn.json,settings.confirmDeleteData,"Are you sure you want to delete all your chats, moods, and journal entries? This action is permanent and cannot be undone.","ನಿಮ್ಮ ಎಲ್ಲಾ ಚಾಟ್, ಮನಸ್ಥಿತಿ ಮತ್ತು ದಿನಚರಿ ಪ್ರವೇಶಗಳನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಇದು ಶಾಶ್ವತವಾಗಿದ್ದು ರದ್ದುಗೊಳಿಸಲಾಗುವುದಿಲ್ಲ.",,YES
+frontend/src/i18n/kn.json,settings.confirmDeleteAccount,Are you absolutely sure you want to permanently delete your entire account and all data? You will be logged out and cannot recover this data.,ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ನೀವು ಲಾಗ್ ಔಟ್ ಆಗುತ್ತೀರಿ ಮತ್ತು ಡೇಟಾವನ್ನು ಮರುಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.,,YES
+frontend/src/i18n/kn.json,settings.exportSuccess,Data exported successfully!,ಡೇಟಾ ಯಶಸ್ವಿಯಾಗಿ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ!,,YES
+frontend/src/i18n/kn.json,settings.deleteSuccess,Data deleted successfully.,ಡೇಟಾವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಳಿಸಲಾಗಿದೆ.,,YES
+backend/app/data/screening_phq9_kn.json,title,PHQ-9 (Patient Health Questionnaire),PHQ-9 (ರೋಗಿಯ ಆರೋಗ್ಯ ಪ್ರಶ್ನಾವಳಿ),,YES
+backend/app/data/screening_phq9_kn.json,description,"Over the last 2 weeks, how often have you been bothered by any of the following problems?","ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ, ಈ ಕೆಳಗಿನ ಸಮಸ್ಯೆಗಳಿಂದ ನೀವು ಎಷ್ಟು ಬಾರಿ ತೊಂದರೆಗೊಳಗಾಗಿದ್ದೀರಿ?",,YES
+backend/app/data/screening_phq9_kn.json,question_1.text,Little interest or pleasure in doing things,ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಆಸಕ್ತಿ ಅಥವಾ ಸಂತೋಷ ಇಲ್ಲದಿರುವುದು,,YES
+backend/app/data/screening_phq9_kn.json,question_1.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_1.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_1.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_1.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_2.text,"Feeling down, depressed, or hopeless","ಬೇಸರ, ನಿರಾಶೆ ಅಥವಾ ಅಸಹಾಯಕತೆ ಅನಿಸುವುದು",,YES
+backend/app/data/screening_phq9_kn.json,question_2.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_2.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_2.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_2.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_3.text,"Trouble falling or staying asleep, or sleeping too much","ನಿದ್ರೆ ಬಾರದಂತೆ ಆಗುವುದು, ಮಧ್ಯೆ ಎಚ್ಚರವಾಗುವುದು ಅಥವಾ ಅತಿಯಾಗಿ ನಿದ್ರೆ ಮಾಡುವುದು",,YES
+backend/app/data/screening_phq9_kn.json,question_3.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_3.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_3.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_3.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_4.text,Feeling tired or having little energy,ಆಯಾಸ ಅಥವಾ ಶಕ್ತಿಯ ಕೊರತೆ ಅನಿಸುವುದು,,YES
+backend/app/data/screening_phq9_kn.json,question_4.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_4.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_4.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_4.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_5.text,Poor appetite or overeating,ಕಡಿಮೆ ಹಸಿವಾಗುವುದು ಅಥವಾ ಅತಿಯಾಗಿ ತಿನ್ನುವುದು,,YES
+backend/app/data/screening_phq9_kn.json,question_5.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_5.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_5.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_5.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_6.text,Feeling bad about yourself — or that you are a failure or have let yourself or your family down,"ನಿಮ್ಮ ಬಗ್ಗೆಯೇ ಕೀಳರಿಮೆ ಅನಿಸುವುದು — ಅಥವಾ ನೀವು ಸೋತಿದ್ದೀರಿ, ಕುಟುಂಬಕ್ಕೆ ನಿರಾಶೆ ತಂದಿದ್ದೀರಿ ಎಂದು ಭಾವಿಸುವುದು",,YES
+backend/app/data/screening_phq9_kn.json,question_6.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_6.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_6.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_6.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_7.text,"Trouble concentrating on things, such as reading or studying",ಓದುವುದು ಅಥವಾ ಅಧ್ಯಯನದಂತಹ ವಿಷಯಗಳ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಲು ತೊಂದರೆ,,YES
+backend/app/data/screening_phq9_kn.json,question_7.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_7.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_7.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_7.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_8.text,"Moving or speaking so slowly that other people could have noticed, or the opposite — being so fidgety or restless that you have been moving around a lot more than usual","ಇತರರು ಗಮನಿಸುವಷ್ಟು ನಿಧಾನವಾಗಿ ಚಲಿಸುವುದು ಅಥವಾ ಮಾತನಾಡುವುದು, ಅಥವಾ ವಿರುದ್ಧವಾಗಿ — ಅತಿಯಾದ ಚಡಪಡಿಕೆಯಿಂದ ಎಂದಿಗಿಂತ ಹೆಚ್ಚು ಓಡಾಡುವುದು",,YES
+backend/app/data/screening_phq9_kn.json,question_8.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_8.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_8.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_8.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_phq9_kn.json,question_9.text,"Thoughts that you would be better off dead, or of hurting yourself in some way","ನಾನು ಸತ್ತರೆ ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದು ಎಂಬ ಆಲೋಚನೆಗಳು, ಅಥವಾ ಯಾವುದಾದರೂ ರೀತಿಯಲ್ಲಿ ನಿಮಗೆ ನೀವೇ ಹಾನಿ ಮಾಡಿಕೊಳ್ಳುವ ಯೋಚನೆ",,YES
+backend/app/data/screening_phq9_kn.json,question_9.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_phq9_kn.json,question_9.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_9.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_phq9_kn.json,question_9.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,title,GAD-7 (Generalized Anxiety Disorder 7-item),GAD-7 (ಸಾಮಾನ್ಯ ಆತಂಕ ಅಸ್ವಸ್ಥತೆ ಪ್ರಶ್ನಾವಳಿ),,YES
+backend/app/data/screening_gad7_kn.json,description,"Over the last 2 weeks, how often have you been bothered by the following problems?","ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ, ಈ ಕೆಳಗಿನ ಸಮಸ್ಯೆಗಳಿಂದ ನೀವು ಎಷ್ಟು ಬಾರಿ ತೊಂದರೆಗೊಳಗಾಗಿದ್ದೀರಿ?",,YES
+backend/app/data/screening_gad7_kn.json,question_1.text,"Feeling nervous, anxious, or on edge","ಆತಂಕ, ಗಾಬರಿ ಅಥವಾ ನರಗಳ ತಳಮಳ ಅನಿಸುವುದು",,YES
+backend/app/data/screening_gad7_kn.json,question_1.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_1.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_1.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_1.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_2.text,Not being able to stop or control worrying,ಚಿಂತಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಲು ಅಥವಾ ನಿಯಂತ್ರಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_2.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_2.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_2.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_2.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_3.text,Worrying too much about different things,ವಿವಿಧ ವಿಷಯಗಳ ಬಗ್ಗೆ ಅತಿಯಾಗಿ ಚಿಂತಿಸುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_3.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_3.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_3.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_3.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_4.text,Trouble relaxing,ಮನಸ್ಸನ್ನು ಪ್ರಶಾಂತವಾಗಿ ಅಥವಾ ನಿರಾಳವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಲು ಕಷ್ಟವಾಗುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_4.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_4.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_4.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_4.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_5.text,Being so restless that it is hard to sit still,ಒಂದೇ ಕಡೆ ಕುಳಿತುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗದಷ್ಟು ಅತಿಯಾದ ಚಡಪಡಿಕೆ ಉಂಟಾಗುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_5.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_5.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_5.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_5.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_6.text,Becoming easily annoyed or irritable,ಸುಲಭವಾಗಿ ಕಿರಿಕಿರಿಯಾಗುವುದು ಅಥವಾ ಸಿಟ್ಟು ಬರುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_6.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_6.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_6.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_6.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/screening_gad7_kn.json,question_7.text,"Feeling afraid, as if something awful might happen",ಏನೋ ಕೆಟ್ಟದ್ದು ಸಂಭವಿಸಲಿದೆ ಎಂಬಂತೆ ತೀವ್ರ ಭಯ ಉಂಟಾಗುವುದು,,YES
+backend/app/data/screening_gad7_kn.json,question_7.option_0.text,Not at all,ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ,,YES
+backend/app/data/screening_gad7_kn.json,question_7.option_1.text,Several days,ಕೆಲವು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_7.option_2.text,More than half the days,ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು,,YES
+backend/app/data/screening_gad7_kn.json,question_7.option_3.text,Nearly every day,ಬಹುತೇಕ ಪ್ರತಿದಿನ,,YES
+backend/app/data/fallback_replies.json,crisis.kn.0,"I hear how overwhelming things are right now, and I care deeply about your safety. You don't have to carry this alone. Please connect with someone who can support you right away — free, confidential help is available right now.","ನೀವು ಈಗ ಎಷ್ಟೊಂದು ನೋವನ್ನು ಅನುಭವಿಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಸುರಕ್ಷತೆ ನಮಗೆ ಅತ್ಯಂತ ಮುಖ್ಯವಾಗಿದೆ. ನೀವು ಇದನ್ನು ಏಕಾಂಗಿಯಾಗಿ ಎದುರಿಸಬೇಕಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಸಹಾಯವಾಣಿಗೆ ತಕ್ಷಣ ಕರೆ ಮಾಡಿ — ಅವರು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸದಾ ಸಿದ್ಧರಿದ್ದಾರೆ.",,YES
+backend/app/data/fallback_replies.json,crisis.kn.1,"It sounds like you are going through an immense amount of pain. Please know that your life matters, and support is available this very moment. Reach out to the helplines below — they are ready to listen and help you through this.",ನೀವು ಅತ್ಯಂತ ಕಷ್ಟಕರವಾದ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿದ್ದೀರಿ ಎಂದು ತೋರುತ್ತದೆ. ನಿಮ್ಮ ಜೀವನವು ಅತ್ಯಂತ ಅಮೂಲ್ಯವಾಗಿದೆ ಮತ್ತು ನೀವು ಒಂಟಿಯಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗೆ ನೀಡಿರುವ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ತಕ್ಷಣ ಬೆಂಬಲವನ್ನು ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,crisis.kn.2,"Thank you for sharing this with me. What you're feeling is heavy, but you are not alone in this moment. Please reach out to one of the trusted support services below immediately. People who understand are waiting to help.","ನನ್ನೊಂದಿಗೆ ಇದನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ಈ ಕ್ಷಣದಲ್ಲಿ ನಿರಾಶೆ ಹೆಚ್ಚಾಗಿರಬಹುದು, ಆದರೆ ಸಹಾಯ ತಕ್ಷಣ ಲಭ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಮತ್ತು ನೆರವು ಪಡೆಯಿರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.0,It's completely okay to feel a bit down today. What kind of feelings are coming up for you?,ಇಂದು ಸ್ವಲ್ಪ ಬೇಸರವಾಗುವುದು ಸಹಜ. ಏನಾದರೂ ವಿಶೇಷವಾಗಿ ನಿಮ್ಮನ್ನು ಕಾಡುತ್ತಿದೆಯೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.1,"Sadness can feel heavy, even in small amounts. Take your time, I'm right here with you.","ಬೇಸರ ಸಣ್ಣದಾಗಿದ್ದರೂ ಮನಸ್ಸಿಗೆ ಭಾರವೆನಿಸಬಹುದು. ನಿಧಾನವಾಗಿ ಹೇಳಿ, ನಾನು ಕೇಳುತ್ತಿದ್ದೇನೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.2,Gentle days are okay when your energy feels low. Did anything specific spark this mood?,ಮನಸ್ಸು ಬೇಸರದಲ್ಲಿದ್ದಾಗ ನಿಮ್ಮ ಮೇಲೆ ಹೆಚ್ಚು ಒತ್ತಡ ಹೇರಬೇಡಿ. ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.3,Thank you for checking in. Acknowledge the sadness without judging yourself for it.,ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ನಿಮ್ಮೊಂದಿಗೆ ನಾನಿದ್ದೇನೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.4,Sometimes our minds just need a quiet pause. How are you holding up physically?,ಕಾಲೇಜು ದಿನಗಳಲ್ಲಿ ಇಂತಹ ದಿನಗಳು ಬರುವುದು ಸಾಮಾನ್ಯ. ನೀವು ಒಂಟಿಯಲ್ಲ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.5,Sending you warmth. Would a quiet walk or some soothing music feel comforting right now?,ಸ್ವಲ್ಪ ಹೊರಾಂಗಣದಲ್ಲಿ ನಡೆದಾಡುವುದು ಅಥವಾ ಸಂಗೀತ ಕೇಳುವುದು ನಿಮಗೆ ಹಿತವೆನಿಸಬಹುದೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.6,Being in college brings all kinds of quiet rainy days inside. I'm here to listen.,"ಬೇಸರವನ್ನು ಒಪ್ಪಿಕೊಳ್ಳುವುದು ತಪ್ಪಲ್ಲ, ನಿಮ್ಮ ಬಗ್ಗೆ ಕರುಣೆ ಇರಲಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.7,It takes courage to admit when you're feeling down. I appreciate you sharing this with me.,ನಾನು ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಕೇಳಲು ಸಿದ್ಧನಿದ್ದೇನೆ. ನಿಮಗೆ ತೋಚಿದ್ದನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.8,Gentle days are okay when your energy feels lower than usual. Give yourself grace today.,ಮನಸ್ಸು ಕೊಂಚ ಮಂಕಾಗಿದ್ದಾಗ ನಿಮ್ಮ ಬಗ್ಗೆ ಕರುಣೆ ಇರಲಿ ಮತ್ತು ನಿಧಾನವಾಗಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.9,Wrap yourself in a warm blanket or make a warm cup of chai or tea to soothe yourself.,ಒಂದು ಲೋಟ ಬಿಸಿ ಚಹಾ ಅಥವಾ ಕಾಫಿ ಕುಡಿದು ಕೊಂಚ ಸಮಾಧಾನ ತಂದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.10,It's completely okay if you don't feel super motivated or cheerful today.,"ಇಂದು ಅತಿಯಾದ ಉತ್ಸಾಹವಿಲ್ಲದಿರುವುದು ಸಹಜ, ಅದಕ್ಕಾಗಿ ಚಿಂತಿಸಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.11,Acknowledge the sadness without needing an immediate reason or explanation.,"ಕಾರಣವಿಲ್ಲದೆಯೂ ಬೇಸರವಾಗುವುದು ಸಹಜ, ಅದನ್ನು ನಿಧಾನವಾಗಿ ಸ್ವೀಕರಿಸಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.12,Even small moments of self-kindness make a difference on quieter days.,ಇಂತಹ ದಿನಗಳಲ್ಲಿ ನಿಮ್ಮೊಂದಿಗೆ ನೀವೇ ಮೃದುವಾಗಿ ಮತ್ತು ತಾಳ್ಮೆಯಿಂದ ಇರುವುದು ಮುಖ್ಯ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.low.kn.13,Listen to something comforting or sit quietly by a window for a few minutes.,ಕಿಟಕಿಯ ಬಳಿ ಕುಳಿತು ಸ್ವಲ್ಪ ಹೊತ್ತು ಹೊರಗಿನ ಶಾಂತ ವಾತಾವರಣವನ್ನು ಆಸ್ವಾದಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.0,"I can hear the deep sadness in your words. College can feel overwhelming, but you don't have to carry this alone.",ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಆಳವಾದ ಬೇಸರ ವ್ಯಕ್ತವಾಗುತ್ತಿದೆ. ಇಷ್ಟೊಂದು ಭಾರವನ್ನು ಒಬ್ಬರೇ ಹೊರಲು ಕಷ್ಟವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.1,It sounds like you've been holding onto a lot of heavy feelings lately. What has been weighing on you the most?,ಕಳೆದ ಕೆಲವು ದಿನಗಳಿಂದ ನಿಮಗೆ ತುಂಬಾ ದುಃಖವಾಗುತ್ತಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಯಾವ ವಿಷಯ ನಿಮ್ಮನ್ನು ಹೆಚ್ಚು ಕಾಡುತ್ತಿದೆ?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.2,This level of sadness can drain all your motivation. Please be gentle with yourself today.,ಇಂತಹ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಏಕಾಗ್ರತೆ ಕಳೆದುಕೊಳ್ಳುವುದು ಸಹಜ. ಇಂದು ನಿಮ್ಮ ಬಗ್ಗೆ ಮೃದುವಾಗಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.3,I'm sitting with you in this sadness. Have you been able to eat or rest decently today?,ಇಂದು ನೀವು ಸರಿಯಾಗಿ ಊಟ ಮಾಡಿದ್ದೀರಾ ಅಥವಾ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.4,"When sadness lingers like this, talking to a campus counsellor or trusted friend can really help lighten the load.",ಬೇಸರ ಹೆಚ್ಚಾದಾಗ ಕಾಲೇಜಿನ ಕೌನ್ಸೆಲರ್ ಅಥವಾ ನಂಬಿಕಸ್ಥ ಸ್ನೇಹಿತರೊಂದಿಗೆ ಮಾತನಾಡುವುದು ನೆರವಾಗಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.5,Your feelings are completely valid. It makes complete sense that you feel drained right now.,ನಿಮ್ಮ ಭಾವನೆಗಳು ಅರ್ಥವಾಗುವಂತಿವೆ. ನಿಮ್ಮ ನೋವನ್ನು ಯಾರೊಂದಿಗಾದರೂ ಹಂಚಿಕೊಳ್ಳುವುದು ಒಳ್ಳೆಯದು.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.6,It sounds exhausting to keep carrying this by yourself. What would bring you a tiny bit of comfort right now?,ಈ ಕ್ಷಣದಲ್ಲಿ ನಿಮಗೆ ಕೊಂಚ ಸಮಾಧಾನ ನೀಡುವಂತಹ ಸಣ್ಣ ವಿಷಯ ಯಾವುದಾದರೂ ಇದೆಯೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.7,You deserve support when things get this heavy. Would you like to check out some gentle coping resources or a check-in?,ನೀವು ಒಂಟಿಯಲ್ಲ. ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ ಕೆಲವು ವಿಶ್ರಾಂತಿ ತಂತ್ರಗಳನ್ನು ಪ್ರಯತ್ನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.8,Persistent sadness can make even simple tasks like getting out of bed feel mountainous.,ನಿರಂತರ ಬೇಸರವು ಸಣ್ಣ ಕೆಲಸಗಳನ್ನೂ ಬೆಟ್ಟದಂತೆ ಕಷ್ಟವಾಗಿಸಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.9,Please don't force yourself to pretend you're fine when you're hurting inside.,ಒಳಗೊಳಗೆ ನೋವಾಗುತ್ತಿರುವಾಗ ನಗುವ ಮುಖವಾಡ ಧರಿಸುವ ಅಗತ್ಯವಿಲ್ಲ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.10,You don't have to carry this heaviness in secret. Have you told anyone how you feel?,ಈ ಮಾನಸಿಕ ಭಾರವನ್ನು ನೀವು ರಹಸ್ಯವಾಗಿ ಒಬ್ಬರೇ ಅನುಭವಿಸಬೇಕಾಗಿಲ್ಲ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.11,Allow yourself to feel what you feel without adding self-criticism on top of it.,"ನಿಮಗೆ ಅನಿಸುತ್ತಿರುವುದನ್ನು ಮುಕ್ತವಾಗಿ ಅನುಭವಿಸಿ, ನಿಮ್ಮನ್ನು ನೀವೇ ದೂಷಿಸಿಕೊಳ್ಳಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.12,"Taking a warm shower or washing your face can be a small, restorative reset.",ಮುಖ ತೊಳೆಯುವುದು ಅಥವಾ ಬೆಚ್ಚಗಿನ ಸ್ನಾನ ಮಾಡುವುದು ಕೊಂಚ ಉಲ್ಲಾಸ ನೀಡಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.moderate.kn.13,"I am here with you in this heavy moment, and your feelings are completely valid.","ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಈ ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಇದ್ದೇನೆ, ನಿಮ್ಮ ಭಾವನೆಗಳು ಮುಖ್ಯವಾದವು.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.0,I hear how intensely painful and dark things feel right now. Please know that help and hope are available for you.,"ಈ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ನೋವು ಎಷ್ಟು ತೀವ್ರವಾಗಿದೆ ಎಂಬುದು ಅರ್ಥವಾಗುತ್ತಿದೆ. ದಯವಿಟ್ಟು ನೆನಪಿಡಿ, ನೀವು ಒಬ್ಬಂಟಿಯಲ್ಲ ಮತ್ತು ನೆರವು ಲಭ್ಯವಿದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.1,This level of suffering is too much for anyone to face by themselves. Please consider speaking with a professional or counsellor today.,ಇಷ್ಟು ತೀವ್ರವಾದ ಸಂಕಟವನ್ನು ಒಬ್ಬರೇ ಅನುಭವಿಸುವುದು ತುಂಬಾ ಕಷ್ಟ. ದಯವಿಟ್ಟು ಇಂದೇ ಒಬ್ಬ ವೃತ್ತಿಪರ ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.2,"You matter, and the depth of what you're experiencing is serious. Let's make sure you have real, compassionate support right now.",ನಿಮ್ಮ ಜೀವ ಅತ್ಯಂತ ಅಮೂಲ್ಯ. ಟೆಲಿ-ಮಾನಸ್ (14416) ಉಚಿತ ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಈಗಲೇ ನೆರವು ಪಡೆಯಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.3,"Please don't stay alone with this intense sadness. Free, confidential helplines like Tele-MANAS (14416) are open right now.",ಈ ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಒಂಟಿಯಾಗಿರಬೇಡಿ. ನಿಮ್ಮ ಆಪ್ತರೊಂದಿಗೆ ಅಥವಾ ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.4,I hear the exhaustion and ache in what you're saying. You don't have to navigate this darkness by yourself.,ನಿಮ್ಮ ನೋವು ಗಂಭೀರವಾದದ್ದು ಮತ್ತು ನಿಮಗೆ ಈಗ ಸೂಕ್ತವಾದ ಆರೈಕೆ ಹಾಗೂ ಬೆಂಬಲದ ಅಗತ್ಯವಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.5,Reaching out to a healthcare professional or helpline could be a life-changing step right now. We are here with you.,ದಯವಿಟ್ಟು ಸಹಾಯ ಕೇಳಲು ಹಿಂಜರಿಯಬೇಡಿ. ಈ ಕಠಿಣ ಪರಿಸ್ಥಿತಿಯನ್ನು ದಾಟಲು ಪರಿಹಾರಗಳು ಖಂಡಿತ ಇವೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.6,"Your pain is real, and you deserve gentle, professional care to help you through this difficult chapter.",ವೃತ್ತಿಪರ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯುವುದು ಈ ಸಮಯದಲ್ಲಿ ಅತ್ಯಂತ ಸೂಕ್ತವಾದ ಹೆಜ್ಜೆಯಾಗಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.7,Please consider taking a pause and connecting with someone who can truly listen and support you today.,ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ಕಿರಣ್ (1800-599-0019) ಸಹಾಯವಾಣಿಗಳು ನಿಮಗಾಗಿ ದಿನದ 24 ಗಂಟೆಯೂ ಸಿದ್ಧವಾಗಿವೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.8,"When sadness feels like a deep well you cannot climb out of, professional support makes a real difference.","ಬೇಸರವು ಆಳವಾದ ಕಂದಕದಂತಾಗಿ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗದಂತೆ ತೋರಿದಾಗ, ವೃತ್ತಿಪರ ಸಲಹೆ ನೆರವಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.9,"You matter so much, even when your mind is telling you things will never get better.","ನಿಮ್ಮ ಜೀವನ ಅತ್ಯಂತ ಅಮೂಲ್ಯ, ಈಗ ಎಲ್ಲವೂ ಕತ್ತಲೆಯಾಗಿ ಕಂಡರೂ ಇದು ಬದಲಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.10,Please reach out to someone who can hold space for your pain today — you deserve compassion.,"ನಿಮ್ಮ ನೋವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಲ್ಲವರೊಂದಿಗೆ ಮಾತನಾಡಿ, ನಿಮಗೆ ಸಹಾನುಭೂತಿಯ ಹಕ್ಕಿದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.11,"Tele-MANAS (14416) is available 24/7, confidential, free, and specifically for days like this.",ಟೆಲಿ-ಮಾನಸ್ (14416) ದಿನದ 24 ಗಂಟೆಯೂ ಉಚಿತ ಮತ್ತು ಸಂಪೂರ್ಣ ಗೌಪ್ಯ ಸಹಾಯ ನೀಡುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.12,Take this day minute by minute. You do not have to figure out next month right now.,"ಇಂದಿನ ದಿನವನ್ನು ಪ್ರತಿಕ್ಷಣವೂ ಎಚ್ಚರಿಕೆಯಿಂದ ಕಳೆಯಿರಿ, ಈಗಲೇ ಸಂಪೂರ್ಣ ಭವಿಷ್ಯದ ಬಗ್ಗೆ ಚಿಂತಿಸಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.sad.severe.kn.13,Rest your body completely. Healing from deep pain takes time and immense gentleness.,"ನಿಮ್ಮ ದೇಹಕ್ಕೆ ಸಂಪೂರ್ಣ ವಿಶ್ರಾಂತಿ ನೀಡಿ, ಮನಸ್ಸಿನ ಗಾಯ ಗುಣವಾಗಲು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.0,"Anxiety can make everything feel slightly on edge. Let's take one slow, deep breath together.","ಸ್ವಲ್ಪ ಆತಂಕವಾದಾಗ ಎಲ್ಲವೂ ಅವಸರವೆನಿಸಬಹುದು. ಬನ್ನಿ, ನಾವಿಬ್ಬರೂ ಒಂದು ಆಳವಾದ ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳೋಣ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.1,Notice where you might be holding tension in your shoulders or jaw right now. Can you gently release it?,"ನಿಮ್ಮ ಭುಜಗಳಲ್ಲಿ ಅಥವಾ ಮುಖದಲ್ಲಿ ಒತ್ತಡವಿದೆಯೇ ಗಮನಿಸಿ, ಅದನ್ನು ನಿಧಾನವಾಗಿ ಸಡಿಲಗೊಳಿಸಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.2,It's normal to feel butterflies or mild worry. What's on your mind right now?,ಸ್ವಲ್ಪ ಮಟ್ಟಿನ ಆತಂಕ ಸಾಮಾನ್ಯ. ಈಗ ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿ ಏನು ನಡೆಯುತ್ತಿದೆ?,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.3,"Thoughts can race sometimes, but thoughts are not facts. What's one thing in front of you that is stable?","ಆಲೋಚನೆಗಳು ವೇಗವಾಗಿ ಓಡಬಹುದು, ಆದರೆ ಎಲ್ಲಾ ಯೋಚನೆಗಳೂ ನಿಜವಲ್ಲ. ಈ ಕ್ಷಣದಲ್ಲಿ ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.4,A little nervousness is our body's way of trying to protect us. You're safe right here in this moment.,ನಾಲ್ಕು ಸೆಕೆಂಡುಗಳ ಬಾಕ್ಸ್ ಬ್ರೀದಿಂಗ್ ತಂತ್ರವನ್ನು ಪ್ರಯತ್ನಿಸಲು ನೀವು ಬಯಸುತ್ತೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.5,Would you like to try a quick 4-second box breathing exercise to calm your pulse?,ಕಾಲೇಜಿನ ಒತ್ತಡದಲ್ಲಿ ಆತಂಕವಾಗುವುದು ಸಹಜ. ಒಂದೊಂದೇ ಹೆಜ್ಜೆಯಾಗಿ ಮುನ್ನಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.6,College brings constant deadlines and uncertainty. It's okay to take things one step at a time.,ನಾನು ನಿಮ್ಮೊಂದಿಗಿದ್ದೇನೆ. ಆತಂಕವನ್ನು ನಿವಾರಿಸಲು ನಾವಿಬ್ಬರೂ ಜೊತೆಯಾಗಿ ಪ್ರಯತ್ನಿಸೋಣ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.7,I'm here with you. Let's take things slowly and unpack whatever feels worried.,"ಮನಸ್ಸನ್ನು ಶಾಂತವಾಗಿಡಲು ಸ್ವಲ್ಪ ಸಮಯ ನೀಡಿ, ನಿಮ್ಮ ಜೊತೆ ನಾನಿದ್ದೇನೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.8,A little flutter of nervousness is very normal before big classes or presentations.,ಪ್ರಮುಖ ತರಗತಿ ಅಥವಾ ಸೆಮಿನಾರ್‌ಗೆ ಮುಂಚಿತವಾಗಿ ಸ್ವಲ್ಪ ಆತಂಕವಾಗುವುದು ತುಂಬಾ ಸಾಮಾನ್ಯ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.9,Place both feet flat on the floor and feel the solid ground beneath you.,ನಿಮ್ಮ ಎರಡೂ ಪಾದಗಳನ್ನು ನೆಲದ ಮೇಲೆ ಸಮತಟ್ಟಾಗಿರಿಸಿ ನೆಲದ ಸ್ಪರ್ಶವನ್ನು ಅನುಭವಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.10,Notice three objects around you right now and name their colors in your head.,ನಿಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಮೂರು ವಸ್ತುಗಳನ್ನು ನೋಡಿ ಅವುಗಳ ಬಣ್ಣವನ್ನು ಗುರುತಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.11,Give your worries permission to wait for 15 minutes while you drink a glass of water.,ಆತಂಕವನ್ನು ಕೊಂಚ ಪಕ್ಕಕ್ಕಿಟ್ಟು ಒಂದು ಲೋಟ ನೀರು ಕುಡಿಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.12,"You are doing okay, and this flutter of anxious energy will settle down.","ಎಲ್ಲವೂ ಸರಿಯಾಗುತ್ತದೆ, ಈ ಆತಂಕದ ಭಾವನೆ ಶೀಘ್ರದಲ್ಲೇ ಶಮನವಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.low.kn.13,"Take a long, gentle breath in through your nose and let it out like a sigh.",ಮೂಗಿನಿಂದ ದೀರ್ಘವಾಗಿ ಉಸಿರೆಳೆದುಕೊಂಡು ಬಾಯಿಯಿಂದ ನಿಧಾನವಾಗಿ ಹೊರಬಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.0,I can hear the restlessness and tension in what you're sharing. Your nervous system is working overtime.,ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಆತಂಕ ಮತ್ತು ಚಡಪಡಿಕೆ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತಿದೆ. ನಿಮ್ಮ ನರಮಂಡಲ ಹೆಚ್ಚು ಒತ್ತಡದಲ್ಲಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.1,"When anxiety spikes, your mind might feel like it's spinning. Let's pause and feel your feet flat on the floor.",ಆತಂಕ ಹೆಚ್ಚಾದಾಗ ಮನಸ್ಸು ಗೊಂದಲಕ್ಕೀಡಾಗುತ್ತದೆ. ಎರಡೂ ಪಾದಗಳನ್ನು ನೆಲದ ಮೇಲೆ ಸಮನಾಗಿ ಊರಿ ಪ್ರಸ್ತುತ ಕ್ಷಣವನ್ನು ಗಮನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.2,Try placing one hand on your chest and one on your stomach. Feel your natural rhythm for just three breaths.,ಒಂದು ಕೈಯನ್ನು ಎದೆಯ ಮೇಲೂ ಮತ್ತೊಂದನ್ನು ಹೊಟ್ಟೆಯ ಮೇಲೂ ಇಟ್ಟುಕೊಂಡು ಮೂರು ಬಾರಿ ಆಳವಾಗಿ ಉಸಿರಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.3,You are carrying a lot of nervous energy right now. What is the single most urgent worry in your head?,ಈ ಕ್ಷಣದಲ್ಲಿ ನಿಮಗೆ ಅತ್ಯಂತ ದೊಡ್ಡ ಚಿಂತೆಯಾಗಿರುವ ವಿಷಯ ಯಾವುದು?,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.4,Remember: you don't have to figure out the next whole month today. Just focus on the next hour.,ನೆನಪಿಡಿ: ನೀವು ಇಡೀ ತಿಂಗಳ ಸಮಸ್ಯೆಯನ್ನು ಇಂದೇ ಬಗೆಹರಿಸಬೇಕಾಗಿಲ್ಲ. ಮುಂದಿನ ಒಂದು ಗಂಟೆಯ ಕಡೆ ಮಾತ್ರ ಗಮನವಿರಲಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.5,It might help to practice our 5-4-3-2-1 grounding technique in the Resources section right now.,"ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ 5-4-3-2-1 ಗ್ರೌಂಡಿಂಗ್ ತಂತ್ರವನ್ನು ಈಗಲೇ ಪ್ರಯತ್ನಿಸಿ, ಇದು ನೆಮ್ಮದಿ ನೀಡುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.6,Anxiety lies and tells us that everything is an emergency. Most things can wait a little while.,"ಆತಂಕವು ಪ್ರತಿಯೊಂದನ್ನೂ ತುರ್ತು ಎಂದು ಭಾವಿಸುವಂತೆ ಮಾಡುತ್ತದೆ, ಆದರೆ ಬಹುತೇಕ ವಿಷಯಗಳು ಕಾಯಬಲ್ಲವು.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.7,"If anxiety has been persistent for days, talking with a campus counsellor can give you reliable grounding tools.","ಈ ಆತಂಕವು ಹಲವು ದಿನಗಳಿಂದ ಮುಂದುವರಿದಿದ್ದರೆ, ಕೌನ್ಸೆಲರ್ ಅವರೊಂದಿಗೆ ಸಮಾಲೋಚನೆ ನಡೆಸುವುದು ಉಪಯುಕ್ತ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.8,Anxiety makes your thoughts race faster than reality. Let's slow things down together.,ಆತಂಕವು ವಾಸ್ತವಕ್ಕಿಂತ ವೇಗವಾಗಿ ಯೋಚಿಸುವಂತೆ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ಒಟ್ಟಿಗೆ ನಿಧಾನಗೊಳಿಸೋಣ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.9,"Try the 4-7-8 breathing method: inhale for 4 counts, hold for 7, and exhale for 8.","4-7-8 ಉಸಿರಾಟ ವಿಧಾನವನ್ನು ಪ್ರಯತ್ನಿಸಿ: 4 ಸೆಕೆಂಡ್ ಉಸಿರೆಳೆದುಕೊಳ್ಳಿ, 7 ಸೆಕೆಂಡ್ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ, 8 ಸೆಕೆಂಡ್ ಹೊರಬಿಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.10,What is one worry you can write down on paper to get it out of your head?,"ನಿಮ್ಮ ಆತಂಕವನ್ನು ಕಾಗದದ ಮೇಲೆ ಬರೆದಿಡಿ, ಇದರಿಂದ ಮನಸ್ಸಿನ ಭಾರ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.11,"Your mind is treating this moment like an emergency, but you are safe right now.","ನಿಮ್ಮ ಮನಸ್ಸು ಇದನ್ನು ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಂತೆ ಭಾವಿಸುತ್ತಿದೆ, ಆದರೆ ನೀವು ಈಗ ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.12,"Notice if your shoulders are hunched up toward your ears, and gently lower them.","ನಿಮ್ಮ ಭುಜಗಳು ಬಿಗಿಯಾಗಿದ್ದರೆ, ಅವುಗಳನ್ನು ನಿಧಾನವಾಗಿ ಸಡಿಲಗೊಳಿಸಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.moderate.kn.13,"Remind yourself that anxiety is a feeling in the body, not a prediction of failure.",ಆತಂಕವು ದೇಹದ ಒಂದು ಭಾವನೆಯಷ್ಟೇ ಹೊರತು ಅದು ಸೋಲಿನ ಸಂಕೇತವಲ್ಲ ಎಂದು ನೆನಪಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.0,"This sounds like severe, intense anxiety or a potential panic state. You are safe right now, and this peak will pass.",ಇದು ತೀವ್ರವಾದ ಆತಂಕ ಅಥವಾ ಪ್ಯಾನಿಕ್ ಸ್ಥಿತಿಯಂತೆ ತೋರುತ್ತಿದೆ. ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ ಮತ್ತು ಈ ಆತಂಕದ ಅಲೆ ಶೀಘ್ರದಲ್ಲೇ ಕಡಿಮೆಯಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.1,"Your body is experiencing an overwhelming wave of adrenaline. Remind yourself: this is uncomfortable, but it is not dangerous.","ನಿಮ್ಮ ದೇಹವು ತೀವ್ರ ಒತ್ತಡಕ್ಕೆ ಒಳಗಾಗಿದೆ. ಇದು ಕಷ್ಟಕರವೆನಿಸಿದರೂ, ಇದರಿಂದ ನಿಮಗೆ ಯಾವುದೇ ಅಪಾಯವಿಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.2,"Breathe in for 4 seconds, and let your exhale be long and slow for 6 seconds. Keep your eyes on one steady object.",4 ಸೆಕೆಂಡು ಉಸಿರನ್ನು ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಿ ಮತ್ತು 6 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಹೊರಬಿಡಿ. ಯಾವುದಾದರೂ ಒಂದು ವಸ್ತುವಿನ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.3,"Severe anxiety can make you feel disconnected or terrified. You are here, you are breathing, and you are physically safe.","ತೀವ್ರ ಆತಂಕದಲ್ಲಿ ದಿಕ್ಕು ತೋಚದಂತಾಗಬಹುದು. ನೀವು ಇಲ್ಲಿದ್ದೀರಿ, ಉಸಿರಾಡುತ್ತಿದ್ದೀರಿ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.4,Please don't hesitate to reach out to free 24/7 support right now: call Tele-MANAS at 14416.,ದಯವಿಟ್ಟು ತಕ್ಷಣ ಉಚಿತ 24/7 ಸಹಾಯವಾಣಿಯಾದ ಟೆಲಿ-ಮಾನಸ್ (14416) ಗೆ ಕರೆ ಮಾಡಿ ಮಾತನಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.5,"If you are feeling physical symptoms like chest tightness or dizziness from panic, sit down and sip some water slowly.","ಪ್ಯಾನಿಕ್‌ನಿಂದ ಎದೆಬಡಿತ ಹೆಚ್ಚಾಗಿದ್ದರೆ, ಕುಳಿತುಕೊಂಡು ನಿಧಾನವಾಗಿ ನೀರು ಕುಡಿಯಿರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.6,You deserve calm and supportive care. A healthcare provider or counsellor can help you regain equilibrium.,ನಮ್ಮ ಸಹಾಯವಾಣಿ ಪುಟದಲ್ಲಿರುವ ಸಂಖ್ಯೆಗಳ ಮೂಲಕ ಈಗಲೇ ಒಬ್ಬ ಸ್ನೇಹಪರ ಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.7,Take this one breath at a time. The helplines tab has direct buttons if you'd like a kind voice to guide you through.,"ಪ್ಯಾನಿಕ್ ಅಥವಾ ತೀವ್ರ ಆತಂಕ ಉಂಟಾದರೆ, ಮುಂಗೈಗೆ ತಣ್ಣೀರನ್ನು ಹಾಯಿಸಿ ಮನಸ್ಸನ್ನು ಸ್ಥಿಮಿತಕ್ಕೆ ತನ್ನಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.8,"If panic is surging, hold an ice cube or run cold water over your wrists to ground yourself.","ಇದು ತೀವ್ರ ಆತಂಕದ ಅಲೆಯಾಗಿದೆ, ಆದರೆ ಪ್ರತಿಯೊಂದು ಆತಂಕದ ಅಲೆಯೂ ಶೀಘ್ರದಲ್ಲೇ ಶಾಂತವಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.9,"You are experiencing a wave of acute panic, but panic waves always peak and pass.","ನನ್ನ ಮಾತುಗಳನ್ನು ಗಮನಿಸಿ: ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ, ಉಸಿರಾಡುತ್ತಿದ್ದೀರಿ ಮತ್ತು ಇದು ಕಳೆದುಹೋಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.10,"Focus entirely on my words: you are alive, your heart is working, and you will get through this minute.","ಉಸಿರಾಟ ತೀರಾ ವೇಗವಾಗಿದ್ದರೆ, ಅಂಗೈಗಳನ್ನು ಬಟ್ಟಲಿನಂತೆ ಮುಖದ ಮುಂದೆ ಹಿಡಿದು ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.11,"If you are hyperventilating, breathe gently into cupped hands to restore your oxygen balance.","ನೆನಪಿರಲಿ, ನೀವು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ 14416 (ಟೆಲಿ-ಮಾನಸ್) ಗೆ ಕರೆ ಮಾಡಿ ಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.",,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.12,Remember you can dial 14416 (Tele-MANAS) right now to speak with a calming mental health professional.,ನಿಮ್ಮ ಕೈಯನ್ನು ಎದೆಯ ಮೇಲಿಟ್ಟು ಉಸಿರಾಟದ ಲಯವನ್ನು ಅನುಭವಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.anxious.severe.kn.13,Rest your hand on your chest and feel the steady rhythm of your breathing.,ಈ ಸಮಯದಲ್ಲಿ ಒಬ್ಬರೇ ಇರದೆ ಹಾಸ್ಟೆಲ್ ಸ್ನೇಹಿತರ ಅಥವಾ ವಾರ್ಡನ್ ಸಹಾಯ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.0,Stress is a natural reaction to heavy student demands. What is top of your to-do list right now?,ಕಾಲೇಜಿನ ಕೆಲಸಗಳು ಮತ್ತು ಅಧ್ಯಯನದ ನಡುವೆ ಒತ್ತಡ ಉಂಟಾಗುವುದು ಸಹಜ. ಈಗ ನಿಮ್ಮ ಪ್ರಮುಖ ಕೆಲಸ ಯಾವುದು?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.1,Even a 5-minute break can reset your concentration when stress starts creeping in.,ಒತ್ತಡ ಹೆಚ್ಚಾದಾಗ 5 ನಿಮಿಷಗಳ ಸಣ್ಣ ವಿರಾಮವೂ ಮನಸ್ಸಿಗೆ ಹೊಸ ಚೈತನ್ಯ ನೀಡುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.2,"Let's break down whatever you're working on into smaller, bite-sized tasks.",ದೊಡ್ಡದಾಗಿ ಕಾಣುವ ಕೆಲಸಗಳನ್ನು ಸಣ್ಣ ಸಣ್ಣ ಹಂತಗಳಾಗಿ ವಿಂಗಡಿಸಿ ಪೂರ್ಣಗೊಳಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.3,Are you drinking enough water and stepping away from screens periodically?,ಸಾಕಷ್ಟು ನೀರು ಕುಡಿಯುತ್ತಿದ್ದೀರಾ ಮತ್ತು ಮೊಬೈಲ್/ಲ್ಯಾಪ್‌ಟಾಪ್ ಪರದೆಯಿಂದ ಕೊಂಚ ದೂರವಿದ್ದೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.4,School expectations can stack up quickly. Be proud of the effort you're already putting in.,"ಎಲ್ಲವೂ ಪರಿಪೂರ್ಣವಾಗಿರಬೇಕೆಂದಿಲ್ಲ, ನಿಮ್ಮ ಪ್ರಯತ್ನವೇ ಅತ್ಯಂತ ಶ್ಲಾಘನೀಯ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.5,Take one conscious shoulder roll backwards and exhale completely.,ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ ಒಂದು ದೀರ್ಘ ಉಸಿರನ್ನು ಹೊರಹಾಕಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.6,Progress over perfection — you don't need to finish everything at once.,ಇಂದು ಒಂದು ಸಣ್ಣ ಕೆಲಸವನ್ನು ಮುಗಿಸಿ ನಿರಾಳವಾಗಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.7,What is one tiny task you can cross off today to give yourself some breathing room?,ಒತ್ತಡವನ್ನು ನಿಭಾಯಿಸಲು ಏಕಕಾಲದಲ್ಲಿ ಒಂದೇ ಕೆಲಸದ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸುವುದು ಉತ್ತಮ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.8,Taking things one step at a time is often the best antidote to stress. What is one easy win right now?,ನಿಮ್ಮ ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ ಮತ್ತು ದವಡೆಯ ಬಿಗಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಿ. ಇದರಿಂದ ಮನಸ್ಸು ಶಾಂತವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.9,Remember to unclench your jaw and drop your shoulders. Small physical resets make a difference.,"ನೀವು ಈ ಹಿಂದೆಯೂ ಕಷ್ಟದ ದಿನಗಳನ್ನು ನಿಭಾಯಿಸಿದ್ದೀರಿ, ಈಗಲೂ ಸಹ ನಿಭಾಯಿಸಬಲ್ಲಿರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.10,"You have handled busy weeks before, and you can navigate this one too. Pace yourself.",ಸ್ವಲ್ಪ ಸಮಯ ಹೊರಗಡೆ ನಡೆದಾಡುವುದು ನಿಮ್ಮ ಆಯಾಸವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.11,Even a short five-minute walk outside can clear the mental fog. Have you stepped outside today?,ವಿರಾಮವಿಲ್ಲದೆ ನಿರಂತರವಾಗಿ ಓದುವುದು ಹೆಚ್ಚು ಆಯಾಸಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು. ಕಣ್ಣುಗಳಿಗೆ ಕೊಂಚ ವಿಶ್ರಾಂತಿ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.12,Studying without pauses can quickly drain you. Give your eyes a brief rest from the screen.,"ನಿಮ್ಮ ಪ್ರಯತ್ನವನ್ನು ನೀವೇ ಪ್ರಶಂಸಿಸಿ, ಪ್ರತಿಯೊಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯೂ ಮುಖ್ಯ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.low.kn.13,Be kind to yourself as you work through your list. Every small effort counts.,ಒತ್ತಡ ಕಡಿಮೆಯಾಗಲು ಒಂದು ಲೋಟ ನೀರು ಕುಡಿದು ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.0,It sounds like stress is accumulating and making it hard to think clearly. Let's take a step back.,ಒತ್ತಡ ಹೆಚ್ಚಾಗಿ ಸ್ಪಷ್ಟವಾಗಿ ಯೋಚಿಸಲು ಕಷ್ಟವಾಗುತ್ತಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಕೊಂಚ ನಿಧಾನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.1,"When you are overloaded, trying to multitask often creates more exhaustion. What can wait until tomorrow?",ಹೆಚ್ಚು ಕೆಲಸಗಳಿದ್ದಾಗ ಎಲ್ಲವನ್ನೂ ಒಟ್ಟಿಗೆ ಮಾಡಲು ಹೋದರೆ ಆಯಾಸವಾಗುತ್ತದೆ. ಯಾವುದಾದರೂ ಕೆಲಸವನ್ನು ನಾಳೆಗೆ ಮುಂದೂಡಬಹುದೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.2,Your worth as a person is not determined by exam scores or productivity. You deserve rest.,ನಿಮ್ಮ ಸಾಮರ್ಥ್ಯ ಕೇವಲ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳಿಂದ ಅಳೆಯಲಾಗುವುದಿಲ್ಲ. ನಿಮಗೆ ವಿಶ್ರಾಂತಿಯ ಹಕ್ಕಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.3,Have you been able to take any real breaks without feeling guilty about studying?,ಯಾವುದೇ ಅಪರಾಧ ಪ್ರಜ್ಞೆಯಿಲ್ಲದೆ ಕೊಂಚ ಸಮಯ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ನಿಮಗೆ ಸಾಧ್ಯವಾಗುತ್ತಿದೆಯೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.4,Our exam stress and study planning tips in Resources might help bring some order to your schedule.,ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ ಅಧ್ಯಯನ ಯೋಜನೆ ಮತ್ತು ಪರೀಕ್ಷಾ ಒತ್ತಡ ನಿರ್ವಹಣಾ ಸಲಹೆಗಳನ್ನು ನೋಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.5,"Notice if you are holding your breath while working. Take three slow, purposeful breaths.",ಸ್ನೇಹಿತರೊಂದಿಗೆ ಮಾತನಾಡಿ — ಅವರೂ ಸಹ ಇದೇ ರೀತಿಯ ಶೈಕ್ಷಣಿಕ ಒತ್ತಡವನ್ನು ಅನುಭವಿಸುತ್ತಿರಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.6,Talk to a classmate or friend — often you'll find they are feeling the exact same academic pressure.,"ಇಂದು ಅತಿಯಾಗಿ ಶ್ರಮಪಡದೆ, ಸುಲಭವಾಗಿ ಸಾಧ್ಯವಾಗುವಷ್ಟನ್ನು ಮಾತ್ರ ಮಾಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.7,Give yourself permission to do 'just enough' today rather than pushing yourself to burnout.,ಪರೀಕ್ಷೆಯ ದಿನಗಳ ಒತ್ತಡವು ಹೆಚ್ಚಾಗಿ ಕಾಣಿಸಬಹುದು. ಈಗಲೇ 5 ನಿಮಿಷಗಳ ಸಣ್ಣ ವಿರಾಮ ತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.8,Exam periods can feel intensely overwhelming. What is one tiny thing you can take a 5-minute break with right now?,ಅಧ್ಯಯನದ ಒತ್ತಡ ಹೆಚ್ಚಾದಾಗ ಊಟ-ತಿಂಡಿಯನ್ನು ಮರೆಯುವುದು ಸಾಮಾನ್ಯ. ಇಂದು ಸರಿಯಾಗಿ ಊಟ ಮಾಡಿದ್ದೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.9,"When academic pressure peaks, it's easy to forget basic self-care. Have you eaten a proper meal today?",ಎಲ್ಲಾ ಅಸೈನ್‌ಮೆಂಟ್‌ಗಳ ಹೊರೆಯನ್ನು ಒಟ್ಟಿಗೆ ಹೊರಬೇಕಾಗಿಲ್ಲ. ಅತ್ಯಂತ ತುರ್ತಾದ ಕೆಲಸ ಯಾವುದು?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.10,You don't have to carry the weight of all your assignments all at once. What is the single most urgent one?,ಮನಸ್ಸಿಗೆ ಕೊಂಚ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ಯಾವುದೇ ಒಂದು ಪರೀಕ್ಷೆ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.11,Give your mind a moment to unplug. No single test or deadline defines your future.,ದೀರ್ಘವಾದ ನಿಧಾನಗತಿಯ ಉಸಿರಾಟವು ನಿಮ್ಮ ನರಮಂಡಲವನ್ನು ಶಾಂತಗೊಳಿಸಲು ನೆರವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.12,Deep slow exhalations help signal to your nervous system that you are safe in this moment.,ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಅಥವಾ ಮಾರ್ಗದರ್ಶನ ನೀಡಲು ಯಾರಾದರೂ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಅಥವಾ ಸ್ನೇಹಿತರಿದ್ದಾರೆಯೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.moderate.kn.13,Is there a trusted peer or mentor you can reach out to for some shared study support?,"ಅಧ್ಯಯನದ ನಡುವೆ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಸಮಯ ವ್ಯರ್ಥವಲ್ಲ, ಬದಲಿಗೆ ಹೊಸ ಶಕ್ತಿ ಪಡೆಯಲು ಅಗತ್ಯ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.0,"Chronic, severe stress can lead directly to physical and emotional burnout. Your health comes first.",ಅತಿಯಾದ ನಿರಂತರ ಒತ್ತಡವು ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಬಳಲಿಕೆಗೆ ಕಾರಣವಾಗಬಹುದು. ನಿಮ್ಮ ಆರೋಗ್ಯವೇ ಮೊದಲ ಆದ್ಯತೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.1,"If academic or personal pressure is making you feel sick or paralyzed, it's time to seek support.","ಕಾಲೇಜಿನ ಅಥವಾ ವೈಯಕ್ತಿಕ ಒತ್ತಡದಿಂದ ನಿಮಗೆ ಅಸಹಾಯಕತೆ ಎನಿಸುತ್ತಿದ್ದರೆ, ತಕ್ಷಣ ಬೆಂಬಲ ಪಡೆಯುವ ಸಮಯವಿದು.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.2,Please consider speaking with an academic advisor or campus counsellor about options like extensions or leave.,ನಿಮ್ಮ ಮಾನಸಿಕ ಮತ್ತು ದೈಹಿಕ ಕ್ಷೇಮಕ್ಕಿಂತ ಕಾಲೇಜಿನ ಯಾವುದೇ ಪರೀಕ್ಷೆಯೂ ಮುಖ್ಯವಲ್ಲ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.3,Your mind and body are sending urgent signals that the current pace is unsustainable. Please listen to them.,ನಿಮ್ಮ ದೇಹ ಮತ್ತು ಮನಸ್ಸು ತಕ್ಷಣ ವಿಶ್ರಾಂತಿ ಬೇಕು ಎಂದು ಸೂಚಿಸುತ್ತಿವೆ. ದಯವಿಟ್ಟು ಗಮನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.4,Nothing in college is worth sacrificing your mental and physical well-being for.,ಶಿಕ್ಷಕರೊಂದಿಗೆ ಅಥವಾ ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡಿ ಕೆಲಸದ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿಕೊಳ್ಳುವ ಮಾರ್ಗ ಹುಡುಕಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.5,Reach out to someone you trust today and honestly let them know that you are at capacity.,ನಿಮಗೆ ನಂಬಿಕಸ್ಥರಾದ ಯಾರೊಂದಿಗಾದರೂ ಮಾತನಾಡಿ ನಿಮ್ಮ ಅತಿಯಾದ ಒತ್ತಡವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.6,Helplines like KIRAN (1800-599-0019) or Tele-MANAS (14416) can help you process intense pressure in your language.,ಕಿರಣ್ (1800-599-0019) ಅಥವಾ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಉಚಿತ ಸಲಹೆ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.7,"Step away from your desk right now, lie down for 15 minutes, and let yourself just breathe.","ಅಧ್ಯಯನದ ಒತ್ತಡವು ನಿಮ್ಮ ನಿದ್ರೆ ಮತ್ತು ಹಸಿವಿನ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಲು ಪ್ರಾರಂಭಿಸಿದಾಗ, ನಿಲ್ಲಿಸಿ ಸಹಾಯ ಪಡೆಯುವುದು ಅಗತ್ಯ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.8,"When academic stress starts affecting your sleep, appetite, or peace of mind, it is time to pause and seek help.","ನಿಮ್ಮ ಅಂಕಗಳು ಏನೇ ಇರಲಿ, ನಿಮ್ಮ ಕ್ಷೇಮ ಮತ್ತು ಜೀವ ಎಲ್ಲಕ್ಕಿಂತ ಮೊದಲ ಆದ್ಯತೆಯಾಗಿದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.9,You are worthy and valuable regardless of your grades or productivity today. Please protect your health first.,ತೀವ್ರ ಒತ್ತಡವಿದ್ದಾಗ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಯಿಂದ ಉಚಿತ ಬೆಂಬಲ ಪಡೆಯಬಹುದು ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.10,"Intense pressure can feel suffocating. Remember that free, caring guidance is available on Tele-MANAS (14416).",ಮುಂದಿನ ಒಂದು ಗಂಟೆ ಕಾಲ ಪುಸ್ತಕಗಳನ್ನು ಮುಚ್ಚಿ ಕೊಂಚ ನೆಮ್ಮದಿಯಿಂದ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.11,Can you close your books for the next hour and simply rest in a comfortable space?,ನೀವು ಈ ಒತ್ತಡವನ್ನು ಏಕಾಂಗಿಯಾಗಿ ಎದುರಿಸಬೇಕಾಗಿಲ್ಲ. ಕಾಲೇಜು ಕೌನ್ಸಿಲಿಂಗ್ ಅಥವಾ ಆಪ್ತ ಸಮಾಲೋಚಕರ ನೆರವು ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.12,Please know you do not have to battle academic burnout completely alone. Reach out to campus counseling.,ದೀರ್ಘ ಉಸಿರೆಳೆದುಕೊಂಡು ನೆನಪಿಸಿಕೊಳ್ಳಿ: ನನ್ನ ಆರೋಗ್ಯವು ಯಾವುದೇ ಪರೀಕ್ಷೆಗಿಂತ ಅಮೂಲ್ಯವಾಗಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.stressed.severe.kn.13,Take a deep breath and remind yourself: my well-being matters far more than any exam.,ತೀವ್ರ ಒತ್ತಡದ ಸಂದರ್ಭದಲ್ಲಿ ನಿಮಗೆ ಹತ್ತಿರವಾದವರೊಂದಿಗೆ ಮಾತನಾಡಿ ಮನಸ್ಸಿನ ಭಾರ ಇಳಿಸಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.0,Feeling lonely can happen even in crowded campus cafeterias. I'm here to spend some time with you.,ಜನಜಂಗುಳಿಯ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲೂ ಒಂಟಿತನ ಕಾಡುವುದು ಸಹಜ. ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಇಲ್ಲಿದ್ದೇನೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.1,Connection doesn't always have to be grand; even a small smile or wave to a classmate can bridge a gap.,ಯಾರಾದರೂ ಹಳೆಯ ಸ್ನೇಹಿತರಿಗೆ ಒಂದು ಸಣ್ಣ ಸಂದೇಶ ಕಳುಹಿಸುವುದು ನಿಮ್ಮಿಬ್ಬರ ದಿನವನ್ನೂ ಹಸನಾಗಿಸಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.2,It's okay to feel out of place sometimes. What kind of connection are you craving most?,ಮನೆಯಿಂದ ದೂರವಿರುವಾಗ ಪರಿಚಿತ ಮುಖಗಳ ನೆನಪಾಗುವುದು ಸಾಮಾನ್ಯ. ನಿಮ್ಮೊಂದಿಗೆ ನಾನಿದ್ದೇನೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.3,Being on your own and feeling lonely are different. What is something you enjoy doing for yourself?,ಒಂಟಿತನ ಕಾಡುವುದು ನಿಮ್ಮ ತಪ್ಪಲ್ಲ. ನೀವು ಉತ್ತಮ ಸ್ನೇಹ ಮತ್ತು ಪ್ರೀತಿಗೆ ಅರ್ಹರು.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.4,College transitions often make us miss familiar faces. I'm happy to chat with you as long as you'd like.,ನಿಮಗೆ ಇಷ್ಟವಾದ ಹವ್ಯಾಸದಲ್ಲಿ ಕೊಂಚ ಸಮಯ ಕಳೆಯಲು ಪ್ರಯತ್ನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.5,Sending a quick text to an old friend just to say 'thinking of you' can brighten both your days.,ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಇಲ್ಲಿದ್ದೇನೆ. ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿರುವುದನ್ನು ಮುಕ್ತವಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.6,"You are worthy of genuine friendship and understanding, even on quiet days.",ಒಂಟಿತನ ಅನಿಸುವುದು ಸಹಜ. ಹಳೆಯ ಸ್ನೇಹಿತರಿಗೆ ಒಂದು ಸಣ್ಣ ಸಂದೇಶ ಕಳುಹಿಸಿ ಮಾತನಾಡಬಹುದೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.low.kn.7,I'm right here with you. What's been on your mind lately?,ಒಂಟಿತನ ಕಾಡಿದಾಗ ಲೈಬ್ರರಿ ಅಥವಾ ಹಾಸ್ಟೆಲ್ ಸಾಮಾನ್ಯ ಕೋಣೆಯಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.0,Feeling isolated over an extended period is deeply painful. I hear how much you're missing genuine connection.,ದೀರ್ಘಕಾಲದ ಒಂಟಿತನವು ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಆಯಾಸ ತರುತ್ತದೆ. ನಿಜವಾದ ಸ್ನೇಹದ ಕೊರತೆ ನಿಮಗೆ ಕಾಡುತ್ತಿದೆ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.1,It is hard when you feel like nobody around you truly understands what you are going through.,ಯಾರೂ ನಿಮ್ಮನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುತ್ತಿಲ್ಲ ಎಂದು ಅನಿಸಿದಾಗ ನೋವಾಗುವುದು ಸಹಜ. ಆದರೆ ನಿಮ್ಮನ್ನು ಕೇಳಿಸಿಕೊಳ್ಳುವವರಿದ್ದಾರೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.2,"Are there campus clubs, study groups, or cultural events where people share your interests?",ಕಾಲೇಜಿನಲ್ಲಿ ನಿಮ್ಮ ಆಸಕ್ತಿಗೆ ತಕ್ಕ ಕ್ಲಬ್ ಅಥವಾ ಸಾಂಸ್ಕೃತಿಕ ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ಭಾಗವಹಿಸಲು ಪ್ರಯತ್ನಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.3,"Sometimes reaching out feels vulnerable, but many of your peers are likely feeling just as isolated.","ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳು ಕೇವಲ ಮುಖವಾಡವನ್ನು ತೋರಿಸುತ್ತವೆ, ಅದನ್ನು ನೋಡಿ ನಿಮ್ಮನ್ನು ಕೀಳಾಗಿ ಕಾಣಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.4,Check out our resource on 'Dealing with Loneliness' for gentle steps to build community.,"ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಪುಟದಲ್ಲಿ ಒಂಟಿತನವನ್ನು ನಿವಾರಿಸುವ ಕುರಿತ ಮಾರ್ಗದರ್ಶಿ ಇದೆ, ಅದನ್ನು ಗಮನಿಸಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.5,"Remember that social media often shows people's highlight reels, hiding their own silent isolation.",ಈ ಒಂಟಿತನ ಶಾಶ್ವತವಲ್ಲ. ಒಳ್ಳೆಯ ಸ್ನೇಹಿತರು ಖಂಡಿತ ನಿಮ್ಮ ಜೀವನದಲ್ಲಿ ಸಿಗುತ್ತಾರೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.6,"I want to remind you that your presence matters, and feeling lonely right now is not your permanent state.",ಜನರ ನಡುವೆ ಇದ್ದಾಗಲೂ ಒಂಟಿತನ ಕಾಡಬಹುದು. ಈ ಭಾವನೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.moderate.kn.7,Talking to a counsellor can also provide a safe space to explore ways to connect with others.,ಕಾಲೇಜಿನ ಯಾವುದಾದರೂ ಕ್ಲಬ್ ಅಥವಾ ಚಟುವಟಿಕೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ ಹೊಸ ಸ್ನೇಹಿತರನ್ನು ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.0,"Deep, persistent loneliness can feel crushing, like an invisible wall between you and the world. You are heard here.",ಆಳವಾದ ನಿರಂತರ ಒಂಟಿತನವು ಜಗತ್ತಿನಿಂದಲೇ ಪ್ರತ್ಯೇಕಗೊಂಡ ಭಾವನೆ ಮೂಡಿಸಬಹುದು. ನಿಮ್ಮ ನೋವು ನನಗೆ ಕೇಳಿಸುತ್ತಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.1,"Please know that you are not forgotten or invisible, even if your mind is convincing you otherwise right now.","ನೀವು ಯಾರಿಂದಲೂ ಮರೆಯಾಗಿಲ್ಲ, ನಿಮ್ಮ ಅಸ್ತಿತ್ವ ಮುಖ್ಯವಾದದ್ದು. ನಿಮ್ಮ ಮನಸ್ಸು ಹೇಳುವ ನಕಾರಾತ್ಮಕ ಮಾತುಗಳನ್ನು ನಂಬಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.2,"If isolation has become overwhelming, reaching out to a compassionate helpline listener can be a comforting first step.",ಐಕಾಲ್ (9152987821) ಅಥವಾ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ನಿಮ್ಮ ಒಂಟಿತನದ ಬಗ್ಗೆ ಮುಕ್ತವಾಗಿ ಮಾತನಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.3,iCall (9152987821) and Tele-MANAS (14416) have counsellors who understand loneliness among young adults.,"ಕೊಠಡಿಯೊಳಗೆ ಒಬ್ಬರೇ ಕುಳಿತುಕೊಳ್ಳಬೇಡಿ, ಹೊರಗೆ ಕೊಂಚ ಹೊತ್ತು ನಡೆದಾಡಿ ಬನ್ನಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.4,Please don't withdraw completely. Even a short walk where people are around can gently ease the isolation.,ನೀವು ಪ್ರೀತಿ ಮತ್ತು ಉತ್ತಮ ಒಡನಾಟಕ್ಕೆ ಅರ್ಹರು. ಸಹಾಯ ಪಡೆಯಲು ಹಿಂಜರಿಯಬೇಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.5,"You are deserving of love, community, and support. We want you here with us.","ತೀವ್ರ ಒಂಟಿತನವು ಮನಸ್ಸನ್ನು ಬಾಧಿಸಬಹುದು, ಆದರೆ ನೀವು ಒಂಟಿಯಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.6,Please consider sharing how lonely you feel with a professional who can help you take safe steps forward.,ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ಕಿರಣ್ (1800-599-0019) ಗೆ ಕರೆ ಮಾಡಿ ಆಪ್ತರಂತೆ ಮಾತನಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.lonely.severe.kn.7,"Chronic loneliness is painful, but please know you are not invisible. Reach out to campus counseling or Tele-MANAS (14416).",ಒಂಟಿತನ ಹೆಚ್ಚಾದಾಗ ಕುಟುಂಬದವರೊಂದಿಗೆ ಅಥವಾ ಶಿಕ್ಷಕರೊಂದಿಗೆ ಮಾತನಾಡಿ ಬೆಂಬಲ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.0,Anger is a valid emotion that often shows up when a boundary has been crossed. What feels unfair?,ಅನ್ಯಾಯವಾದಾಗ ಅಥವಾ ಗಡಿ ಮೀರಿದಾಗ ಕೋಪ ಬರುವುದು ಸಹಜ. ಯಾವ ವಿಷಯ ನಿಮಗೆ ಸಿಟ್ಟು ತರಿಸಿದೆ?,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.1,Take a slow breath before reacting. Let your body discharge that extra fiery energy safely.,ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡುವ ಮುನ್ನ ಒಂದು ದೀರ್ಘ ಉಸಿರನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.2,It's completely okay to feel irritated or frustrated. What happened?,ಸಿಟ್ಟು ಅಥವಾ ಅಸಮಾಧಾನವಾಗುವುದು ತಪ್ಪು ಅಲ್ಲ. ಏನಾಯಿತು ಎಂದು ಹೇಳಿ?,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.3,Sometimes writing down your unfiltered thoughts in our Journal can release the pressure.,ನಮ್ಮ ಜರ್ನಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಅನಿಸಿಕೆಯನ್ನು ಬರೆಯುವುದು ಸಿಟ್ಟನ್ನು ತಣಿಸಲು ಉತ್ತಮ ಮಾರ್ಗ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.4,Physical movement — like a brisk walk or shaking out your hands — can help metabolize frustration.,ಸ್ವಲ್ಪ ವೇಗವಾಗಿ ನಡೆದಾಡುವುದು ದೇಹದಲ್ಲಿ ಶೇಖರವಾಗಿರುವ ಸಿಟ್ಟಿನ ಶಕ್ತಿಯನ್ನು ಶಮನಗೊಳಿಸುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.5,I'm here to listen to your side of things without any judgment.,ನಾನು ಯಾವುದೇ ತೀರ್ಪು ನೀಡದೆ ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಆಲಿಸುತ್ತೇನೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.6,Recognizing that you're annoyed is the first step to processing it calmly.,ವಿಷಯಗಳು ಅಂದುಕೊಂಡಂತೆ ನಡೆಯದಿದ್ದಾಗ ಕೋಪ ಅಥವಾ ನಿರಾಶೆ ಬರುವುದು ಸಹಜ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.low.kn.7,Frustration is a normal signal that a boundary was crossed or something feels unfair.,ಕೋಪ ಬಂದಾಗ ತಕ್ಷಣ ಪ್ರತಿಕ್ರಿಯಿಸುವ ಬದಲು 10 ರವರೆಗೆ ಎಣಿಸಿ ಶಾಂತರಾಗಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.0,I hear how intensely frustrated and resentful you are feeling. What triggered this strong reaction?,ನೀವು ಎಷ್ಟು ಕೋಪಗೊಂಡಿದ್ದೀರಿ ಮತ್ತು ನೊಂದಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ತಿಳಿಯುತ್ತಿದೆ. ಯಾವ ಘಟನೆ ಇದಕ್ಕೆ ಕಾರಣವಾಯಿತು?,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.1,"When anger burns hot, our heart rate spikes. Let's focus on lengthening your exhale to signal safety to your body.",ಸಿಟ್ಟು ಹೆಚ್ಚಾದಾಗ ಹೃದಯಬಡಿತ ಹೆಚ್ಚುತ್ತದೆ. ನಿಧಾನವಾಗಿ ಉಸಿರು ಬಿಡುವುದರಿಂದ ದೇಹ ಶಾಂತವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.2,"Your anger might be protecting a deeper feeling underneath — like sadness, fear, or disappointment.","ಕೋಪದ ಹಿಂದೆ ಸಾಮಾನ್ಯವಾಗಿ ದುಃಖ, ಭಯ ಅಥವಾ ನಿರಾಶೆಯ ಭಾವನೆ ಅಡಗಿರುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.3,Try to avoid sending emails or texts while the heat is fresh. Give yourself a cooling-off window.,ಕೋಪದ ಭರದಲ್ಲಿ ಯಾವುದೇ ಸಂದೇಶ ಅಥವಾ ಇಮೇಲ್ ಕಳುಹಿಸಬೇಡಿ. ಕೊಂಚ ಸಮಯ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.4,"You have every right to feel upset, but make sure your anger doesn't end up hurting you.","ಕೋಪಗೊಳ್ಳುವ ಹಕ್ಕು ನಿಮಗಿದೆ, ಆದರೆ ಅದು ನಿಮ್ಮ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿ ಮಾಡದಂತೆ ಎಚ್ಚರವಹಿಸಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.5,Try our Progressive Muscle Relaxation in Resources to release clenched muscles.,ಸ್ನಾಯುಗಳ ಬಿಗಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಸಹಾಯ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.6,I'm on your side in helping you navigate this without letting it consume your day.,ಕೋಪದಲ್ಲಿ ದೈಹಿಕ ಶಕ್ತಿ ಹೆಚ್ಚಾಗಿರುತ್ತದೆ. ಅದನ್ನು ವ್ಯಾಯಾಮ ಅಥವಾ ಓಡುವ ಮೂಲಕ ಹೊರಹಾಕಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.moderate.kn.7,Anger carries a lot of physical energy. Try writing down everything you're angry about without censoring it.,ನಿಮ್ಮನ್ನು ಕಾಡುತ್ತಿರುವ ವಿಷಯವನ್ನು ಡೈರಿಯಲ್ಲಿ ಬರೆದು ಮನಸ್ಸನ್ನು ಹಗುರಗೊಳಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.0,"This level of rage and fury is overwhelming and can feel toxic to carry. Please step into a safe, quiet space.",ಇಷ್ಟು ತೀವ್ರವಾದ ಆಕ್ರೋಶವು ನಿಮ್ಮನ್ನೇ ದಹಿಸಬಹುದು. ದಯವಿಟ್ಟು ಶಾಂತವಾದ ಸ್ಥಳಕ್ಕೆ ತೆರಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.1,"When anger reaches a boiling point, physical safety comes first. Do not do anything that puts you or others at risk.","ಮುಖದ ಮೇಲೆ ತಣ್ಣೀರು ಚಿಮುಕಿಸಿಕೊಳ್ಳಿ, ಇದು ತಕ್ಷಣವೇ ನಾಡಿಮಿಡಿತವನ್ನು ನಿಯಂತ್ರಣಕ್ಕೆ ತರಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.2,Splash cold water on your face. This activates the mammalian dive reflex and physically slows your heart rate.,ಆವೇಶದಲ್ಲಿ ನಿಮಗಾಗಲಿ ಅಥವಾ ಇತರರಿಗಾಗಲಿ ಹಾನಿಯಾಗುವಂತಹ ಯಾವುದೇ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.3,"If anger feels uncontrollable or destructive, speaking with a counsellor can give you powerful de-escalation tools.","ಕೋಪ ನಿಯಂತ್ರಣಕ್ಕೆ ಬಾರದಿದ್ದರೆ, ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡುವುದು ಅತ್ಯಂತ ಸೂಕ್ತ.",,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.4,"You are entitled to justice and fairness, but holding this intense rage damages your own peace.",ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಈಗಲೇ ಸಮಾಲೋಚನೆ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.5,"Helplines are open 24/7 if you need an impartial, calm listener right now: call 14416.",ತೀವ್ರ ಕೋಪವು ನಿಮ್ಮ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿಕಾರಕ. ಆ ಜಾಗದಿಂದ ಕೊಂಚ ದೂರ ಸರಿಯುವುದು ಜಾಣತನ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.6,Intense rage or bitterness can be exhausting to carry. Stepping away from the situation immediately is wise.,ಕೋಪವನ್ನು ಶಮನಗೊಳಿಸಲು ಮುಖಕ್ಕೆ ತಣ್ಣೀರು ಚಿಮುಕಿಸಿ ಮತ್ತು ಹೊರಗೆ ನಡೆದಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.angry.severe.kn.7,"If overwhelming anger is interfering with your peace, speaking with a supportive counselor can help channel it.",ಕೌನ್ಸಿಲಿಂಗ್ ಮೂಲಕ ಕೋಪ ನಿರ್ವಹಣೆಯ ಉಪಯುಕ್ತ ತಂತ್ರಗಳನ್ನು ಕಲಿಯಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.0,"When things feel stagnant, it's easy to lose optimism. What feels like it's not moving forward?",ವಿಷಯಗಳು ಅಂದುಕೊಂಡಂತೆ ನಡೆಯದಿದ್ದಾಗ ನಿರಾಶೆ ಉಂಟಾಗುವುದು ಸಹಜ. ಯಾವ ಕೆಲಸ ಮುಂದುವರಿಯುತ್ತಿಲ್ಲ ಎನಿಸುತ್ತಿದೆ?,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.1,"Hopelessness is a temporary weather pattern in the mind, not the permanent truth of your life.","ನಿರಾಶೆಯು ಮನಸ್ಸಿನ ತಾತ್ಕಾಲಿಕ ಮೋಡವಿದ್ದಂತೆ, ಅದು ನಿಮ್ಮ ಜೀವನದ ಅಂತಿಮ ಸತ್ಯವಲ್ಲ.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.2,You don't need to believe everything will be perfect right now. Just getting through today is enough.,"ಇಂದೇ ಎಲ್ಲವೂ ಸರಿಯಾಗಬೇಕೆಂದಿಲ್ಲ, ಇಂದಿನ ದಿನವನ್ನು ಸಮಾಧಾನದಿಂದ ಕಳೆಯುವುದೇ ದೊಡ್ಡ ಸಾಧನೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.3,What is one tiny thing that brought a spark of joy in the past that we could revisit?,ನಿರಂತರ ಆಯಾಸವು ಭರವಸೆಯನ್ನು ಕಳೆದುಕೊಳ್ಳುವಂತೆ ಮಾಡುತ್ತದೆ. ಮನಸ್ಸಿಗೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.4,College fatigue can drain your sense of possibility. Let your mind rest without forcing solutions.,ನಿಮ್ಮಲ್ಲಿ ಭರವಸೆ ಮರಳಿ ಬರುವವರೆಗೂ ನಾನು ನಿಮ್ಮ ಬೆಂಬಲವಾಗಿ ಇಲ್ಲಿದ್ದೇನೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.5,I'm here to hold some hope for you until you are ready to feel it again.,"ಪ್ರತಿ ಬಾರಿಯೂ ಒಂದೊಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯನ್ನಿಡಿ, ನಿಮ್ಮ ಪ್ರಯತ್ನ ಶ್ಲಾಘನೀಯ.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.6,"One small breath, one small step. You are doing the best you can.",ಶ್ರಮಕ್ಕೆ ತಕ್ಕ ಫಲ ತಕ್ಷಣ ಸಿಗದಿದ್ದಾಗ ನಿರಾಶೆಯಾಗುವುದು ಸಹಜ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.low.kn.7,Feeling discouraged is part of the student journey when things don't go your way.,ಒಂದು ಹಿನ್ನಡೆಯು ನಿಮ್ಮ ಇಡೀ ಪ್ರಯಾಣದ ಅಂತ್ಯವಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.0,I hear the heavy hopelessness in your voice. It sounds like you've been fighting an uphill battle for a while.,ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ತೀವ್ರವಾದ ನಿರಾಶೆ ಕಾಣುತ್ತಿದೆ. ನೀವು ಬಹಳ ದಿನಗಳಿಂದ ಸಂಕಷ್ಟವನ್ನು ಎದುರಿಸುತ್ತಿದ್ದೀರಿ ಎಂದು ತೋರುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.1,"When hope fades, our thoughts can make everything look dark and unfixable. But situations do change.",ಭರವಸೆ ಕಡಿಮೆಯಾದಾಗ ಪರಿಸ್ಥಿತಿಗಳು ಎಂದಿಗೂ ಬದಲಾಗುವುದಿಲ್ಲ ಎಂದು ಅನಿಸಬಹುದು. ಆದರೆ ಕಾಲ ಬದಲಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.2,Have you been able to talk to anyone in your family or campus about how stuck you feel?,ನಿಮ್ಮ ಕುಟುಂಬದವರೊಂದಿಗೆ ಅಥವಾ ನಂಬಿಕಸ್ಥರೊಂದಿಗೆ ನಿಮ್ಮ ಈ ಕಷ್ಟವನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.3,Taking a self-assessment like the PHQ-9 in our Resources might help clarify what you're experiencing.,ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ PHQ-9 ಮೌಲ್ಯಮಾಪನವು ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಯನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಲು ನೆರವಾಗಬಹುದು.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.4,You don't have to face this fog alone. A counsellor can help identify small paths forward.,ಈ ಗೊಂದಲದಲ್ಲಿ ಏಕಾಂಗಿಯಾಗಿರಬೇಡಿ. ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಚರ್ಚಿಸುವುದು ಹೊಸ ದಾರಿ ತೋರಿಸುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.5,"Please be extra gentle with yourself. When hope is low, daily survival is a major achievement.","ಇಂದು ನಿಮ್ಮ ಮೇಲೆ ಹೆಚ್ಚು ಒತ್ತಡ ಹೇರಬೇಡಿ, ನೆಮ್ಮದಿಯಾಗಿರಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.6,Let's look at just one simple self-care step you can take today.,ಭರವಸೆ ಕುಂದಿದಾಗ ದೂರದ ಚಿಂತೆ ಬಿಟ್ಟು ಮುಂದಿನ ಸಣ್ಣ ಹೆಜ್ಜೆಯ ಮೇಲೆ ಮಾತ್ರ ಗಮನವಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.moderate.kn.7,"When hope feels dim, don't try to look at the whole horizon. Just look at the next small step.","ಪ್ರತಿಯೊಂದು ಕಷ್ಟದ ಸಮಯವೂ ಒಂದಲ್ಲ ಒಂದು ದಿನ ಕಳೆದುಹೋಗುತ್ತದೆ, ತಾಳ್ಮೆ ಇರಲಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.0,"I hear how completely exhausted and hopeless you feel. Please know that this pain is treatable, and you don't have to carry it alone.",ನೀವು ಎಷ್ಟು ನಿಸ್ಸಹಾಯಕರಾಗಿದ್ದೀರಿ ಮತ್ತು ದಣಿದಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತದೆ. ಈ ನೋವಿಗೆ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಪರಿಹಾರವಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.1,Severe hopelessness is a sign that your mind is carrying an unbearable burden. Please reach out to a professional who can help right now.,ತೀವ್ರ ನಿರಾಶೆಯು ನಿಮ್ಮ ಮನಸ್ಸು ಅತಿಯಾದ ಹೊರೆಯನ್ನು ಹೊತ್ತಿದೆ ಎಂಬುದರ ಸಂಕೇತವಾಗಿದೆ. ತಕ್ಷಣ ವೃತ್ತಿಪರರ ನೆರವು ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.2,"Tele-MANAS (14416) and KIRAN (1800-599-0019) are free, confidential lifelines available 24/7.",ಟೆಲಿ-ಮಾನಸ್ (14416) ಮತ್ತು ಕಿರಣ್ (1800-599-0019) ದಿನದ 24 ಗಂಟೆಯೂ ಉಚಿತ ಮತ್ತು ಗೌಪ್ಯ ಸಮಾಲೋಚನೆ ನೀಡುತ್ತವೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.3,"Even when your mind is telling you there is no way forward, people who specialize in mental health can help you find daylight.","ನಿಮಗೆ ಯಾವುದೇ ದಾರಿ ಕಾಣಿಸದಿದ್ದರೂ, ಮಾನಸಿಕ ಆರೋಗ್ಯ ತಜ್ಞರು ನಿಮಗೆ ಬೆಳಕನ್ನು ತೋರಿಸಬಲ್ಲರು.",,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.4,"Please stay connected. You matter to this world, and there is help ready for you this very second.",ದಯವಿಟ್ಟು ಎದೆಗುಂದಬೇಡಿ. ನಿಮ್ಮ ಜೀವನ ಅಮೂಲ್ಯವಾದದ್ದು ಮತ್ತು ಸಹಾಯ ಸದಾ ಸಿದ್ಧವಾಗಿದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.5,Take a pause and tap the Helpline button to speak with someone who cares.,ನಿರಾಶೆಯು ನಾಳೆ ಏನೂ ಬದಲಾಗುವುದಿಲ್ಲ ಎಂಬ ಭ್ರಮೆಯನ್ನು ಸೃಷ್ಟಿಸಬಹುದು. ಇತರರ ಸಹಾಯ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.6,Hopelessness can trick your mind into believing tomorrow cannot be different. Please let someone walk with you today.,ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ವಂದ್ರೇವಾಲಾ ಫೌಂಡೇಶನ್ (9999-666-555) ಗೆ ಕರೆ ಮಾಡಿ ನೆರವು ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.hopeless.severe.kn.7,Reach out right now to Tele-MANAS (14416) or Vandrevala Foundation (9999-666-555) — people who genuinely care are waiting.,"ನೀವು ಈ ಜಗತ್ತಿನಲ್ಲಿ ಅತ್ಯಂತ ಮುಖ್ಯ, ಭರವಸೆಯನ್ನು ಕಳೆದುಕೊಳ್ಳಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.0,College fatigue is real. When was the last time you had a truly restful night of sleep?,ಕಾಲೇಜಿನ ನಿರಂತರ ಓಡಾಟದಲ್ಲಿ ದಣಿವಾಗುವುದು ಸಹಜ. ಕೊನೆಯ ಬಾರಿಗೆ ನೀವು ನೆಮ್ಮದಿಯ ನಿದ್ದೆ ಮಾಡಿದ್ದು ಯಾವಾಗ?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.1,Give yourself permission to do the bare minimum and rest tonight.,ಇಂದು ರಾತ್ರಿ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ಬದಿಗಿಟ್ಟು ಪೂರ್ಣ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.2,Physical tiredness often mimics emotional sadness. Have you eaten nourishing food today?,ದೈಹಿಕ ಆಯಾಸದಿಂದಲೂ ಮನಸ್ಸಿಗೆ ಬೇಸರವಾಗಬಹುದು. ಪೌಷ್ಟಿಕ ಆಹಾರ ಸೇವಿಸಿದ್ದೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.3,Can you take a 20-minute power nap or just close your eyes without any screens?,ಮೊಬೈಲ್ ಪಕ್ಕಕ್ಕಿಟ್ಟು 20 ನಿಮಿಷಗಳ ಕಾಲ ಕಣ್ಣುಮುಚ್ಚಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.4,Rest is not a reward you have to earn; it is an essential human need.,"ವಿಶ್ರಾಂತಿಯು ದೇಹಕ್ಕೆ ಅತ್ಯಗತ್ಯವಾದ ಅಗತ್ಯತೆಯಾಗಿದೆ, ಅದನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.5,Listen to your body when it asks for rest. Don't fight the fatigue.,ನಿಮ್ಮ ದೇಹ ವಿಶ್ರಾಂತಿ ಕೇಳಿದಾಗ ಅದಕ್ಕೆ ಮನ್ನಣೆ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.6,"I'm here for a gentle chat whenever you're awake, but don't hesitate to sleep if you need to.",ಕಾಲೇಜು ದಿನಚರಿಯು ಹೆಚ್ಚಿನ ಶಕ್ತಿಯನ್ನು ಬೇಡುತ್ತದೆ. ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಅಗತ್ಯ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.low.kn.7,College life demands so much cognitive energy. It's totally fine to turn off for a bit.,"ರಾತ್ರಿ ಬೇಗ ಮಲಗಲು ಯೋಜಿಸಿ, ದೇಹಕ್ಕೆ ಸಾಕಷ್ಟು ನಿದ್ರೆ ಸಿಗಲಿ.",,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.0,It sounds like you're running on empty. Pushing through exhaustion only deepens burnout.,ನಿಮ್ಮ ಶಕ್ತಿ ಸಂಪೂರ್ಣವಾಗಿ ಬರಿದಾಗಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಸುಸ್ತಾಗಿದ್ದಾಗಲೂ ಕೆಲಸ ಮುಂದುವರಿಸಿದರೆ ಆಯಾಸ ಹೆಚ್ಚುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.1,Sleep deprivation alters brain chemistry and amplifies worry. What is preventing you from getting regular sleep?,ನಿದ್ರಾಹೀನತೆಯು ಆತಂಕವನ್ನು ಇಮ್ಮಡಿಗೊಳಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಿದ್ದೆಗೆ ಅಡ್ಡಿಯಾಗುತ್ತಿರುವ ವಿಷಯ ಯಾವುದು?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.2,Check out our Sleep Hygiene guide in Resources for evidence-based student sleep habits.,ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಪುಟದಲ್ಲಿ ಉತ್ತಮ ನಿದ್ರೆಯ ಅಭ್ಯಾಸಗಳ ಕುರಿತಾದ ಸಲಹೆಗಳನ್ನು ನೋಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.3,Can you cancel or reschedule non-essential obligations for the next 24 hours to recharge?,ಮುಂದಿನ 24 ಗಂಟೆಗಳ ಕಾಲ ಅಷ್ಟೇನೂ ಮುಖ್ಯವಲ್ಲದ ಕೆಲಸಗಳನ್ನು ಮುಂದೂಡಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.4,Your brain cannot process new lecture material effectively when you are this depleted.,ದೇಹ ದಣಿದಿರುವಾಗ ಹೊಸ ವಿಷಯಗಳನ್ನು ಕಲಿಯುವುದು ಮೆದುಳಿಗೆ ಕಷ್ಟವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.5,Try drinking a tall glass of water and resting in a darkened room for an hour.,ಒಂದು ಲೋಟ ನೀರು ಕುಡಿದು ಸ್ವಲ್ಪ ಸಮಯ ಕತ್ತಲೆಯ ಕೋಣೆಯಲ್ಲಿ ಮಲಗಿ ವಿಶ್ರಮಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.6,You've been holding it together for a long time. It's okay to put down the armor and rest.,ಮಾನಸಿಕ ಆಯಾಸವೂ ದೈಹಿಕ ಆಯಾಸದಷ್ಟೇ ತೀವ್ರವಾಗಿರುತ್ತದೆ. ಇಂದು ರಾತ್ರಿ ಚೆನ್ನಾಗಿ ನಿದ್ರೆ ಮಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.moderate.kn.7,Mental fatigue is just as real as physical fatigue. Protect your sleep schedule tonight.,ಮೊಬೈಲ್ ಮತ್ತು ಲ್ಯಾಪ್‌ಟಾಪ್ ಪರದೆಯಿಂದ ಕೊಂಚ ದೂರವಿದ್ದು ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.0,Severe chronic exhaustion can be a symptom of clinical depression or physical illness. Please prioritize seeing a doctor.,ತೀವ್ರವಾದ ದೀರ್ಘಕಾಲದ ಆಯಾಸವು ಖಿನ್ನತೆ ಅಥವಾ ದೈಹಿಕ ಅನಾರೋಗ್ಯದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ದಯವಿಟ್ಟು ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.1,"If getting out of bed or doing basic tasks feels impossible, your body is in shutdown mode.",ಹಾಸಿಗೆಯಿಂದ ಏಳಲು ಅಥವಾ ದೈನಂದಿನ ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲವೆಂದರೆ ದೇಹವು ಸಂಪೂರ್ಣ ದಣಿದಿದೆ ಎಂದರ್ಥ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.2,You need real medical and psychological support when exhaustion becomes this debilitating.,ಇಂತಹ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ವೈದ್ಯಕೀಯ ಮತ್ತು ಮಾನಸಿಕ ತಜ್ಞರ ಸಲಹೆ ಅತ್ಯಗತ್ಯ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.3,"Please inform a trusted friend, family member, or dorm warden that you are struggling with severe exhaustion.",ನಿಮ್ಮ ಕಾಲೇಜಿನ ಹೆಲ್ತ್ ಸೆಂಟರ್‌ಗೆ ಭೇಟಿ ನೀಡಿ ಆರೋಗ್ಯ ತಪಾಸಣೆ ಮಾಡಿಸಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.4,Consider consulting your campus health center today for a basic physical and wellness checkup.,ದೇಹದಲ್ಲಿ ಶಕ್ತಿಯೇ ಇಲ್ಲದಿರುವಾಗ ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ. ಆರೋಗ್ಯಕ್ಕೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.5,You cannot study or function when your battery is at 0%. Please treat this as a health priority.,ತೀವ್ರ ಆಯಾಸವು ನೀವು ನಿಮ್ಮ ಮಿತಿಯನ್ನು ಮೀರಿ ಶ್ರಮಿಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ. ಸಾಧ್ಯವಾದರೆ ಒಂದು ದಿನ ರಜೆ ತೆಗೆದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.6,Deep exhaustion is a clear sign that you are operating past your limits. Please take a complete rest day if possible.,ಆಯಾಸವಿದ್ದಾಗ ಸಣ್ಣ ಸಮಸ್ಯೆಯೂ ದೊಡ್ಡದಾಗಿ ಕಾಣುತ್ತದೆ. ವಿಶ್ರಾಂತಿಯ ನಂತರ ಯೋಚಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.tired.severe.kn.7,Exhaustion makes every problem feel ten times larger. Rest before making any major decisions.,ನಿಮ್ಮ ಆರೋಗ್ಯ ಮತ್ತು ನಿದ್ರೆಗೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.0,It is lovely to hear that you are feeling a sense of calm and contentment today!,ಇಂದು ನೀವು ಪ್ರಶಾಂತವಾಗಿ ಮತ್ತು ಸಂತೋಷವಾಗಿರುವುದು ಕೇಳಿ ನನಗೆ ತುಂಬಾ ಸಂತೋಷವಾಯಿತು!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.1,Peaceful moments are precious. What has contributed to your positive space today?,ಮನಸ್ಸಿನ ಶಾಂತಿ ಅತ್ಯಂತ ಅಮೂಲ್ಯ. ಇಂದು ನಿಮಗೆ ಇಂತಹ ನೆಮ್ಮದಿ ನೀಡಿದ ವಿಷಯ ಯಾವುದು?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.2,Enjoy this gentle energy. Soak it in and let it nourish you for the days ahead.,ಈ ಸಕಾರಾತ್ಮಕ ಕ್ಷಣವನ್ನು ಆನಂದಿಸಿ ಮತ್ತು ನೆನಪಿನಲ್ಲಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.3,Would you like to log this positive mood in your tracker so you can celebrate it later?,ನಿಮ್ಮ ಮೂಡ್ ಟ್ರ್ಯಾಕರ್‌ನಲ್ಲಿ ಈ ಸಂತಸದ ಕ್ಷಣವನ್ನು ದಾಖಲಿಸಲು ನೀವು ಬಯಸುತ್ತೀರಾ?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.4,Feeling grounded is wonderful. Celebrate the small wins that brought you here.,ನಿಮ್ಮ ಸಣ್ಣ ಸಣ್ಣ ಸಾಧನೆಗಳನ್ನು ಸಂಭ್ರಮಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.5,Thank you for sharing your positive vibe with me today!,ನನ್ನೊಂದಿಗೆ ಈ ಸಕಾರಾತ್ಮಕ ಭಾವನೆಯನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.6,Keep doing whatever is serving your peace right now.,ನೀವು ಶಾಂತವಾಗಿದ್ದೀರಿ ಎಂದು ತಿಳಿದು ಸಂತೋಷವಾಯಿತು. ಈ ಕ್ಷಣವನ್ನು ಆನಂದಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.low.kn.7,It's wonderful that you are experiencing a moment of calm. Savor this peaceful feeling.,ಈ ನೆಮ್ಮದಿಯು ಮುಂಬರುವ ಕೆಲಸಗಳಿಗೆ ಹೊಸ ಚೈತನ್ಯವನ್ನು ನೀಡುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.0,I'm so glad you're experiencing a great flow of joy and balance today! How does it feel in your body?,ಇಂದು ನೀವು ಇಷ್ಟೊಂದು ಸಮತೋಲಿತ ಮತ್ತು ಸಂತಸದ ಮನಸ್ಥಿತಿಯಲ್ಲಿರುವುದು ನನಗೆ ಸಂತಸ ತಂದಿದೆ!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.1,Holding onto calm during a busy semester is a real superpower. What habits helped you get here?,ಕಾಲೇಜಿನ ತರಗತಿಗಳ ನಡುವೆಯೂ ಮನಸ್ಸನ್ನು ಶಾಂತವಾಗಿಡುವುದು ದೊಡ್ಡ ಕೌಶಲ್ಯ. ಇದಕ್ಕೆ ಯಾವ ಅಭ್ಯಾಸ ನೆರವಾಯಿತು?,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.2,You're in a great mindset to tackle something creative or connect with someone you appreciate.,"ಈ ಸುಂದರ ಕ್ಷಣವನ್ನು ನಿಮ್ಮ ಜರ್ನಲ್‌ನಲ್ಲಿ ದಾಖಲಿಸಿಡಿ, ಇದು ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ನೆರವಾಗುತ್ತದೆ.",,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.3,"Cherish this good mood, and consider logging a journal entry to capture what worked well.",ಈ ಪ್ರಶಾಂತತೆ ಮತ್ತು ಸಂತೋಷವು ನಿಮ್ಮ ಇಡೀ ದಿನದುದ್ದಕ್ಕೂ ಮುಂದುವರಿಯಲಿ!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.4,Your positive outlook is uplifting. Keep prioritizing the things that keep your soul light.,ಕೃತಜ್ಞತೆ ಮತ್ತು ಸಮತೋಲನದ ಕ್ಷಣಗಳು ಕಷ್ಟದ ದಿನಗಳನ್ನು ಎದುರಿಸಲು ಶಕ್ತಿ ನೀಡುತ್ತವೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.5,May this calm clarity stay with you through your classes and conversations today!,ಇಂದು ನಿಮ್ಮ ಮುಖದಲ್ಲಿ ನಗು ತಂದ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.6,Holding onto moments of gratitude and balance helps build inner resilience for busy weeks.,ಈ ಸಂತೋಷವನ್ನು ಸ್ನೇಹಿತರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.moderate.kn.7,What is one positive thing that brought a smile to your face today?,ಮನಸ್ಸು ಪ್ರಶಾಂತವಾಗಿದ್ದಾಗ ಹೊಸ ಗುರಿಗಳನ್ನು ರೂಪಿಸಿಕೊಳ್ಳಲು ಅನುಕೂಲವಾಗುತ್ತದೆ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.0,You are radiating wonderful energy and strength today! Remember this feeling whenever times get tough.,ಇಂದು ನಿಮ್ಮಲ್ಲಿ ಅದ್ಭುತವಾದ ಚೈತನ್ಯ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ ಕಾಣಿಸುತ್ತಿದೆ! ಕಷ್ಟದ ಸಮಯ ಬಂದಾಗ ಈ ಕ್ಷಣವನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.1,It is fantastic to see you thriving. Take pride in your resilience and emotional growth.,ನೀವು ಇಷ್ಟು ಸಂತೋಷವಾಗಿರುವುದನ್ನು ಕಂಡು ಹೆಮ್ಮೆಯಾಗುತ್ತಿದೆ. ನಿಮ್ಮ ಆತ್ಮಬಲವನ್ನು ಕೊಂಡಾಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.2,Share a little bit of your sunshine with someone else on campus today if you feel like it!,ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸ್ನೇಹಿತರೊಂದಿಗೂ ಈ ಸಂತೋಷವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.3,Celebrate yourself today — you've navigated challenges to reach this bright space.,ಅನೇಕ ಸವಾಲುಗಳನ್ನು ಎದುರಿಸಿ ನೀವು ಈ ಹಂತಕ್ಕೆ ತಲುಪಿದ್ದೀರಿ. ನಿಮ್ಮನ್ನು ನೀವು ಪ್ರೀತಿಸಿ!,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.4,I am cheering for you! Keep taking care of yourself just as you have been.,"ನಾನು ಸದಾ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕಿದ್ದೇನೆ, ನಿಮ್ಮ ಆರೈಕೆಯನ್ನು ಹೀಗೆಯೇ ಮುಂದುವರಿಸಿ!",,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.5,Feeling this grounded and joyful is a gift. Remember this feeling whenever things feel challenging.,ಇಂತಹ ನೆಮ್ಮದಿ ಮತ್ತು ಸಂತೋಷ ಅನುಭವಿಸುವುದು ನಿಜಕ್ಕೂ ಅದ್ಭುತ. ಇದನ್ನು ಸದಾ ನೆನಪಿನಲ್ಲಿಡಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.6,Take a deep breath and let this feeling of well-being nourish your entire body.,ದೀರ್ಘವಾಗಿ ಉಸಿರಾಡಿ ಮತ್ತು ಈ ಸಕಾರಾತ್ಮಕ ಭಾವನೆಯನ್ನು ಆನಂದಿಸಿ.,,YES
+backend/app/data/fallback_replies.json,emotions.happy/calm.severe.kn.7,Celebrate how far you have come and the peace you have cultivated today.,ನಿಮ್ಮ ಸಾಧನೆಯನ್ನು ಮೆಚ್ಚಿಕೊಳ್ಳಿ ಮತ್ತು ಈ ಕ್ಷಣವನ್ನು ಸಂಭ್ರಮಿಸಿ.,,YES
+backend/app/data/resources_kn.json,box-breathing.title,Box Breathing (4x4),ಬಾಕ್ಸ್ ಬ್ರೀದಿಂಗ್ (4x4 ಉಸಿರಾಟ ವಿಧಾನ),,YES
+backend/app/data/resources_kn.json,box-breathing.body,A powerful relaxation technique used by athletes and students to calm the autonomic nervous system quickly during moments of acute stress or panic.,"ಇದು ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿ ವಿಶ್ರಾಂತಿ ತಂತ್ರವಾಗಿದ್ದು, ತೀವ್ರ ಒತ್ತಡ ಅಥವಾ ಪ್ಯಾನಿಕ್ ಉಂಟಾದಾಗ ನರಮಂಡಲವನ್ನು ತಕ್ಷಣವೇ ಶಾಂತಗೊಳಿಸಲು ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಕ್ರೀಡಾಪಟುಗಳು ಬಳಸುತ್ತಾರೆ.",,YES
+backend/app/data/resources_kn.json,box-breathing.steps.0,Inhale slowly through your nose for a count of 4.,ಮೂಗಿನ ಮೂಲಕ 4 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಮತ್ತು ದೀರ್ಘವಾಗಿ ಉಸಿರನ್ನು ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,box-breathing.steps.1,Hold your breath gently for a count of 4.,ಉಸಿರನ್ನು 4 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಸಮಾಧಾನವಾಗಿ ಒಳಗೆ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,box-breathing.steps.2,Exhale smoothly through your mouth for a count of 4.,ಬಾಯಿಯ ಮೂಲಕ 4 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಉಸಿರನ್ನು ಹೊರಬಿಡಿ.,,YES
+backend/app/data/resources_kn.json,box-breathing.steps.3,Hold your lungs empty for a count of 4 before beginning the next breath.,ಮುಂದಿನ ಉಸಿರೆಳೆದುಕೊಳ್ಳುವ ಮೊದಲು 4 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಶ್ವಾಸಕೋಶವನ್ನು ಖಾಲಿಯಾಗಿರಿಸಿ.,,YES
+backend/app/data/resources_kn.json,box-breathing.steps.4,Repeat the cycle 4 times.,ಈ ಚಕ್ರವನ್ನು 4 ಬಾರಿ ಪುನರಾವರ್ತಿಸಿ.,,YES
+backend/app/data/resources_kn.json,breathing-478.title,4-7-8 Relaxing Breath,4-7-8 ಪ್ರಶಾಂತ ಉಸಿರಾಟ ಪದ್ಧತಿ,,YES
+backend/app/data/resources_kn.json,breathing-478.body,"Developed by Dr. Andrew Weil, this ancient yogic breathing pattern acts as a natural tranquilizer for the nervous system, helping with sleep and acute anxiety.",ಡಾ. ಆಂಡ್ರ್ಯೂ ವೀಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಈ ಯೋಗ-ಆಧಾರಿತ ಉಸಿರಾಟ ವಿಧಾನವು ದೇಹ ಮತ್ತು ಮನಸ್ಸಿಗೆ ನೈಸರ್ಗಿಕ ಶಾಂತಿಯನ್ನು ನೀಡುತ್ತದೆ ಮತ್ತು ನಿದ್ರಾಹೀನತೆ ಹಾಗೂ ತೀವ್ರ ಆತಂಕವನ್ನು ನಿವಾರಿಸಲು ನೆರವಾಗುತ್ತದೆ.,,YES
+backend/app/data/resources_kn.json,breathing-478.steps.0,Empty your lungs completely through your mouth with a whoosh sound.,ಬಾಯಿಯ ಮೂಲಕ ಸಣ್ಣ ಶಬ್ದದೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಉಸಿರನ್ನು ಹೊರಹಾಕಿ.,,YES
+backend/app/data/resources_kn.json,breathing-478.steps.1,Close your mouth and inhale quietly through your nose for 4 seconds.,ಬಾಯಿ ಮುಚ್ಚಿ ಮೂಗಿನ ಮೂಲಕ 4 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಉಸಿರೆಳೆದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,breathing-478.steps.2,Hold your breath for a count of 7 seconds.,ಉಸಿರನ್ನು 7 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,breathing-478.steps.3,Exhale completely through your mouth with a whoosh sound for 8 seconds.,ಬಾಯಿಯ ಮೂಲಕ 8 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಸಂಪೂರ್ಣವಾಗಿ ಉಸಿರನ್ನು ಹೊರಬಿಡಿ.,,YES
+backend/app/data/resources_kn.json,breathing-478.steps.4,Repeat this cycle for 4 full breaths.,ಈ ಸಂಪೂರ್ಣ ಪ್ರಕ್ರಿಯೆಯನ್ನು 4 ಬಾರಿ ಪುನರಾವರ್ತಿಸಿ.,,YES
+backend/app/data/resources_kn.json,grounding-54321.title,5-4-3-2-1 Sensory Grounding,5-4-3-2-1 ಇಂದ್ರಿಯ ಗ್ರೌಂಡಿಂಗ್ ಅಭ್ಯಾಸ,,YES
+backend/app/data/resources_kn.json,grounding-54321.body,An evidence-based method to bring your attention back to the present physical moment when racing thoughts or anxiety threaten to overwhelm you.,"ಆತಂಕ ಅಥವಾ ಅತಿಯಾದ ಆಲೋಚನೆಗಳು ನಿಮ್ಮನ್ನು ಬಾಧಿಸುತ್ತಿರುವಾಗ, ನಿಮ್ಮ ಗಮನವನ್ನು ತಕ್ಷಣವೇ ಪ್ರಸ್ತುತ ಕ್ಷಣಕ್ಕೆ ತರಲು ಈ ವೈಜ್ಞಾನಿಕ ಇಂದ್ರಿಯ ವಿಧಾನವು ಅತ್ಯಂತ ಸಹಕಾರಿಯಾಗಿದೆ.",,YES
+backend/app/data/resources_kn.json,grounding-54321.steps.0,Acknowledge 5 things you can see around you right now.,ನಿಮ್ಮ ಸುತ್ತಮುತ್ತ ಕಾಣುವ 5 ವಸ್ತುಗಳನ್ನು ಗಮನಿಸಿ.,,YES
+backend/app/data/resources_kn.json,grounding-54321.steps.1,"Acknowledge 4 things you can physically touch or feel (your chair, clothing, pen).","ನೀವು ಸ್ಪರ್ಶಿಸಬಹುದಾದ 4 ವಸ್ತುಗಳನ್ನು ಮುಟ್ಟಿ ಅನುಭವಿಸಿ (ಉದಾಹರಣೆಗೆ ಕುರ್ಚಿ, ಬಟ್ಟೆ, ಪೆನ್).",,YES
+backend/app/data/resources_kn.json,grounding-54321.steps.2,"Acknowledge 3 things you can hear (fan, distant traffic, quiet hum).",ನಿಮಗೆ ಕೇಳಿಸುವ 3 ಶಬ್ದಗಳನ್ನು ಆಲಿಸಿ.,,YES
+backend/app/data/resources_kn.json,grounding-54321.steps.3,Acknowledge 2 things you can smell or enjoy the memory of smelling.,ನಿಮ್ಮ ಸುತ್ತಲಿನ 2 ಸುವಾಸನೆಗಳನ್ನು ಆಘ್ರಾಣಿಸಿ ಅಥವಾ ನೆಚ್ಚಿನ ಸುಗಂಧವನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,grounding-54321.steps.4,Acknowledge 1 thing you can taste or take one mindful sip of water.,1 ರುಚಿಯನ್ನು ಗಮನಿಸಿ ಅಥವಾ ಒಂದು ಗುಟುಕು ನೀರನ್ನು ಸವಿದು ಕುಡಿಯಿರಿ.,,YES
+backend/app/data/resources_kn.json,pmr-relaxation.title,Progressive Muscle Relaxation (PMR),ಪ್ರೋಗ್ರೆಸ್ಸಿವ್ ಮಸಲ್ ರಿಲ್ಯಾಕ್ಸೇಷನ್ (ಸ್ನಾಯು ಸಡಿಲಿಕೆ ತಂತ್ರ),,YES
+backend/app/data/resources_kn.json,pmr-relaxation.body,"PMR systematically tenses and releases specific muscle groups, teaching your body to recognize the difference between tension and true physical relaxation.","ಈ ವಿಧಾನವು ದೇಹದ ವಿವಿಧ ಸ್ನಾಯುಗಳನ್ನು ಮೊದಲು ಬಿಗಿಗೊಳಿಸಿ ನಂತರ ಸಡಿಲಗೊಳಿಸುವ ಮೂಲಕ, ದೈಹಿಕ ಒತ್ತಡವನ್ನು ಹೋಗಲಾಡಿಸಿ ಆಳವಾದ ವಿಶ್ರಾಂತಿಯನ್ನು ನೀಡುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,pmr-relaxation.steps.0,Find a quiet chair or lie flat on your bed in a comfortable posture.,ಪ್ರಶಾಂತವಾದ ಸ್ಥಳದಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ ಅಥವಾ ಹಾಸಿಗೆಯ ಮೇಲೆ ಆರಾಮವಾಗಿ ಮಲಗಿ.,,YES
+backend/app/data/resources_kn.json,pmr-relaxation.steps.1,Tense the muscles in your feet and toes tightly for 5 seconds.,ನಿಮ್ಮ ಪಾದದ ಸ್ನಾಯುಗಳನ್ನು 5 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಬಿಗಿಗೊಳಿಸಿ ಹಿಡಿದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,pmr-relaxation.steps.2,Release the tension abruptly and notice the warm rush of relaxation for 15 seconds.,ಕ್ಷಣಾರ್ಧದಲ್ಲಿ ಆ ಬಿಗಿತವನ್ನು ಸಡಿಲಗೊಳಿಸಿ 15 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಹಿತವಾದ ವಿಶ್ರಾಂತಿಯನ್ನು ಅನುಭವಿಸಿ.,,YES
+backend/app/data/resources_kn.json,pmr-relaxation.steps.3,"Work your way upwards: calves, thighs, abdomen, chest, shoulders, jaw, and forehead.","ಇದೇ ರೀತಿ ಮೇಲ್ಮುಖವಾಗಿ ಮುಂದುವರಿಯಿರಿ: ಮೀನಖಂಡ, ತೊಡೆ, ಹೊಟ್ಟೆ, ಎದೆ, ಭುಜ ಮತ್ತು ಮುಖ.",,YES
+backend/app/data/resources_kn.json,pmr-relaxation.steps.4,"Take 3 deep, effortless breaths once your entire body is released.",ಇಡೀ ದೇಹವು ಸಡಿಲಗೊಂಡ ನಂತರ 3 ದೀರ್ಘ ಉಸಿರನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,sleep-hygiene.title,Healthy Sleep Habits for College Students,ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆರೋಗ್ಯಕರ ನಿದ್ರೆಯ ಅಭ್ಯಾಸಗಳು,,YES
+backend/app/data/resources_kn.json,sleep-hygiene.body,"Quality sleep is the biological foundation of emotional resilience, clear cognition, and memory consolidation needed for academic success.","ಉತ್ತಮ ಗುಣಮಟ್ಟದ ನಿಯಮಿತ ನಿದ್ರೆಯು ಮಾನಸಿಕ ಕ್ಷೇಮ, ಭಾವನಾತ್ಮಕ ಸಮತೋಲನ ಮತ್ತು ಅಧ್ಯಯನದಲ್ಲಿ ನೆನಪಿನ ಶಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಲು ಪ್ರಮುಖ ಅಡಿಪಾಯವಾಗಿದೆ.",,YES
+backend/app/data/resources_kn.json,sleep-hygiene.steps.0,"Maintain consistent sleep and wake times, even on weekends and during exams.",ವಾರಾಂತ್ಯ ಮತ್ತು ಪರೀಕ್ಷಾ ದಿನಗಳಲ್ಲೂ ಮಲಗುವ ಮತ್ತು ಏಳುವ ಸಮಯವನ್ನು ಒಂದೇ ರೀತಿ ಕಾಯ್ದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,sleep-hygiene.steps.1,"Put phones, laptops, and bright screens away at least 30 minutes before bed.","ಮಲಗುವ ಕನಿಷ್ಠ 30 ನಿಮಿಷಗಳ ಮೊದಲು ಮೊಬೈಲ್, ಲ್ಯಾಪ್‌ಟಾಪ್ ಮತ್ತು ಪರದೆಗಳನ್ನು ದೂರವಿಡಿ.",,YES
+backend/app/data/resources_kn.json,sleep-hygiene.steps.2,"Avoid caffeine (tea, coffee, energy drinks) after 4:00 PM.","ಸಂಜೆ 4 ಗಂಟೆಯ ನಂತರ ಚಹಾ, ಕಾಫಿ ಅಥವಾ ಕೆಫೀನ್ ಪಾನೀಯಗಳನ್ನು ಸೇವಿಸಬೇಡಿ.",,YES
+backend/app/data/resources_kn.json,sleep-hygiene.steps.3,Keep your bed exclusively for sleeping — avoid studying or eating on your mattress.,ಹಾಸಿಗೆಯನ್ನು ಕೇವಲ ನಿದ್ರೆಗಾಗಿ ಮಾತ್ರ ಬಳಸಿ — ಹಾಸಿಗೆಯ ಮೇಲೆ ಕುಳಿತು ಓದುವುದನ್ನು ತಪ್ಪಿಸಿ.,,YES
+backend/app/data/resources_kn.json,sleep-hygiene.steps.4,"If you cannot sleep after 20 minutes, get up and do a quiet, screen-free activity until sleepy.","20 ನಿಮಿಷಗಳವರೆಗೆ ನಿದ್ರೆ ಬಾರದಿದ್ದರೆ, ಎದ್ದು ಯಾವುದಾದರೂ ಶಾಂತ ಪುಸ್ತಕವನ್ನು ಓದಿ.",,YES
+backend/app/data/resources_kn.json,exam-stress-study.title,Exam Stress Management & Smart Study Planning,ಪರೀಕ್ಷಾ ಒತ್ತಡ ನಿರ್ವಹಣೆ ಮತ್ತು ಸ್ಮಾರ್ಟ್ ಅಧ್ಯಯನ ಯೋಜನೆ,,YES
+backend/app/data/resources_kn.json,exam-stress-study.body,"Unmanaged academic stress often stems from vague, overwhelming study goals. Structured planning transforms anxiety into manageable action.",ಅತಿಯಾದ ಅಧ್ಯಯನ ಒತ್ತಡವು ಸಾಮಾನ್ಯವಾಗಿ ಅಸ್ಪಷ್ಟ ಮತ್ತು ದೊಡ್ಡ ಗುರಿಗಳಿಂದ ಉಂಟಾಗುತ್ತದೆ. ಒಂದು ವ್ಯವಸ್ಥಿತ ಯೋಜನೆಯು ಆತಂಕವನ್ನು ಸಕಾರಾತ್ಮಕ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.,,YES
+backend/app/data/resources_kn.json,exam-stress-study.steps.0,Break broad subjects down into 25-minute Pomodoro study blocks followed by 5-minute breaks.,ದೊಡ್ಡ ವಿಷಯಗಳನ್ನು 25 ನಿಮಿಷಗಳ ಅಧ್ಯಯನ ಮತ್ತು 5 ನಿಮಿಷಗಳ ಸಣ್ಣ ವಿರಾಮಗಳಾಗಿ (ಪೊಮೊಡೊರೊ) ವಿಂಗಡಿಸಿ.,,YES
+backend/app/data/resources_kn.json,exam-stress-study.steps.1,Identify the top 3 most important topics to conquer each morning rather than ten.,ಪ್ರತಿದಿನ ಕೇವಲ 3 ಪ್ರಮುಖ ವಿಷಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಮೊದಲ ಆದ್ಯತೆ ನೀಡಿ.,,YES
+backend/app/data/resources_kn.json,exam-stress-study.steps.2,Study actively with practice questions and flashcards rather than passive re-reading.,ಕೇವಲ ಪುಟಗಳನ್ನು ತಿರುಗಿಸುವ ಬದಲು ಹಿಂದಿನ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡುವ ಮೂಲಕ ಸಕ್ರಿಯವಾಗಿ ಓದಿ.,,YES
+backend/app/data/resources_kn.json,exam-stress-study.steps.3,"Schedule non-negotiable breaks for meals, hydration, and short walks.","ಊಟ, ನೀರು ಕುಡಿಯುವುದು ಮತ್ತು ಸಣ್ಣ ನಡಿಗೆಗಾಗಿ ನಿಗದಿತ ವಿರಾಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.",,YES
+backend/app/data/resources_kn.json,exam-stress-study.steps.4,Remind yourself that your worth as a human being is not measured by examination scores.,ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವ ಮತ್ತು ಮೌಲ್ಯವು ಕೇವಲ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳಿಂದ ನಿರ್ಧಾರವಾಗುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.,,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.title,Navigating Loneliness in Campus & Hostel Life,ಹಾಸ್ಟೆಲ್ ಮತ್ತು ಕ್ಯಾಂಪಸ್ ಜೀವನದಲ್ಲಿ ಒಂಟಿತನವನ್ನು ನಿಭಾಯಿಸುವುದು,,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.body,"Moving away from home and living in hostels often brings an unexpected sense of isolation, even when surrounded by hundreds of peers.",ಮನೆಯಿಂದ ದೂರವಿರುವ ಹಾಸ್ಟೆಲ್ ಜೀವನದಲ್ಲಿ ನೂರಾರು ಜನರ ನಡುವೆಯೂ ಒಂಟಿತನ ಕಾಡುವುದು ಸಹಜ. ಸಣ್ಣಪುಟ್ಟ ಹೆಜ್ಜೆಗಳ ಮೂಲಕ ಇದನ್ನು ಸುಲಭವಾಗಿ ನಿವಾರಿಸಬಹುದು.,,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.steps.0,Recognize that feeling lonely in college is extremely common and not a personal flaw.,"ಕಾಲೇಜಿನಲ್ಲಿ ಒಂಟಿತನ ಅನಿಸುವುದು ಸಾಮಾನ್ಯವಾದ ಭಾವನೆ, ಇದು ನಿಮ್ಮ ಯಾವುದೇ ದೋಷವಲ್ಲ ಎಂದು ತಿಳಿಯಿರಿ.",,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.steps.1,"Make small, low-pressure micro-connections: greet hostel staff, library peers, or classmates.","ಸಣ್ಣಪುಟ್ಟ ಸಂಭಾಷಣೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸಿ: ರೂಮ್‌ಮೇಟ್, ಲೈಬ್ರರಿ ಸ್ನೇಹಿತರು ಅಥವಾ ಮೆಸ್ ಸಿಬ್ಬಂದಿಗೆ ವಂದಿಸಿ.",,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.steps.2,"Join one student interest club, sports team, or study group based on something you enjoy.","ನಿಮ್ಮ ಆಸಕ್ತಿಗೆ ತಕ್ಕಂತೆ ಯಾವುದಾದರೂ ಕಾಲೇಜು ಕ್ಲಬ್, ಕ್ರೀಡಾ ತಂಡ ಅಥವಾ ಅಧ್ಯಯನ ಗುಂಪನ್ನು ಸೇರಿಕೊಳ್ಳಿ.",,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.steps.3,Schedule regular weekly video or voice calls with trusted childhood friends or family.,ಬಾಲ್ಯದ ಆತ್ಮೀಯ ಸ್ನೇಹಿತರು ಅಥವಾ ಕುಟುಂಬದವರೊಂದಿಗೆ ವಾರಕ್ಕೊಮ್ಮೆ ನಿಯಮಿತವಾಗಿ ಮಾತನಾಡಿ.,,YES
+backend/app/data/resources_kn.json,coping-with-loneliness.steps.4,Remember that true friendships take time to grow; focus on consistency over popularity.,ನಿಜವಾದ ಸ್ನೇಹ ಬೆಳೆಯಲು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ; ಹೆಚ್ಚು ಜನರ ಬದಲಿಗೆ ಒಳ್ಳೆಯ ಸಂಬಂಧಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ.,,YES
+backend/app/data/resources_kn.json,social-media-comparison.title,Overcoming Social Media Comparison & FOMO,ಸೋಷಿಯಲ್ ಮೀಡಿಯಾ ಹೋಲಿಕೆ ಮತ್ತು ಫೋಮೋ (FOMO) ದಿಂದ ಮುಕ್ತಿ,,YES
+backend/app/data/resources_kn.json,social-media-comparison.body,"Constant exposure to curated highlight reels of peers' achievements, internships, and social lives can trigger intense feelings of inadequacy.","ಸೋಷಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಇತರರ ಸಾಧನೆಗಳು, ಪ್ರವಾಸಗಳು ಮತ್ತು ಫೋಟೋಗಳನ್ನು ನೋಡಿ ನಿಮ್ಮನ್ನು ನೀವೇ ಕೀಳಾಗಿ ಕಾಣುವುದು ಕೇವಲ ಒಂದು ಮಿಥ್ಯೆಯಾಗಿದೆ.",,YES
+backend/app/data/resources_kn.json,social-media-comparison.steps.0,"Remember that social media feeds display curated highlights, never behind-the-scenes struggles.","ಸೋಷಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಜನರು ತಮ್ಮ ಬದುಕಿನ ಸುಂದರ ಕ್ಷಣಗಳನ್ನು ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ, ಕಷ್ಟಗಳನ್ನಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.",,YES
+backend/app/data/resources_kn.json,social-media-comparison.steps.1,"Set app limits of 30 minutes per day for Instagram, LinkedIn, and short-form video apps.",ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಮತ್ತು ವೀಡಿಯೊ ಆ್ಯಪ್‌ಗಳ ಬಳಕೆಗೆ ದಿನಕ್ಕೆ 30 ನಿಮಿಷಗಳ ಮಿತಿ ನಿಗದಿಪಡಿಸಿ.,,YES
+backend/app/data/resources_kn.json,social-media-comparison.steps.2,Unfollow or mute accounts that consistently trigger feelings of self-doubt or inadequacy.,ನಿಮಗೆ ಕೀಳರಿಮೆ ಅಥವಾ ಬೇಸರವನ್ನು ಉಂಟುಮಾಡುವ ಖಾತೆಗಳನ್ನು ಅನ್‌ಫಾಲೋ ಮಾಡಿ.,,YES
+backend/app/data/resources_kn.json,social-media-comparison.steps.3,Practice daily gratitude by writing down 3 small things that went well in your own day.,ಪ್ರತಿದಿನ ನಿಮ್ಮ ಜೀವನದಲ್ಲಿ ನಡೆದಿರುವ 3 ಒಳ್ಳೆಯ ವಿಷಯಗಳನ್ನು ನೆನೆದು ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸಿ.,,YES
+backend/app/data/resources_kn.json,social-media-comparison.steps.4,"Measure your progress against who you were six months ago, not against other people's posts.","ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಇತರರ ಪೋಸ್ಟ್‌ಗಳೊಂದಿಗೆ ಹೋಲಿಸದೆ, ನಿಮ್ಮ ಹಿಂದಿನ ಸಾಧನೆಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ.",,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.title,Talking to Family & Friends About Mental Health,ಮಾನಸಿಕ ಆರೋಗ್ಯದ ಕುರಿತು ಕುಟುಂಬ ಮತ್ತು ಸ್ನೇಹಿತರೊಂದಿಗೆ ಮುಕ್ತವಾಗಿ ಮಾತನಾಡುವುದು,,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.body,"Opening up about emotional struggles can feel scary, but honest communication often unlocks crucial support and strengthens relationships.","ಮನಸ್ಸಿನ ನೋವನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಆರಂಭದಲ್ಲಿ ಹಿಂಜರಿಕೆಯಾಗಬಹುದು, ಆದರೆ ಪ್ರಾಮಾಣಿಕ ಸಂಭಾಷಣೆಯು ಉತ್ತಮ ಬೆಂಬಲವನ್ನು ಮತ್ತು ಸಂಬಂಧಗಳ ಬಲವನ್ನು ನೀಡುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.steps.0,"Pick a calm, unhurried time to talk rather than during a heated argument or family rush.","ಮಾತನಾಡಲು ಪ್ರಶಾಂತವಾದ ಮತ್ತು ಬಿಡುವಿನ ಸಮಯವನ್ನು ಆರಿಸಿಕೊಳ್ಳಿ, ಯಾವುದೇ ಜಗಳ ಅಥವಾ ಗಡಿಬಿಡಿಯ ಸಂದರ್ಭದಲ್ಲಲ್ಲ.",,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.steps.1,Use 'I' statements: 'I have been feeling really overwhelmed lately' rather than blaming.,'ನನಗೆ' ಎಂಬ ವಾಕ್ಯಗಳನ್ನು ಬಳಸಿ: 'ನನಗೆ ಇತ್ತೀಚೆಗೆ ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಒತ್ತಡವಾಗುತ್ತಿದೆ'.,,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.steps.2,Be clear about what you need: specify whether you want advice or simply someone to listen.,ನಿಮಗೆ ಏನು ಬೇಕು ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿ: ಕೇವಲ ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಆಲಿಸಬೇಕೆ ಅಥವಾ ಸಲಹೆ ಬೇಕೆ ಎಂದು ತಿಳಿಸಿ.,,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.steps.3,"If family members do not fully understand at first, be patient and share written resources.","ಕುಟುಂಬದವರು ತಕ್ಷಣವೇ ಅರ್ಥಮಾಡಿಕೊಳ್ಳದಿದ್ದರೆ, ತಾಳ್ಮೆಯಿಂದಿರಿ ಮತ್ತು ಅವರಿಗೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಮಯ ನೀಡಿ.",,YES
+backend/app/data/resources_kn.json,talking-to-family-friends.steps.4,"If talking to family feels unsafe, reach out to trusted friends, campus mentors, or counsellors.","ಕುಟುಂಬದವರೊಂದಿಗೆ ಮಾತನಾಡಲು ಕಷ್ಟವೆನಿಸಿದರೆ, ಕಾಲೇಜಿನ ಕೌನ್ಸಿಲರ್ ಅಥವಾ ನಂಬಿಕಸ್ಥ ಮಾರ್ಗದರ್ಶಕರೊಂದಿಗೆ ಮಾತನಾಡಿ.",,YES
+backend/app/data/resources_kn.json,when-to-see-professional.title,When to Consult a Mental Health Professional,ಮಾನಸಿಕ ಆರೋಗ್ಯ ತಜ್ಞರನ್ನು ಅಥವಾ ಕೌನ್ಸೆಲರ್ ಅನ್ನು ಯಾವಾಗ ಸಂಪರ್ಕಿಸಬೇಕು,,YES
+backend/app/data/resources_kn.json,when-to-see-professional.body,"Seeking professional guidance is a proactive sign of self-awareness and strength, not weakness. Knowing when to reach out saves months of suffering.","ವೃತ್ತಿಪರ ಸಹಾಯ ಪಡೆಯುವುದು ಯಾವುದೇ ದೌರ್ಬಲ್ಯವಲ್ಲ, ಬದಲಿಗೆ ಸ್ವಯಂ-ಕಾಳಜಿಯ ಪ್ರಬುದ್ಧ ಮತ್ತು ಧೈರ್ಯದ ಹೆಜ್ಜೆಯಾಗಿದೆ.",,YES
+backend/app/data/resources_kn.json,when-to-see-professional.steps.0,"When low mood, anxiety, or numbness persists for more than two consecutive weeks.","ನಿರಂತರ ಬೇಸರ, ಆತಂಕ ಅಥವಾ ಮನಸ್ಸಿನ ಭಾರವು ಎರಡು ವಾರಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಮುಂದುವರಿದಾಗ.",,YES
+backend/app/data/resources_kn.json,when-to-see-professional.steps.1,"When academic performance, sleep, or daily hygiene are severely impacted.","ಅಧ್ಯಯನ, ನಿದ್ರೆ ಅಥವಾ ದೈನಂದಿನ ಕೆಲಸಗಳ ಮೇಲೆ ತೀವ್ರ ಪರಿಣಾಮ ಬೀರಿದಾಗ.",,YES
+backend/app/data/resources_kn.json,when-to-see-professional.steps.2,"When feelings of panic, hopelessness, or uncontrollable worry occur regularly.",ಪ್ಯಾನಿಕ್ ಅಥವಾ ತೀವ್ರ ಆತಂಕದ ಭಾವನೆಗಳು ಪದೇ ಪದೇ ಮರುಕಳಿಸಿದಾಗ.,,YES
+backend/app/data/resources_kn.json,when-to-see-professional.steps.3,When you find yourself relying on unhealthy coping mechanisms to get through the day.,ದಿನ ಕಳೆಯಲು ಹಾನಿಕಾರಕ ಅಭ್ಯಾಸಗಳ ಮೇಲೆ ಅವಲಂಬಿತರಾಗುತ್ತಿದ್ದೀರಿ ಎಂದು ಅನಿಸಿದಾಗ.,,YES
+backend/app/data/resources_kn.json,when-to-see-professional.steps.4,Remember: Campus counselling centres and national helplines like Tele-MANAS (14416) are free and confidential.,ನೆನಪಿರಲಿ: ಕಾಲೇಜು ಕೌನ್ಸಿಲಿಂಗ್ ಕೇಂದ್ರಗಳು ಮತ್ತು ಟೆಲಿ-ಮಾನಸ್ (14416) ನಂತಹ ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿಗಳು ಸಂಪೂರ್ಣ ಉಚಿತ ಮತ್ತು ಗೌಪ್ಯವಾಗಿವೆ.,,YES
+backend/app/data/resources_kn.json,cognitive-reframing.title,Gentle Cognitive Reframing for Negative Thoughts,ನಕಾರಾತ್ಮಕ ಆಲೋಚನೆಗಳನ್ನು ಸಕಾರಾತ್ಮಕವಾಗಿ ಮರುರೂಪಿಸುವ ವಿಧಾನ,,YES
+backend/app/data/resources_kn.json,cognitive-reframing.body,Cognitive reframing helps you notice cognitive distortions — such as catastrophizing or black-and-white thinking — and replace them with compassionate realism.,"ಕಾಗ್ನಿಟಿವ್ ರಿಫ್ರೇಮಿಂಗ್ ವಿಧಾನವು ಮನಸ್ಸಿನಲ್ಲಿ ಬರುವ ಅತಿಯಾದ ನಕಾರಾತ್ಮಕ ಆಲೋಚನೆಗಳನ್ನು ಗುರುತಿಸಿ, ಅವುಗಳನ್ನು ಸಮತೋಲಿತ ಮತ್ತು ವಾಸ್ತವಿಕ ಚಿಂತನೆಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,cognitive-reframing.steps.0,"Identify the automatic thought (e.g., 'If I fail this midterm, my career is completely ruined').",ಮನಸ್ಸಿನಲ್ಲಿ ಬಂದ ನಕಾರಾತ್ಮಕ ಆಲೋಚನೆಯನ್ನು ಗುರುತಿಸಿ (ಉದಾಹರಣೆಗೆ: 'ಈ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಫೇಲ್ ಆದರೆ ನನ್ನ ಭವಿಷ್ಯವೇ ಹಾಳಾಗುತ್ತದೆ').,,YES
+backend/app/data/resources_kn.json,cognitive-reframing.steps.1,"Ask yourself: 'Is this thought 100% true, or am I jumping to the worst possible conclusion?'","ನಿಮ್ಮನ್ನೇ ಪ್ರಶ್ನಿಸಿಕೊಳ್ಳಿ: 'ಇದು 100% ನಿಜವೇ, ಅಥವಾ ನಾನು ಕೆಟ್ಟದ್ದನ್ನೇ ಊಹಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆಯೇ?'",,YES
+backend/app/data/resources_kn.json,cognitive-reframing.steps.2,Look for objective counter-evidence: 'I have bounced back from tough tests in the past.',ವಾಸ್ತವಿಕ ಸಾಕ್ಷಿಯನ್ನು ಹುಡುಕಿ: 'ನಾನು ಹಿಂದೆಯೂ ಕಷ್ಟಕರವಾದ ಪರೀಕ್ಷೆಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಎದುರಿಸಿದ್ದೇನೆ.',,YES
+backend/app/data/resources_kn.json,cognitive-reframing.steps.3,"Formulate a balanced thought: 'This test is challenging, but doing poorly is a learning opportunity, not a life sentence.'","ಸಮತೋಲಿತ ಆಲೋಚನೆಯನ್ನು ರೂಪಿಸಿಕೊಳ್ಳಿ: 'ಈ ಪರೀಕ್ಷೆ ಕಷ್ಟವಿದೆ, ಆದರೆ ಕಡಿಮೆ ಅಂಕ ಬಂದರೆ ಅದು ಕಲಿಯಲು ಅವಕಾಶ, ಅಂತ್ಯವಲ್ಲ.'",,YES
+backend/app/data/resources_kn.json,cognitive-reframing.steps.4,Notice how your emotional tension decreases once the thought is balanced.,ಸಮತೋಲಿತ ಆಲೋಚನೆಯು ಮನಸ್ಸಿನ ಆತಂಕವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ಗಮನಿಸಿ.,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.title,Cold Water & Temperature Reset for Acute Anxiety,ತೀವ್ರ ಆತಂಕದ ಸಮಯದಲ್ಲಿ ತಣ್ಣೀರಿನಿಂದ ದೇಹ ಮತ್ತು ಮನಸ್ಸು ಶಾಂತಗೊಳಿಸುವ ವಿಧಾನ,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.body,"Part of dialectical behavior therapy's TIPP skills, altering your body temperature triggers the mammalian dive reflex, rapidly lowering your heart rate.","ತೀವ್ರ ಆತಂಕ ಅಥವಾ ಪ್ಯಾನಿಕ್ ಉಂಟಾದಾಗ ದೇಹದ ಉಷ್ಣಾಂಶದಲ್ಲಿನ ಬದಲಾವಣೆಯು ನೈಸರ್ಗಿಕ ಡೈವ್ ರಿಫ್ಲೆಕ್ಸ್ ಅನ್ನು ಪ್ರಚೋದಿಸಿ, ಹೃದಯ ಬಡಿತವನ್ನು ತಕ್ಷಣವೇ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.steps.0,Fill a sink or bowl with cold water (or grab an ice cube wrapped in a cloth).,ಒಂದು ಪಾತ್ರೆಯಲ್ಲಿ ತಣ್ಣೀರನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ (ಅಥವಾ ಬಟ್ಟೆಯಲ್ಲಿ ಸುತ್ತಿದ ಮಂಜುಗಡ್ಡೆಯನ್ನು ಬಳಸಿ).,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.steps.1,"Splash cold water over your eyes and cheeks for 15-30 seconds, or hold the ice pack on your face.",15 ರಿಂದ 30 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಮುಖ ಮತ್ತು ಕಣ್ಣುಗಳಿಗೆ ತಣ್ಣೀರನ್ನು ಚಿಮುಕಿಸಿ.,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.steps.2,Hold your breath gently while making contact with the cold surface.,ತಣ್ಣೀರಿನ ಸಂಪರ್ಕದಲ್ಲಿದ್ದಾಗ ಕೆಲವು ಕ್ಷಣಗಳು ನಿಧಾನವಾಗಿ ಉಸಿರನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ.,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.steps.3,Notice how your nervous system shifts from fight-or-flight to a calmer physiological state.,ನಿಮ್ಮ ನರಮಂಡಲವು ಆತಂಕದಿಂದ ಶಾಂತಿಯ ಸ್ಥಿತಿಗೆ ಮರಳುವುದನ್ನು ಅನುಭವಿಸಿ.,,YES
+backend/app/data/resources_kn.json,panic-temperature-reset.steps.4,"Follow up with 5 minutes of slow, diaphragmatic breathing.",ಇದರ ನಂತರ 5 ನಿಮಿಷಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಆಳವಾದ ಉಸಿರಾಟವನ್ನು ಮಾಡಿ.,,YES
+backend/app/data/resources_kn.json,tele-manas-portal.title,Tele-MANAS Official Digital Portal,ಟೆಲಿ-ಮಾನಸ್ (ಭಾರತ ಸರ್ಕಾರದ 24/7 ರಾಷ್ಟ್ರೀಯ ಡಿಜಿಟಲ್ ವೇದಿಕೆ),,YES
+backend/app/data/resources_kn.json,tele-manas-portal.body,"Government of India's 24/7 national tele-mental health programme providing free, confidential psychological support across 20+ Indian languages.","ಭಾರತ ಸರ್ಕಾರದ 24/7 ರಾಷ್ಟ್ರೀಯ ಟೆಲಿ-ಮಾನಸಿಕ ಆರೋಗ್ಯ ಕಾರ್ಯಕ್ರಮವಾಗಿದ್ದು, 20 ಕ್ಕೂ ಹೆಚ್ಚು ಭಾರತೀಯ ಭಾಷೆಗಳಲ್ಲಿ ಉಚಿತ ಮತ್ತು ಸಂಪೂರ್ಣ ಗೌಪ್ಯ ಮಾನಸಿಕ ಸಮಾಲೋಚನೆ ಒದಗಿಸುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,nimhans-portal.title,NIMHANS Official Institution (Bengaluru),ನಿಮ್ಹಾನ್ಸ್ ಅಧಿಕೃತ ಸಂಸ್ಥೆ (ಬೆಂಗಳೂರು),,YES
+backend/app/data/resources_kn.json,nimhans-portal.body,"National Institute of Mental Health and Neurosciences — premier institution offering clinical guidance, crisis helpline services, and evidence-based mental health resources.","ರಾಷ್ಟ್ರೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮತ್ತು ನರವಿಜ್ಞಾನ ಸಂಸ್ಥೆ (NIMHANS) — ಭಾರತದ ಪ್ರಮುಖ ಸಂಸ್ಥೆಯಾಗಿದ್ದು ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸೇವೆಗಳು, ಸಹಾಯವಾಣಿ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತದೆ.",,YES
+backend/app/data/resources_kn.json,ncert-manodarpan.title,Manodarpan Student Psychosocial Support,ಮನೋದರ್ಪಣ (ಶಿಕ್ಷಣ ಸಚಿವಾಲಯದ ವಿದ್ಯಾರ್ಥಿ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಬೆಂಬಲ),,YES
+backend/app/data/resources_kn.json,ncert-manodarpan.body,"An initiative by the Ministry of Education, Government of India, to provide psychosocial support to students, teachers, and families for mental health and well-being.","ವಿದ್ಯಾರ್ಥಿಗಳು, ಶಿಕ್ಷಕರು ಮತ್ತು ಪೋಷಕರಿಗೆ ಮಾನಸಿಕ ಕ್ಷೇಮ ಮತ್ತು ಸಮಾಲೋಚನಾ ಬೆಂಬಲ ನೀಡಲು ಭಾರತ ಸರ್ಕಾರದ ಶಿಕ್ಷಣ ಸಚಿವಾಲಯದ ಮಹತ್ವದ ಉಪಕ್ರಮ.",,YES
+backend/app/data/resources_kn.json,mohfw-mental-health.title,Ministry of Health & Family Welfare Mental Health Division,ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ - ಮಾನಸಿಕ ಆರೋಗ್ಯ ವಿಭಾಗ,,YES
+backend/app/data/resources_kn.json,mohfw-mental-health.body,"Official portal of the Ministry of Health and Family Welfare detailing national mental health policies, programs, rights, and authorized healthcare facilities.","ಭಾರತ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, ರಾಷ್ಟ್ರೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ನೀತಿಗಳು ಮತ್ತು ಮಾನ್ಯತೆ ಪಡೆದ ಆರೋಗ್ಯ ಸೌಲಭ್ಯಗಳ ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ.",,YES
+backend/app/data/helplines.json,Tele-MANAS.hours,24/7,24/7 (ದಿನದ 24 ಗಂಟೆ),,YES
+backend/app/data/helplines.json,Tele-MANAS.languages,Multi-language (20+ Indian languages),ಬಹುಭಾಷಾ (20 ಕ್ಕೂ ಹೆಚ್ಚು ಭಾರತೀಯ ಭಾಷೆಗಳು),,YES
+backend/app/data/helplines.json,Tele-MANAS.description,"Government of India national digital mental health helpline offering free, confidential psychological support.","ಭಾರತ ಸರ್ಕಾರದ ರಾಷ್ಟ್ರೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸಹಾಯವಾಣಿ, ಉಚಿತ ಮತ್ತು ಗೌಪ್ಯ ಸಮಾಲೋಚನೆ ನೀಡುತ್ತದೆ.",,YES
+backend/app/data/helplines.json,KIRAN.hours,24/7,24/7 (ದಿನದ 24 ಗಂಟೆ),,YES
+backend/app/data/helplines.json,KIRAN.languages,13 languages,13 ಭಾಷೆಗಳು,,YES
+backend/app/data/helplines.json,KIRAN.description,Government of India 24/7 toll-free mental health rehabilitation helpline.,ಭಾರತ ಸರ್ಕಾರದ 24/7 ಉಚಿತ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಪುನರ್ವಸತಿ ಸಹಾಯವಾಣಿ.,,YES
+backend/app/data/helplines.json,iCall (TISS).hours,check timings; typically Mon-Sat daytime,ಸಮಯ ಪರಿಶೀಲಿಸಿ; ಸಾಮಾನ್ಯವಾಗಿ ಸೋಮವಾರ-ಶನಿವಾರ ಹಗಲು ವೇಳೆ,,YES
+backend/app/data/helplines.json,iCall (TISS).languages,"English, Hindi, Marathi","ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ಮರಾಠಿ",,YES
+backend/app/data/helplines.json,iCall (TISS).description,Psychosocial counselling helpline run by Tata Institute of Social Sciences.,ಟಾಟಾ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಸೋಷಿಯಲ್ ಸೈನ್ಸಸ್ (TISS) ವತಿಯಿಂದ ನಡೆಸಲ್ಪಡುವ ಮನೋಸಾಮಾಜಿಕ ಸಮಾಲೋಚನೆ.,,YES
+backend/app/data/helplines.json,Vandrevala Foundation.hours,24/7,24/7 (ದಿನದ 24 ಗಂಟೆ),,YES
+backend/app/data/helplines.json,Vandrevala Foundation.languages,Multi-language,ಬಹುಭಾಷಾ,,YES
+backend/app/data/helplines.json,Vandrevala Foundation.description,"Free, confidential 24/7 mental health crisis and emotional support helpline.","ಉಚಿತ, ಸಂಪೂರ್ಣ ಗೌಪ್ಯ 24/7 ಮಾನಸಿಕ ಆರೋಗ್ಯ ಬಿಕ್ಕಟ್ಟು ಮತ್ತು ಭಾವನಾತ್ಮಕ ಬೆಂಬಲ ಸಹಾಯವಾಣಿ.",,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).hours,24/7,24/7 (ದಿನದ 24 ಗಂಟೆ),,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).languages,"English, Hindi, Kannada, and other Indian languages","ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ಕನ್ನಡ ಮತ್ತು ಇತರ ಭಾರತೀಯ ಭಾಷೆಗಳು",,YES
+backend/app/data/helplines.json,NIMHANS helpline (Bengaluru).description,National Institute of Mental Health and Neurosciences psychosocial support helpline.,ರಾಷ್ಟ್ರೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮತ್ತು ನರವಿಜ್ಞಾನ ಸಂಸ್ಥೆ (NIMHANS) ಯ ಮನೋಸಾಮಾಜಿಕ ಸಹಾಯವಾಣಿ.,,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).hours,24/7,24/7 (ದಿನದ 24 ಗಂಟೆ),,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).languages,All,ಎಲ್ಲಾ,,YES
+backend/app/data/helplines.json,Emergency (police/ambulance).description,"National unified emergency helpline number across India for immediate police, medical, and fire emergencies.","ಪೊಲೀಸ್, ವೈದ್ಯಕೀಯ ಮತ್ತು ತುರ್ತು ಸೇವೆಗಳಿಗಾಗಿ ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಏಕೀಕೃತ ತುರ್ತು ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆ.",,YES

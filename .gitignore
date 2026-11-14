@@ -45,3 +45,7 @@ frontend/dist/
 htmlcov/
 .coverage
 coverage.xml
+
+# Scratch & Temporary
+scratch/
+

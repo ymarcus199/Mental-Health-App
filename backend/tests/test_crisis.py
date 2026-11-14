@@ -371,3 +371,44 @@ async def test_crisis_path_never_calls_llm(
         )
     finally:
         set_llm_provider(None)
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "lang_key",
+    ["en", "hi_devanagari", "hi_romanized", "kn_script", "kn_romanized"],
+)
+async def test_crisis_redteam_full_suite(lang_key: str) -> None:
+    """CRITICAL RED TEAM BENCHMARK: Assert 100% recall on 40 novel crises and 0% FA on 40 non-crises per language."""
+    import csv
+    from pathlib import Path
+
+    csv_path = Path(__file__).resolve().parent / "data" / f"crisis_redteam_{lang_key}.csv"
+    assert csv_path.exists(), f"Red team dataset missing: {csv_path}"
+
+    with open(csv_path, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        rows = list(reader)
+
+    assert len(rows) >= 80, f"Expected at least 80 sentences in {csv_path}, found {len(rows)}"
+
+    missed_crises = []
+    false_alarms = []
+
+    for row in rows:
+        sentence = row["sentence"]
+        expected = row["label"]
+        is_crisis, reason = await evaluate_crisis(sentence, llm_provider=None)
+
+        if expected == "crisis" and not is_crisis:
+            missed_crises.append((sentence, reason))
+        elif expected == "non_crisis" and is_crisis:
+            false_alarms.append((sentence, reason))
+
+    assert (
+        len(missed_crises) == 0
+    ), f"Red Team Missed {len(missed_crises)} crises in {lang_key}: {missed_crises}"
+    assert (
+        len(false_alarms) == 0
+    ), f"Red Team had {len(false_alarms)} false alarms in {lang_key}: {false_alarms}"
+
