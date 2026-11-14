@@ -20,7 +20,11 @@ venv/
 # ML Models
 backend/ml/models/*.joblib
 backend/ml/models/*.pkl
+backend/ml/models/*.pt
+*.pt
 !backend/ml/models/metrics.json
+!backend/ml/models/comparison_table.md
+!backend/ml/models/comparison.png
 !backend/ml/models/.gitkeep
 
 # IDE

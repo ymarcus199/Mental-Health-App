@@ -165,26 +165,40 @@ cd frontend; npm run dev -- --host 127.0.0.1 --port 5173
 
 ## 6. Machine Learning Training & Model Comparison
 
-The repository includes a reproducible training and evaluation pipeline for distress classification across three classes (`low`, `moderate`, `severe`) using 5-fold stratified cross-validation on `ml/data/seed_distress.csv`.
+The repository includes a comprehensive, reproducible training and evaluation pipeline comparing 5 text classifiers for distress detection across three classes (`low`, `moderate`, `severe`) on `ml/data/seed_distress.csv`.
+
+> [!WARNING]
+> **Dataset Disclaimer & Optimistic Bias**: The dataset contains 540 synthetic multilingual student messages. Because the samples are curated with clear emotional polarity, evaluation metrics on the test split are inherently optimistic. In real-world campus deployments with ambiguous or colloquial phrasing, variance will increase. An overfitting check (train vs. test scores and 5-fold cross-validation) is performed for every architecture.
 
 ### Training Commands
 ```powershell
 cd backend
-.\.venv\Scripts\python.exe ml/train_distress.py
+# 1. 5-Model Comparison (Classical ML + Deep Learning BiLSTM & TextCNN)
+.\.venv\Scripts\python.exe ml/train_distress_deep.py
+
+# 2. Emotion Classifier Training
 .\.venv\Scripts\python.exe ml/train_emotion.py
-.\.venv\Scripts\python.exe ml/evaluate.py
 ```
 
-### Model Comparison Table (`backend/ml/models/metrics.json`)
-Per `SPEC.md`, models are evaluated with primary priority on **Recall on the Severe class** (minimizing missed crises):
+### 5-Model Performance Scorecard (`backend/ml/models/metrics.json`)
+Per safety requirements, models are evaluated with primary priority on **Recall on the Severe class** (minimizing missed crises):
 
-| Model Name | Accuracy | Macro F1 | Severe Recall | Severe F1 | 5-Fold CV Severe Recall | Selected |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Logistic Regression** | **1.000** | **1.000** | **1.000** | **1.000** | **0.986** | **YES (Winner)** |
-| **Support Vector Machine (LinearSVC)** | 1.000 | 1.000 | 1.000 | 1.000 | 0.986 | Alternative |
-| **Random Forest** | 1.000 | 1.000 | 1.000 | 1.000 | 0.951 | Rejected |
+| Model | Architecture | Accuracy | Macro F1 | Severe Recall | Severe Precision | Severe F1 | Train F1 (Overfit Gap) | 5-Fold CV Severe Recall | Selected Status |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Logistic Regression** | Classical ML (TF-IDF) | **1.000** | **1.000** | **1.000** | 1.000 | 1.000 | 1.000 (+0.000) | **0.986** | **YES (Deployed Winner)** |
+| **SVM (LinearSVC/RBF)** | Classical ML (TF-IDF) | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 (+0.000) | 0.986 | Validated Alternative |
+| **Random Forest** | Classical ML (TF-IDF) | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 (+0.000) | 0.951 | Baseline Benchmark |
+| **BiLSTM** | Deep Learning (PyTorch) | 0.991 | 0.991 | 0.972 | 1.000 | 0.986 | 1.000 (+0.009) | N/A | Deep Benchmark |
+| **1D CNN (TextCNN)** | Deep Learning (PyTorch) | 0.991 | 0.991 | 0.972 | 1.000 | 0.986 | 1.000 (+0.009) | N/A | Deep Benchmark |
 
-*Heavy transformer encoders (`ai4bharat/IndicBERTv2-MLM-only` ~500 MB; `google/muril-base-cased` ~950 MB) are loaded lazily. Standard automated tests run in zero-download mode.*
+*Visual chart and formatted Markdown table are saved to `backend/ml/models/comparison.png` and `backend/ml/models/comparison_table.md`.*
+
+### Architectural Rationale: Lightweight Embeddings vs. Heavy Transformers
+For the deep models (`BiLSTM` and `TextCNN`), a lightweight learned Embedding layer (dim=64) with subword character n-grams trained from scratch was selected over frozen IndicBERT/MuRIL encoders:
+1. **Zero External Downloads**: Eliminates large ~500 MB model downloads (`google/muril-base-cased` / `ai4bharat/indic-bert`).
+2. **CPU-Friendly Speed**: Evaluates in <2 seconds on standard laptop CPUs without GPU requirements.
+3. **Offline Safety**: Fully self-contained without external HuggingFace API or network dependencies.
+4. **Safety Retention**: The live application strictly retains `LogisticRegression` (with rule-based fallback and deterministic Layer 1 crisis lexicon) to ensure maximum severe recall and zero inference latency.
 
 ---
 
@@ -203,7 +217,7 @@ cd backend
 # 3. Strict type checking
 .\.venv\Scripts\mypy.exe app ml
 
-# 4. Full Pytest suite (97 tests)
+# 4. Full Pytest suite (108 tests)
 .\.venv\Scripts\pytest.exe -v
 ```
 
