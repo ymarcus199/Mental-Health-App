@@ -5,6 +5,8 @@ from __future__ import annotations
 import logging
 import os
 import re
+import threading
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +19,10 @@ _MODEL_PATH = (
 )
 _trained_emotion_model: Any | None = None
 _emotion_model_checked: bool = False
+_model_status: str = "rule-based"  # "loading" | "trained" | "rule-based"
+_model_name: str | None = None
+_model_timestamp: str | None = None
+_load_lock = threading.Lock()
 
 ALL_EMOTIONS = [
     "sad",
@@ -215,38 +221,113 @@ EMOTION_KEYWORDS: dict[str, set[str]] = {
 }
 
 
-def _load_emotion_model() -> Any | None:
-    """Lazy-load the multi-label emotion model if available."""
-    global _trained_emotion_model, _emotion_model_checked
+def load_emotion_model(background: bool = True) -> None:
+    """Load the trained emotion model in a background thread or synchronously."""
+    global _trained_emotion_model, _emotion_model_checked, _model_status, _model_name, _model_timestamp
+
     if os.environ.get("TESTING") == "1" and _trained_emotion_model is None:
-        return None
-    if not _emotion_model_checked:
+        _model_status = "rule-based"
         _emotion_model_checked = True
-        if _MODEL_PATH.exists():
+        return
+
+    def _worker() -> None:
+        global _trained_emotion_model, _emotion_model_checked, _model_status, _model_name, _model_timestamp
+        with _load_lock:
+            if not _MODEL_PATH.exists():
+                _trained_emotion_model = None
+                _model_status = "rule-based"
+                _model_name = None
+                _model_timestamp = None
+                _emotion_model_checked = True
+                logger.info(
+                    "Emotion model file not found at %s. Operating in rule-based mode.",
+                    _MODEL_PATH,
+                )
+                return
+
+            _model_status = "loading"
             try:
                 import joblib
 
-                _trained_emotion_model = joblib.load(_MODEL_PATH)
-                logger.info("Loaded trained emotion classifier from %s", _MODEL_PATH)
+                loaded = joblib.load(_MODEL_PATH)
+                _trained_emotion_model = loaded
+                _model_status = "trained"
+                _emotion_model_checked = True
+
+                # Extract model name
+                if hasattr(loaded, "model_name"):
+                    _model_name = getattr(loaded, "model_name")
+                elif hasattr(loaded, "named_steps") and "clf" in loaded.named_steps:
+                    _model_name = loaded.named_steps["clf"].__class__.__name__
+                else:
+                    _model_name = loaded.__class__.__name__
+
+                mtime = _MODEL_PATH.stat().st_mtime
+                _model_timestamp = datetime.fromtimestamp(mtime, timezone.utc).isoformat()
+                logger.info(
+                    "Successfully loaded trained emotion classifier (%s) from %s",
+                    _model_name,
+                    _MODEL_PATH,
+                )
             except Exception as exc:
-                logger.warning("Failed to load emotion model from %s: %s", _MODEL_PATH, exc)
                 _trained_emotion_model = None
+                _model_status = "rule-based"
+                _model_name = None
+                _model_timestamp = None
+                _emotion_model_checked = True
+                logger.warning(
+                    "Failed to load emotion model from %s: %s. Falling back to rule-based mode.",
+                    _MODEL_PATH,
+                    type(exc).__name__,
+                )
+
+    if background:
+        _model_status = "loading"
+        t = threading.Thread(target=_worker, name="emotion-model-loader", daemon=True)
+        t.start()
+    else:
+        _worker()
+
+
+def _load_emotion_model() -> Any | None:
+    """Ensure emotion model is loaded and return it if present."""
+    global _trained_emotion_model, _emotion_model_checked
+    if not _emotion_model_checked and os.environ.get("TESTING") != "1":
+        load_emotion_model(background=False)
     return _trained_emotion_model
 
 
 def set_emotion_model(model: Any | None) -> None:
     """Explicitly set or mock the emotion model (for testing)."""
-    global _trained_emotion_model, _emotion_model_checked
+    global _trained_emotion_model, _emotion_model_checked, _model_status, _model_name, _model_timestamp
     _trained_emotion_model = model
     _emotion_model_checked = True
+    if model is not None:
+        _model_status = "trained"
+        _model_name = getattr(model, "model_name", model.__class__.__name__)
+        _model_timestamp = None
+    else:
+        _model_status = "rule-based"
+        _model_name = None
+        _model_timestamp = None
+
+
+def get_emotion_status() -> dict[str, Any]:
+    """Return structured emotion classifier metadata for /health."""
+    _load_emotion_model()
+    return {
+        "mode": _model_status,
+        "model_name": _model_name,
+        "timestamp": _model_timestamp,
+    }
 
 
 def get_emotion_mode() -> str:
     """Return active emotion classification mode for /health."""
-    model = _load_emotion_model()
-    if model is not None:
-        return f"trained-model ({getattr(model, 'model_name', 'sklearn')})"
-    return "rule-based"
+    _load_emotion_model()
+    if _model_status == "trained" and _model_name:
+        return f"trained-model ({_model_name})"
+    return _model_status
 
 
 def classify_emotions_rule_based(text: str) -> dict[str, Any]:
@@ -314,6 +395,9 @@ def predict_emotions(text: str) -> dict[str, Any]:
                 "is_rule_based": False,
             }
         except Exception as exc:
-            logger.warning("Emotion model prediction failed: %s. Falling back.", exc)
+            logger.warning(
+                "Inference with trained emotion model failed (%s). Falling back to rule-based.",
+                type(exc).__name__,
+            )
 
     return classify_emotions_rule_based(text)

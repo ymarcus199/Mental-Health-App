@@ -162,7 +162,7 @@ This document outlines the complete 14-slide presentation deck for academic defe
 ### Slide 12: Independent QA & Test Verification
 - **Headline**: Comprehensive Automated Verification
 - **Test Results**:
-  - **Backend Pytest**: **113 / 113 Passed** (including 21 crisis tests and 704 red-team benchmark sentences).
+  - **Backend Pytest**: **117 / 117 Passed** (including 21 crisis tests, 704 red-team benchmark sentences, and 4 model safety/fallback tests).
   - **Frontend Vitest**: **31 / 31 Passed** across 11 test suites.
   - **E2E Playwright**: **100% Passed across 4 Viewports** (Mobile 360px, Tablet 768px, Desktop 1280px, Large Desktop 1920px).
   - **Static Linters**: `ruff` (Clean), `mypy` (Clean, 50 files), `eslint` (0 errors), `tsc` (0 errors).

@@ -18,8 +18,8 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 | :--- | :--- | :--- | :--- |
 | **Backend Linting & Formatting** | `ruff 0.6.0` | 71 files checked, 71 formatted | **PASS (0 errors)** |
 | **Backend Strict Type Checking** | `mypy 1.15.0` | 50 source files checked (`app`, `ml`) | **PASS (0 errors)** |
-| **Backend Automated Tests** | `pytest 9.2.0` | 113 test cases across all phases, deep models & Red Team | **PASS (113 passed in 199.06s, 0 failed, 0 skipped)** |
-| **5-Model ML Comparison** | Classical + PyTorch | LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN | **PASS (Comparison table, metrics.json & chart verified)** |
+| **Backend Automated Tests** | `pytest 9.2.0` | 117 test cases across all phases, deep models, model safety & Red Team | **PASS (117 passed in 116.73s, 0 failed, 0 skipped)** |
+| **5-Model ML Comparison & Live Deployment** | Classical + PyTorch | LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN | **PASS (Trained LogisticRegression & OneVsRestClassifier active live with background thread loading & rule-based fallback)** |
 | **Frontend Linting** | `eslint 8.57.1` | TypeScript & TSX modules (`max-warnings 0`) | **PASS (0 warnings)** |
 | **Frontend Strict Type Checking** | `tsc --noEmit` | Strict mode enabled | **PASS (0 errors)** |
 | **Frontend Component Tests** | `vitest 1.6.1` + RTL | 11 test files, 31 unit & component tests | **PASS (31 passed cleanly, 0 Act warnings)** |
@@ -48,7 +48,7 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ### Item 2: All pytest, vitest, and playwright tests pass; lint/type checks clean; frontend builds
 * **Status**: **VERIFIED**
 * **Evidence**:
-  - `backend`: `ruff check .` reported `All checks passed!`, `mypy app ml` reported `Success: no issues found in 50 source files`, `pytest` passed 113/113 tests in 57.50s (0 failed, 0 skipped) across all functional domains and deep models.
+  - `backend`: `ruff check .` reported `All checks passed!`, `mypy app ml` reported `Success: no issues found in 50 source files`, `pytest` passed 117/117 tests in 116.73s (0 failed, 0 skipped) across all functional domains, deep models, and model safety & fallback suites.
   - `frontend`: `npm run lint` exited code 0, `npm run typecheck` exited code 0, `vitest run` passed 31/31 tests across 11 test files cleanly without unhandled errors or React `act` warnings, `npm run build` succeeded with chunk code-splitting (main JS: 133.20 kB).
   - Playwright E2E suite (`frontend/test_all_viewports.cjs`) executed full user journeys across 360x640, 768x1024, 1280x800, and 1920x1080 with 100% pass rate.
 
@@ -198,9 +198,9 @@ All 16 acceptance criteria stipulated in `SPEC.md` have been demonstrated and ve
 ## 4. Verification Sign-off
 
 * **Independent QA Engineer**: Antigravity Autonomous QA Suite  
-* **Test Suite Status**: 113/113 Backend Pytest Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
+* **Test Suite Status**: 117/117 Backend Pytest Passed | 31/31 Frontend Vitest Passed | 4/4 Playwright Viewports Passed  
 * **Crisis Safety Guarantee**: 704 Red Team Sentences Evaluated (100% Crisis Recall, 0% False Alarms across 5 Language Representations)
-* **Machine Learning Coverage**: 5 Classifiers Benchmarked (LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN) with metrics, comparison table, and visual chart generated.
+* **Machine Learning Coverage**: 5 Classifiers Benchmarked (LogisticRegression, SVM, RandomForest, BiLSTM, TextCNN); Live Server actively running trained LogisticRegression and OneVsRestClassifier models loaded in background thread with instant rule-based fallback.
 * **Localization & Font Verification**: 629 translation strings exported to CSV with parity tooling; zero tofu glyphs confirmed with bundled Noto Sans fonts.
 * **Zero Critical Deficiencies Remaining**: All Phase 6 verification requirements, post-audit remediations, ML model comparisons, and presentation assets are complete.
 

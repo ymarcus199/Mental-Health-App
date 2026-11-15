@@ -11,15 +11,16 @@
 
 The **Final Readiness Pass** for Mann Saathi has been completed successfully across all six sections:
 
-1. **Independent Full Verification**:
+1. **Independent Full Verification & Live ML Activation**:
    - Backend `ruff`: 0 errors (71 files checked).
    - Backend `mypy`: 0 errors across 50 source files.
-   - Backend `pytest`: **113 / 113 Passed** (0 failed, 0 skipped) in 199.06s.
+   - Backend `pytest`: **117 / 117 Passed** (0 failed, 0 skipped) in 116.73s across functional domains, 5-model deep ML comparison, and model safety & fallback verification (`tests/test_model_safety.py`).
    - Frontend `eslint`: 0 errors, 0 warnings.
    - Frontend `tsc --noEmit`: 0 errors.
    - Frontend `vitest`: **31 / 31 Passed** across 11 test suites.
    - Frontend `vite build`: Clean production build (main chunk: 133.20 kB).
    - Playwright E2E: **100% Passed across 4 viewports** (360px mobile, 768px tablet, 1280px desktop, 1920px desktop).
+   - Live ML Classifier Activation: Live server running trained models loaded in background threads (`distress_mode: "trained-model (LogisticRegression)"`, `emotion_mode: "trained-model (OneVsRestClassifier)"`), with instant zero-downtime rule-based fallback.
    - Encryption at rest: Direct SQLite scan verified all journal content, mood notes, and chat messages are encrypted with Fernet (`gAAAAA...`). Zero plaintext on disk.
    - Zero-Retention Deletion: `DELETE /api/me/data` and `DELETE /api/me` verified to leave **0 rows** in the database.
    - Helplines: Verified strictly limited to authorized 6 numbers (Tele-MANAS, KIRAN, iCall, Vandrevala, NIMHANS, 112).
@@ -76,7 +77,7 @@ python scripts\seed_demo_data.py --reset
 *Credentials: `demo.student@mannsaathi.org` / `DemoStudent2026!`.*
 
 ### D. Run All Test Suites
-**Backend (113 Pytest Tests + Red Team Suite)**:
+**Backend (117 Pytest Tests + Red Team Suite + Model Safety Suite)**:
 ```powershell
 cd "D:\MINI PROJECT 11\backend"
 .\.venv\Scripts\pytest.exe -v
@@ -94,10 +95,23 @@ cd "D:\MINI PROJECT 11\frontend"
 node test_all_viewports.cjs
 ```
 
-### E. Make a Clean Project Backup (.zip)
+### E. Retrain ML Models (Fast, Offline, CPU-Only)
+```powershell
+cd "D:\MINI PROJECT 11\backend"
+.\.venv\Scripts\python.exe ml/train_distress.py
+.\.venv\Scripts\python.exe ml/train_emotion.py
+```
+
+### F. Verify Live Model Mode via Health Check
+```powershell
+Invoke-RestMethod http://127.0.0.1:8000/api/health | Select-Object -ExpandProperty ml
+```
+
+### G. Make a Clean Project Backup (.zip)
 ```powershell
 .\scripts\make_backup.ps1
 ```
+*(To include model weights `*.joblib` and `*.pt` in the backup archive, pass `-IncludeModels`).*
 
 ---
 

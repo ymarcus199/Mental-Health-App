@@ -211,7 +211,7 @@ We integrate two gold-standard screening instruments:
 #### Q22. What automated testing suites protect the application from regressions?
 **Answer**:
 The project maintains a multi-tier test pyramid:
-- **Backend (Pytest)**: 113 comprehensive tests covering authentication, Fernet encryption at rest, zero-retention deletion, Overpass parser, rate limiting, and the 704-sentence Red Team crisis benchmark suite.
+- **Backend (Pytest)**: 117 comprehensive tests covering authentication, Fernet encryption at rest, zero-retention deletion, Overpass parser, rate limiting, model safety & fallback, and the 704-sentence Red Team crisis benchmark suite.
 - **Frontend (Vitest + RTL)**: 31 component tests validating screen rendering, accessibility labels, language switching, and form submissions.
 - **Static Analysis**: `ruff` (clean backend linting), `mypy` (strict backend typing), `eslint` (frontend linting), and `tsc --noEmit` (strict TypeScript validation).
 - **End-to-End (Playwright)**: Full multi-viewport browser testing across Mobile (360px), Tablet (768px), Desktop (1280px), and Large Desktop (1920px).
@@ -245,4 +245,20 @@ For an academic prototype and single-instance deployment, SQLite with WAL mode (
 #### Q27. What is the single most important design principle of Mann Saathi?
 **Answer**:
 **Safety and agency over artificial intelligence hype.** Where human lives are concerned, deterministic safety rules, verified national helplines, transparent clinical boundaries, and uncompromising cryptographic privacy must always supersede unconstrained generative models.
+
+#### Q28. How are machine learning models loaded and verified in production without risking server downtime?
+**Answer**:
+1. **Asynchronous Daemon Thread Loading**: During FastAPI `lifespan` startup, `load_distress_model(background=True)` and `load_emotion_model(background=True)` spawn background threads that deserialize `distress_model.joblib` and `emotion_model.joblib`. This ensures Uvicorn binds to port 8000 immediately without request starvation.
+2. **Deterministic Fallback Safety Net**: If model files are absent from disk, corrupted, or throw a runtime inference error, the inference handlers automatically log the error type (with zero message text logged to prevent leaks) and fall back instantly to the rule-based keyword/stem matcher.
+3. **Operational Mode Verification**: The `/health` endpoint exposes live status metadata per classifier:
+   ```json
+   {
+     "ml": {
+       "distress": {"mode": "trained", "model_name": "LogisticRegression", "timestamp": "2026-11-15T04:34:17Z"},
+       "emotion": {"mode": "trained", "model_name": "OneVsRestClassifier", "timestamp": "2026-11-15T04:34:30Z"}
+     }
+   }
+   ```
+4. **Complete Separation from Crisis Detection**: Even in the catastrophic scenario where both ML and fallback systems fail, Layer 1 crisis lexicon execution is completely decoupled from ML models and LLM APIs, ensuring emergency safety triage is 100% deterministic and uninterrupted.
+
 

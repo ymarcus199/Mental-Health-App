@@ -134,6 +134,20 @@ To prevent the repetitive, robotic responses typical of basic chatbots, Mann Saa
   - Queries OpenStreetMap Overpass with 8-second timeouts.
   - Automatically fails over from primary mirror (`overpass-api.de`) to secondary mirror (`overpass.private.coffee`). If both fail, returns a graceful 503 response while emergency helplines remain functional.
 
+### 3.5 Machine Learning Classifiers & Background Lifecycle (`app/services/distress.py`, `app/services/emotion.py`)
+- **Dual Classifier Architecture**:
+  - **Distress Classifier**: 3-class model (`low`, `moderate`, `severe`). The trained winning pipeline (`LogisticRegression` on subword character n-gram TF-IDF) is loaded from `ml/models/distress_model.joblib`.
+  - **Emotion Classifier**: Multi-label model (`sad`, `anxious`, `angry`, `lonely`, `overwhelmed`, `neutral`). The trained pipeline (`OneVsRestClassifier(LogisticRegression)` on TF-IDF) is loaded from `ml/models/emotion_model.joblib`.
+- **Asynchronous Background Thread Loading**:
+  - FastAPI `lifespan` triggers `load_distress_model(background=True)` and `load_emotion_model(background=True)` at server startup.
+  - Worker threads load the model artifacts without stalling HTTP request handling.
+- **State Machine & Mode Introspection**:
+  - Each service maintains internal thread-safe state: `_model_status` (`"loading"` -> `"trained"` or `"rule-based"`), `_model_name`, and file `_model_timestamp`.
+  - `GET /health` and `GET /api/health` expose detailed metadata per classifier for live system health auditing.
+- **Zero-Downtime Rule-Based Fallback**:
+  - If a model file is missing, corrupted, or raises a runtime inference error, the pipeline immediately catches the error and executes deterministic keyword/stem classification.
+  - Tested and verified in `backend/tests/test_model_safety.py` across missing model states and exploding mock classifiers.
+
 ---
 
 ## 4. Cryptographic Security & Privacy Architecture

@@ -7,11 +7,14 @@
     trained model weights, and sensitive credentials (.env).
 .PARAMETER IncludeSecrets
     If set, includes the local .env file. PRINTS A PROMINENT SECURITY WARNING!
+.PARAMETER IncludeModels
+    If set, includes the pre-trained ML model weight artifacts (*.joblib, *.pt).
 .PARAMETER OutputDir
     Directory where the backup zip will be saved. Default is the project root.
 #>
 param(
     [switch]$IncludeSecrets,
+    [switch]$IncludeModels,
     [string]$OutputDir = ""
 )
 
@@ -52,16 +55,19 @@ $ExcludeDirs = @(
     "\.pytest_cache",
     "\.mypy_cache",
     "\.ruff_cache",
-    "frontend\\dist",
-    "backend\\ml\\models\\.*\.pt$"
+    "frontend\\dist"
 )
 
 $ExcludeFiles = @(
     "\.db$",
     "\.sqlite$",
-    "\.sqlite3$",
-    "\.pt$"
+    "\.sqlite3$"
 )
+
+if (-not $IncludeModels) {
+    $ExcludeFiles += "\.pt$"
+    $ExcludeFiles += "\.joblib$"
+}
 
 if (-not $IncludeSecrets) {
     $ExcludeFiles += "^\.env$"
@@ -141,5 +147,11 @@ if ($IncludeSecrets) {
     Write-Host "REMINDER: Live credentials (.env) are included in this archive." -ForegroundColor Red
 } else {
     Write-Host "Verified: .env, .venv, node_modules, and *.db were safely excluded." -ForegroundColor Cyan
+}
+
+if ($IncludeModels) {
+    Write-Host "Included: Trained ML model weight artifacts (*.joblib, *.pt)." -ForegroundColor Yellow
+} else {
+    Write-Host "Excluded: Model weights (*.joblib, *.pt) omitted. Retrain on fresh install via 'python ml/train_distress.py' and 'python ml/train_emotion.py'." -ForegroundColor Cyan
 }
 

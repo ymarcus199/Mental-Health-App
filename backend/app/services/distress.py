@@ -5,6 +5,8 @@ from __future__ import annotations
 import logging
 import os
 import re
+import threading
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +19,10 @@ _MODEL_PATH = (
 )
 _trained_model: Any | None = None
 _model_checked: bool = False
+_model_status: str = "rule-based"  # "loading" | "trained" | "rule-based"
+_model_name: str | None = None
+_model_timestamp: str | None = None
+_load_lock = threading.Lock()
 
 # Lexicons for rule-based distress classification
 SEVERE_INDICATORS = {
@@ -170,38 +176,113 @@ LOW_INDICATORS = {
 }
 
 
-def _load_model() -> Any | None:
-    """Lazy-load the trained distress model if available on disk."""
-    global _trained_model, _model_checked
+def load_distress_model(background: bool = True) -> None:
+    """Load the trained distress model in a background thread or synchronously."""
+    global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
+
     if os.environ.get("TESTING") == "1" and _trained_model is None:
-        return None
-    if not _model_checked:
+        _model_status = "rule-based"
         _model_checked = True
-        if _MODEL_PATH.exists():
+        return
+
+    def _worker() -> None:
+        global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
+        with _load_lock:
+            if not _MODEL_PATH.exists():
+                _trained_model = None
+                _model_status = "rule-based"
+                _model_name = None
+                _model_timestamp = None
+                _model_checked = True
+                logger.info(
+                    "Distress model file not found at %s. Operating in rule-based mode.",
+                    _MODEL_PATH,
+                )
+                return
+
+            _model_status = "loading"
             try:
                 import joblib
 
-                _trained_model = joblib.load(_MODEL_PATH)
-                logger.info("Loaded trained distress classifier from %s", _MODEL_PATH)
+                loaded = joblib.load(_MODEL_PATH)
+                _trained_model = loaded
+                _model_status = "trained"
+                _model_checked = True
+
+                # Extract model name
+                if hasattr(loaded, "model_name"):
+                    _model_name = getattr(loaded, "model_name")
+                elif hasattr(loaded, "named_steps") and "clf" in loaded.named_steps:
+                    _model_name = loaded.named_steps["clf"].__class__.__name__
+                else:
+                    _model_name = loaded.__class__.__name__
+
+                mtime = _MODEL_PATH.stat().st_mtime
+                _model_timestamp = datetime.fromtimestamp(mtime, timezone.utc).isoformat()
+                logger.info(
+                    "Successfully loaded trained distress classifier (%s) from %s",
+                    _model_name,
+                    _MODEL_PATH,
+                )
             except Exception as exc:
-                logger.warning("Failed to load distress model from %s: %s", _MODEL_PATH, exc)
                 _trained_model = None
+                _model_status = "rule-based"
+                _model_name = None
+                _model_timestamp = None
+                _model_checked = True
+                logger.warning(
+                    "Failed to load distress model from %s: %s. Falling back to rule-based mode.",
+                    _MODEL_PATH,
+                    type(exc).__name__,
+                )
+
+    if background:
+        _model_status = "loading"
+        t = threading.Thread(target=_worker, name="distress-model-loader", daemon=True)
+        t.start()
+    else:
+        _worker()
+
+
+def _load_model() -> Any | None:
+    """Ensure distress model is loaded and return it if present."""
+    global _trained_model, _model_checked
+    if not _model_checked and os.environ.get("TESTING") != "1":
+        load_distress_model(background=False)
     return _trained_model
 
 
 def set_distress_model(model: Any | None) -> None:
     """Explicitly set or mock the distress model (for testing)."""
-    global _trained_model, _model_checked
+    global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
     _trained_model = model
     _model_checked = True
+    if model is not None:
+        _model_status = "trained"
+        _model_name = getattr(model, "model_name", model.__class__.__name__)
+        _model_timestamp = None
+    else:
+        _model_status = "rule-based"
+        _model_name = None
+        _model_timestamp = None
+
+
+def get_distress_status() -> dict[str, Any]:
+    """Return structured distress classifier metadata for /health."""
+    _load_model()
+    return {
+        "mode": _model_status,
+        "model_name": _model_name,
+        "timestamp": _model_timestamp,
+    }
 
 
 def get_distress_mode() -> str:
     """Return active distress classification mode for /health."""
-    model = _load_model()
-    if model is not None:
-        return f"trained-model ({getattr(model, 'model_name', 'sklearn')})"
-    return "rule-based"
+    _load_model()
+    if _model_status == "trained" and _model_name:
+        return f"trained-model ({_model_name})"
+    return _model_status
 
 
 def classify_distress_rule_based(text: str) -> dict[str, Any]:
@@ -294,6 +375,9 @@ def predict_distress(text: str) -> dict[str, Any]:
                 "is_rule_based": False,
             }
         except Exception as exc:
-            logger.warning("Inference with trained distress model failed: %s. Falling back.", exc)
+            logger.warning(
+                "Inference with trained distress model failed (%s). Falling back to rule-based.",
+                type(exc).__name__,
+            )
 
     return classify_distress_rule_based(text)

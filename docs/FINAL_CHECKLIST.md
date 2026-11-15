@@ -100,3 +100,4 @@ Automated software tests verify 100% of the mathematical algorithms, cryptograph
   - Walk through Chapter 8 of `docs/PROJECT_REPORT.md` (5-model ML benchmark) and explain why the lightweight TF-IDF Logistic Regression pipeline was chosen over heavy transformers.
   - Present `docs/CRISIS_REVIEW_SHEET.csv` demonstrating 100% crisis recall across 704 red-team sentences.
   - Obtain physical signatures on the Bonafide Certificate prior to final spiral or hardcover binding.
+

@@ -163,7 +163,15 @@ To create a clean `.zip` archive excluding `.venv`, `node_modules`, `*.db`, and 
 ```powershell
 .\scripts\make_backup.ps1
 ```
-*(To include `.env` for private deployment, pass the `-IncludeSecrets` switch).*
+*(To include `.env` for private deployment, pass `-IncludeSecrets`. To include pre-trained ML model weight artifacts `*.joblib` and `*.pt`, pass `-IncludeModels`).*
+
+> [!NOTE]
+> **Fresh Machine Setup & Retraining**: If restoring from a backup archive created without `-IncludeModels`, model files can be regenerated on any machine in under 3 seconds using the bundled training scripts:
+> ```powershell
+> cd backend
+> .\.venv\Scripts\python.exe ml/train_distress.py
+> .\.venv\Scripts\python.exe ml/train_emotion.py
+> ```
 
 #### Option B: Separate PowerShell Terminals
 **Terminal 1 (Backend - Port 8000)**:
@@ -196,12 +204,46 @@ The repository includes a comprehensive, reproducible training and evaluation pi
 ### Training Commands
 ```powershell
 cd backend
-# 1. 5-Model Comparison (Classical ML + Deep Learning BiLSTM & TextCNN)
-.\.venv\Scripts\python.exe ml/train_distress_deep.py
+# 1. Classical Distress Model Training & Selection (LogisticRegression, SVM, RandomForest)
+.\.venv\Scripts\python.exe ml/train_distress.py
 
-# 2. Emotion Classifier Training
+# 2. Emotion Classifier Training (OneVsRest Multi-label on TF-IDF)
 .\.venv\Scripts\python.exe ml/train_emotion.py
+
+# 3. 5-Model Benchmark (Classical ML + Deep Learning BiLSTM & TextCNN)
+.\.venv\Scripts\python.exe ml/train_distress_deep.py
 ```
+
+### Background Model Loading & Zero-Downtime Fallback Architecture
+The live FastAPI server loads machine learning models safely and asynchronously:
+1. **Asynchronous Background Loading**: Upon server startup (`lifespan` in `backend/app/main.py`), daemon threads asynchronously load `distress_model.joblib` and `emotion_model.joblib` without blocking incoming HTTP requests.
+2. **Instant Rule-Based Fallback**: If a model artifact has not yet finished loading, is missing from disk, or throws an unhandled exception during inference, the pipeline immediately falls back to the deterministic keyword/stem rule-based classifier with zero user-visible downtime and zero latency penalty.
+3. **Deterministic Safety Shield**: Acute suicidal ideation and crisis expressions are captured by the Layer 1 lexicon shield **before** calling either ML model or the LLM. The crisis path never relies on ML inference.
+4. **Verifying Live Classifier Mode**:
+   Call `GET /health` or `GET /api/health` to inspect the live status of each classifier:
+   ```json
+   {
+     "status": "healthy",
+     "database": "ok",
+     "encryption": "active",
+     "ml": {
+       "distress": {
+         "mode": "trained",
+         "model_name": "LogisticRegression",
+         "timestamp": "2026-11-15T04:34:17.631725+00:00"
+       },
+       "emotion": {
+         "mode": "trained",
+         "model_name": "OneVsRestClassifier",
+         "timestamp": "2026-11-15T04:34:30.431948+00:00"
+       },
+       "distress_mode": "trained-model (LogisticRegression)",
+       "emotion_mode": "trained-model (OneVsRestClassifier)",
+       "active_encoder": "google/muril-base-cased (fallback target)"
+     }
+   }
+   ```
+   If model files are omitted or unreadable, `mode` gracefully reports `"rule-based"`.
 
 ### 5-Model Performance Scorecard (`backend/ml/models/metrics.json`)
 Per safety requirements, models are evaluated with primary priority on **Recall on the Severe class** (minimizing missed crises):
@@ -240,7 +282,7 @@ cd backend
 # 3. Strict type checking
 .\.venv\Scripts\mypy.exe app ml
 
-# 4. Full Pytest suite (113 tests including 704-sentence Crisis Red Team benchmark)
+# 4. Full Pytest suite (117 tests including 4 model safety & fallback tests, and 704-sentence Crisis Red Team benchmark)
 .\.venv\Scripts\pytest.exe -v
 ```
 
@@ -306,7 +348,7 @@ node test_all_viewports.cjs
 - [x] **Phase 3: Multilingual Content**: PHQ-9 & GAD-7 scoring bands, 16 student self-care guides, exact 6 helplines. (Completed & Verified)
 - [x] **Phase 4: Hospital Finder**: Zero-trace OpenStreetMap Overpass query with mirror failover and Nominatim geocoding. (Completed & Verified)
 - [x] **Phase 5: Frontend & Responsive Redesign**: React 18, Vite, Tailwind CSS, desktop sidebar (1024px+), tablet (768px), mobile (<768px), PWA. (Completed & Verified)
-- [x] **Phase 6: QA, Verification & Documentation**: 113 Pytest, 31 Vitest, Playwright 4-viewport E2E, `QA_REPORT.md`, `ARCHITECTURE.md`. (Completed & Verified)
+- [x] **Phase 6: QA, Verification & Documentation**: 117 Pytest, 31 Vitest, Playwright 4-viewport E2E, `QA_REPORT.md`, `ARCHITECTURE.md`. (Completed & Verified)
 
 ---
 

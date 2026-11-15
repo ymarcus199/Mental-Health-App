@@ -62,6 +62,13 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
     # 2. Ensure database tables exist (development/first run)
     await create_tables()
 
+    # 3. Load trained ML classifiers in a background thread at server start
+    from app.services.distress import load_distress_model
+    from app.services.emotion import load_emotion_model
+
+    load_distress_model(background=True)
+    load_emotion_model(background=True)
+
     yield
 
     # Shutdown logic (if any)
