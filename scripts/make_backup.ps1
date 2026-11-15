@@ -22,8 +22,19 @@ param(
 $ErrorActionPreference = "Stop"
 
 $ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+
+# Default output directory:
+# If secrets are included, store OUTSIDE the repository by default for security.
 if ([string]::IsNullOrWhiteSpace($OutputDir)) {
-    $OutputDir = $ProjectRoot
+    if ($IncludeSecrets) {
+        $OutputDir = Join-Path (Split-Path $ProjectRoot -Parent) "MANN_SAATHI_PRIVATE_BACKUP"
+    } else {
+        $OutputDir = $ProjectRoot
+    }
+}
+
+if (-not (Test-Path $OutputDir)) {
+    New-Item -ItemType Directory -Path $OutputDir -Force | Out-Null
 }
 
 $Timestamp = (Get-Date).ToString("yyyyMMdd_HHmmss")
@@ -44,9 +55,11 @@ Write-Host "Target: $BackupPath"
 if ($IncludeSecrets) {
     Write-Host ""
     Write-Host "****************************************************************" -ForegroundColor Red
-    Write-Host "WARNING: -IncludeSecrets WAS SPECIFIED!" -ForegroundColor Red
-    Write-Host "THE RESULTING ARCHIVE WILL CONTAIN LIVE CREDENTIALS (.env)!" -ForegroundColor Red
-    Write-Host "DO NOT SHARE, UPLOAD, OR COMMIT THIS ARCHIVE TO PUBLIC CHANNELS!" -ForegroundColor Red
+    Write-Host "CRITICAL SECURITY WARNING: -IncludeSecrets WAS SPECIFIED!" -ForegroundColor Red
+    Write-Host "THE RESULTING ARCHIVE CONTAINS LIVE CREDENTIALS (.env)!" -ForegroundColor Red
+    Write-Host "IT IS BEING SAVED OUTSIDE THE PROJECT AT:" -ForegroundColor Red
+    Write-Host "  $BackupPath" -ForegroundColor Yellow
+    Write-Host "THIS ARCHIVE CONTAINS SECRETS AND MUST NEVER BE SHARED OR UPLOADED!" -ForegroundColor Red
     Write-Host "****************************************************************" -ForegroundColor Red
     Write-Host ""
 }
@@ -63,6 +76,13 @@ $ExcludeDirs = @(
     "frontend\\dist",
     "scratch"
 )
+
+# Exclude backup output folder if it resides inside ProjectRoot
+$ResolvedOutputDir = (Resolve-Path $OutputDir).Path
+if ($ResolvedOutputDir.StartsWith($ProjectRoot, [System.StringComparison]::OrdinalIgnoreCase) -and $ResolvedOutputDir.Length -gt $ProjectRoot.Length) {
+    $RelOutputDir = $ResolvedOutputDir.Substring($ProjectRoot.Length).TrimStart("\", "/")
+    $ExcludeDirs += [regex]::Escape($RelOutputDir)
+}
 
 $ExcludeFiles = @(
     "\.db$",
@@ -151,7 +171,9 @@ Write-Host "Archive: $BackupPath ($ArchiveSizeMB MB)" -ForegroundColor Green
 Write-Host "====================================================" -ForegroundColor Green
 
 if ($IncludeSecrets) {
-    Write-Host "REMINDER: Live credentials (.env) are included in this archive." -ForegroundColor Red
+    Write-Host "CRITICAL SECURITY WARNING: Live credentials (.env) are included in this archive!" -ForegroundColor Red
+    Write-Host "Location: $BackupPath" -ForegroundColor Yellow
+    Write-Host "THIS ARCHIVE CONTAINS SECRETS AND MUST NEVER BE SHARED, COMMITTED, OR UPLOADED!" -ForegroundColor Red
 } else {
     Write-Host "Verified: .env, .venv, node_modules, and *.db were safely excluded." -ForegroundColor Cyan
 }

@@ -1,6 +1,6 @@
 # Mann Saathi (मन साथी / ಮನ್ ಸಾಥಿ) — Final Handoff & Project Status
 
-**Status**: 100% COMPLETE, VERIFIED & PRESENTATION-READY (`v1.1-trained`)  
+**Status**: 100% COMPLETE, VERIFIED & PRESENTATION-READY (`v1.2-final`)  
 **Date**: November 15, 2026  
 **Auditor**: Independent QA Reviewer (Antigravity QA Suite)  
 **Workspace**: `D:\MINI PROJECT 11`
@@ -9,7 +9,7 @@
 
 ## 1. Project Readiness Summary
 
-The **Final Readiness Pass and Closing Drill** for Mann Saathi have been completed successfully across all engineering, verification, and human audit domains:
+The **Final Readiness Pass and Backup Hygiene Audit** for Mann Saathi have been completed successfully across all engineering, verification, and human audit domains:
 
 1. **Independent Verification & Live ML Mode**:
    - Backend `ruff`: 0 errors (71 files checked).
@@ -31,15 +31,17 @@ The **Final Readiness Pass and Closing Drill** for Mann Saathi have been complet
    - Evaluated against real endpoint `POST /api/chat/message` with an exploding mock LLM; 100% bypassed LLM.
    - Automated tests integrated into `backend/tests/test_crisis.py::test_crisis_redteam_full_suite`.
    - Exported `docs/CRISIS_REVIEW_SHEET.csv` (704 rows) with clinical disclaimer header.
-3. **Backup Archives**:
+3. **Backup Archives & Storage Hygiene**:
    - **Public Backup (Clean / No Secrets / No Model Weights)**:
      - Path: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip`
-     - Size: **20.61 MB** (310 files)
-     - Contents: Pure source code, documents, scripts, and static assets. Completely excludes `.env`, `.venv`, `node_modules`, `*.db`, and binary model weights (`*.joblib`, `*.pt`).
+     - Size: **20.62 MB** (314 files)
+     - Contents: Pure source code, unit/integration tests, human evaluation sheets, documentation, demo walkthrough video, and UI assets. Completely excludes `.env`, `.venv`, `node_modules`, `*.db`, and binary model weights (`*.joblib`, `*.pt`). Verified: contains 0 `.zip` files inside. Safe for public distribution and submission.
    - **Private Backup (Complete with Models & Config)**:
-     - Path: `D:\MINI PROJECT 11\mann_saathi_PRIVATE_with_models_and_secrets.zip`
+     - Path: `D:\MANN_SAATHI_PRIVATE_BACKUP\mann_saathi_PRIVATE_with_models_and_secrets.zip`
+     - Storage Location: Kept strictly **outside** the project repository at `D:\MANN_SAATHI_PRIVATE_BACKUP\` (SHA-256 verified match: `08003F70D875A5F862CD9FB1F3FB4719FCE1EC164DFE60E7A2B6496A97234D95`).
      - Size: **21.71 MB** (315 files)
-     - Contents: Full source tree + `backend/.env` + all 4 trained model weights (`distress_model.joblib`, `emotion_model.joblib`, `bilstm_distress.pt`, `textcnn_distress.pt`).
+     - Contents: Full source tree + `backend/.env` live credentials + all 4 trained model weights (`distress_model.joblib`, `emotion_model.joblib`, `bilstm_distress.pt`, `textcnn_distress.pt`).
+     - Security Rule: Contains secrets and must never be committed, shared, or uploaded.
 4. **Fresh-Machine Setup & Retraining Drill**:
    - Successfully executed in isolated temporary directory `D:\TEMP_FRESH_DRILL`.
    - Unpacked `mann_saathi_PUBLIC_clean.zip` (310 files).
@@ -122,15 +124,20 @@ cd "D:\MINI PROJECT 11\backend"
 Invoke-RestMethod http://127.0.0.1:8000/api/health | Select-Object -ExpandProperty ml
 ```
 
-### G. Backup Archives & Presentation Documents
-- **Public Backup (Clean / No Secrets)**: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip` (20.61 MB)
-- **Private Backup (Complete with Models & Config)**: `D:\MINI PROJECT 11\mann_saathi_PRIVATE_with_models_and_secrets.zip` (21.71 MB)
-- Generate a new backup:
+### G. Backup Archives & Storage Hygiene
+- **Public Backup (Clean / Code & Docs Only)**:
+  - **Path**: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip` (20.62 MB, 314 files)
+  - **Contents**: Full source code, documentation, test suites, evaluation forms, walkthrough video. Completely excludes `.env`, `.venv`, `node_modules`, `*.db`, model weights, and `.zip` files.
+- **Private Backup (Complete with Models & Credentials)**:
+  - **Path**: `D:\MANN_SAATHI_PRIVATE_BACKUP\mann_saathi_PRIVATE_with_models_and_secrets.zip` (21.71 MB, 315 files)
+  - **Location**: Kept strictly **outside** the project root at `D:\MANN_SAATHI_PRIVATE_BACKUP\`.
+  - **Contents**: Complete source tree + `backend/.env` live credentials + 4 pre-trained model weights (`distress_model.joblib`, `emotion_model.joblib`, `bilstm_distress.pt`, `textcnn_distress.pt`).
+- **Generate a new backup**:
   ```powershell
-  # Public clean backup (source only)
+  # Public clean backup (saves inside project as clean zip)
   .\scripts\make_backup.ps1 -CustomName "mann_saathi_PUBLIC_clean.zip"
 
-  # Private full backup (with models and .env)
+  # Private full backup (automatically writes OUTSIDE repository to D:\MANN_SAATHI_PRIVATE_BACKUP)
   .\scripts\make_backup.ps1 -IncludeModels -IncludeSecrets -CustomName "mann_saathi_PRIVATE_with_models_and_secrets.zip"
   ```
 

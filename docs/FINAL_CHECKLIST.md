@@ -78,7 +78,7 @@ If a server was started on a fresh clone where model weights were not yet traine
   .\.venv\Scripts\python.exe ml/train_emotion.py    # ~9.2 seconds (trains OneVsRest emotion classifier)
   ```
 - **Option B (Instant Restore from Private Backup — Takes ~2 Seconds)**:
-  Extract `distress_model.joblib` and `emotion_model.joblib` from `mann_saathi_PRIVATE_with_models_and_secrets.zip` directly into `backend/ml/models/`.
+  Extract `distress_model.joblib` and `emotion_model.joblib` from `D:\MANN_SAATHI_PRIVATE_BACKUP\mann_saathi_PRIVATE_with_models_and_secrets.zip` directly into `backend/ml/models/`.
 - **Restart Application**:
   ```powershell
   powershell -ExecutionPolicy Bypass -File scripts\stop_app.ps1
@@ -86,12 +86,30 @@ If a server was started on a fresh clone where model weights were not yet traine
   ```
   Re-verify `http://127.0.0.1:8000/api/health` to confirm mode is now `trained`.
 
-### 3. What to Do If Internet or Gemini API Fails
+### 3. Project Backup Hygiene & Storage Locations
+- **Public Backup (Clean / Code & Docs Only)**:
+  - **Path**: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip` (20.62 MB, 314 files)
+  - **Contents**: Full application source code, unit and integration tests, evaluation sheets, documentation, demo walkthrough video, and UI assets. Safely excludes `.env`, `.venv`, `node_modules`, `*.db`, and binary model weights (`*.joblib`, `*.pt`). Safe for sharing, evaluation, or grading.
+- **Private Backup (Complete with Models & Credentials)**:
+  - **Path**: `D:\MANN_SAATHI_PRIVATE_BACKUP\mann_saathi_PRIVATE_with_models_and_secrets.zip` (21.71 MB, 315 files)
+  - **Location**: Stored strictly **outside** the project folder at `D:\MANN_SAATHI_PRIVATE_BACKUP\`.
+  - **Contents**: Complete source tree + live `backend/.env` credentials + all 4 pre-trained model weights (`distress_model.joblib`, `emotion_model.joblib`, `bilstm_distress.pt`, `textcnn_distress.pt`).
+  - **Security Rule**: Contains live credentials and must never be shared, uploaded, or committed to public channels.
+- **Generating Backups**:
+  ```powershell
+  # Public clean backup (saves inside project as clean zip)
+  .\scripts\make_backup.ps1 -CustomName "mann_saathi_PUBLIC_clean.zip"
+
+  # Private full backup (automatically writes OUTSIDE repository to D:\MANN_SAATHI_PRIVATE_BACKUP)
+  .\scripts\make_backup.ps1 -IncludeModels -IncludeSecrets -CustomName "mann_saathi_PRIVATE_with_models_and_secrets.zip"
+  ```
+
+### 4. What to Do If Internet or Gemini API Fails
 - **Zero-Crash Resilience**: The platform has a built-in offline localized template bank in `backend/app/data/fallback_replies.json`.
 - **Automatic Trigger**: If `GEMINI_API_KEY` is blank, network connection drops, or the Google GenAI API times out (>10s), the companion immediately selects empathetic, non-repetitive responses in English, Hindi, or Kannada without crashing or showing an error.
 - **Deterministic Crisis Path Remains 100% Operational**: Acute crisis detection (Layer 1 lexicon shield) and emergency helpline cards are 100% local and deterministic. They never call the LLM or external networks.
 
-### 4. What to Say If Asked by Evaluators / Viva Examiners
+### 5. What to Say If Asked by Evaluators / Viva Examiners
 > **Evaluator**: *"What happens if your internet connection fails or your Gemini API key quota runs out during a crisis?"*
 >
 > **Your Answer**:
