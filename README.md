@@ -71,7 +71,7 @@ Mann Saathi is an empathetic, student-first emotional support companion designed
 - **AI & Safety Pipeline**:
   - Pluggable `LLMProvider` interface wrapping official Google GenAI SDK (`google-genai`).
   - Automatic fallback to localized template bank (`fallback_replies.json`) on network timeout (>10s) or missing `GEMINI_API_KEY`.
-  - 3-Layer deterministic crisis detector (240+ lexicon items, severe distress probability $\ge 0.60$, skippable LLM JSON validator).
+  - 3-Layer deterministic crisis detector (1,000+ lexicon items across 5 representations, severe distress probability $\ge 0.60$, skippable LLM JSON validator).
   - Anti-repetition engine combining token-set Jaccard similarity and SequenceMatcher ratios.
 - **Machine Learning**: scikit-learn, transformers, torch (CPU), numpy, pandas, joblib.
 
@@ -240,7 +240,7 @@ cd backend
 # 3. Strict type checking
 .\.venv\Scripts\mypy.exe app ml
 
-# 4. Full Pytest suite (113 tests including 400-sentence Crisis Red Team)
+# 4. Full Pytest suite (113 tests including 704-sentence Crisis Red Team benchmark)
 .\.venv\Scripts\pytest.exe -v
 ```
 
@@ -249,7 +249,7 @@ Detailed technical materials and viva resources are available in `docs/`:
 - **[DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)**: Minute-by-minute 5-minute presentation guide with exact bilingual phrases and contingency notes.
 - **[VIVA_QA.md](docs/VIVA_QA.md)**: 27 rigorous viva examination questions and answers covering ethics, ML trade-offs, Fernet cryptography, and hospital failovers.
 - **[SLIDE_CONTENT.md](docs/SLIDE_CONTENT.md)**: 14-slide academic presentation deck outline with architecture diagrams and benchmark tables.
-- **[CRISIS_REVIEW_SHEET.csv](docs/CRISIS_REVIEW_SHEET.csv)**: 400-sentence adversarial crisis evaluation dataset with 100% recall across 5 language variants.
+- **[CRISIS_REVIEW_SHEET.csv](docs/CRISIS_REVIEW_SHEET.csv)**: 704-sentence adversarial crisis evaluation dataset with 100% recall across 5 language variants.
 - **[TRANSLATION_REVIEW_hi.csv](docs/TRANSLATION_REVIEW_hi.csv)** & **[TRANSLATION_REVIEW_kn.csv](docs/TRANSLATION_REVIEW_kn.csv)**: 629 user-facing strings exported for clinical translation review.
 - **[Screenshots Catalog](docs/screenshots/INDEX.md)**: 33 production screenshots at 1920×1080 and 360×640 across English, Hindi, and Kannada.
 - **[Video Walkthrough Backup](docs/demo_backup/mann_saathi_demo_walkthrough.webm)**: Playwright-recorded end-to-end demonstration video for offline presentations.
@@ -306,7 +306,7 @@ node test_all_viewports.cjs
 - [x] **Phase 3: Multilingual Content**: PHQ-9 & GAD-7 scoring bands, 16 student self-care guides, exact 6 helplines. (Completed & Verified)
 - [x] **Phase 4: Hospital Finder**: Zero-trace OpenStreetMap Overpass query with mirror failover and Nominatim geocoding. (Completed & Verified)
 - [x] **Phase 5: Frontend & Responsive Redesign**: React 18, Vite, Tailwind CSS, desktop sidebar (1024px+), tablet (768px), mobile (<768px), PWA. (Completed & Verified)
-- [x] **Phase 6: QA, Verification & Documentation**: 97 Pytest, 31 Vitest, Playwright 4-viewport E2E, `QA_REPORT.md`, `ARCHITECTURE.md`. (Completed & Verified)
+- [x] **Phase 6: QA, Verification & Documentation**: 113 Pytest, 31 Vitest, Playwright 4-viewport E2E, `QA_REPORT.md`, `ARCHITECTURE.md`. (Completed & Verified)
 
 ---
 

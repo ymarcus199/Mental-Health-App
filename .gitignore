@@ -48,4 +48,5 @@ coverage.xml
 
 # Scratch & Temporary
 scratch/
+*.zip
 

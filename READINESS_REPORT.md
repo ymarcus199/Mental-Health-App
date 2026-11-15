@@ -126,7 +126,7 @@ Items that fundamentally require human judgment, physical telephone lines, clini
    - While Hindi and Kannada translations and crisis stems were verified for grammar and red-team detection recall, all translated screening tools (PHQ-9, GAD-7) and self-care guides carry the metadata tag `"needs_native_review": true`. A licensed, native-speaking clinical psychologist must conduct diagnostic equivalence reviews before the tool is used by real patients.
    - *Deliverable ready for reviewer*: `docs/TRANSLATION_REVIEW_hi.csv` and `docs/TRANSLATION_REVIEW_kn.csv`.
 2. **Clinical Review of the Crisis Detection Lexicon**:
-   - The 400 red-team crisis phrases in `docs/CRISIS_REVIEW_SHEET.csv` should be formally approved by an institutional suicide prevention ethics committee to ensure sensitivity across regional dialects and slang.
+   - The 704 red-team phrases in `docs/CRISIS_REVIEW_SHEET.csv` should be formally approved by an institutional suicide prevention ethics committee to ensure sensitivity across regional dialects and slang.
 3. **Physical Verification of Telephone Lines**:
    - Automated software cannot make analog phone calls. Before presenting to reviewers, a team member must physically dial the national helplines (Tele-MANAS `14416`, KIRAN `1800-599-0019`, NIMHANS `080-46110007`) on a mobile phone to confirm active ringtones and operating hours.
 4. **Institutional Review Board (IRB) Clearance**:
@@ -143,7 +143,7 @@ Items that fundamentally require human judgment, physical telephone lines, clini
 | **Demo Script** | `docs/DEMO_SCRIPT.md` | Minute-by-minute 5-minute presentation script with bilingual dialogue and contingency notes |
 | **Viva Examination Q&A** | `docs/VIVA_QA.md` | 27 comprehensive, project-grounded questions and answers covering ethics, ML, cryptography, and safety |
 | **Slide Deck Content** | `docs/SLIDE_CONTENT.md` | 14-slide academic presentation deck outline with architecture diagrams and benchmark tables |
-| **Crisis Review Sheet** | `docs/CRISIS_REVIEW_SHEET.csv` | 400-sentence adversarial red team dataset with clinical disclaimer header |
+| **Crisis Review Sheet** | `docs/CRISIS_REVIEW_SHEET.csv` | 704-sentence adversarial red team benchmark dataset with clinical disclaimer header |
 | **Hindi Translation Review** | `docs/TRANSLATION_REVIEW_hi.csv` | 629 exported strings for Hindi native clinical review |
 | **Kannada Translation Review**| `docs/TRANSLATION_REVIEW_kn.csv` | 629 exported strings for Kannada native clinical review |
 | **Screenshots Catalog** | `docs/screenshots/INDEX.md` | Mapping of 33 screenshots at 1920×1080 and 360px across English, Hindi, and Kannada |

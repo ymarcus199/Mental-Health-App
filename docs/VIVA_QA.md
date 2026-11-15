@@ -74,15 +74,19 @@ Our benchmark comparison over the stratified 80/20 test split of `seed_distress.
 User Text Input
    │
    ▼
-Layer 1: Deterministic Lexicon & Morphological Stem Shield (0.01 ms)
-   ├─ If Crisis Phrase Matched ──────► EMERGENCY CRISIS MODAL (No LLM)
+Layer 1: Deterministic Multilingual Crisis Lexicon Shield (0.01 ms)
+   ├─ If Crisis Phrase Matched ──────► EMERGENCY CRISIS SOS (Bypasses LLM completely)
    └─ If Clear ──────────────────────┐
                                      ▼
-Layer 2: ML Distress Classifier (Logistic Regression / MuRIL) (0.03 ms)
-   ├─ Classifies: Low / Medium / High Distress Probability
-   └─ High Distress Triggers Coping Mode
+Layer 2: ML Distress Classifier Threshold Check (TF-IDF + Logistic Regression) (0.03 ms)
+   ├─ If P(severe) >= 0.60 ──────────► EMERGENCY CRISIS SOS (Bypasses LLM completely)
+   └─ If Clear ──────────────────────┐
                                      ▼
-Layer 3: Gemini 2.5 Flash Conversational Companion (with Heuristic Fallback)
+Layer 3: LLM Safety Classifier (Optional JSON check, safely skippable if offline)
+   ├─ If is_crisis=true ─────────────► EMERGENCY CRISIS SOS (Bypasses LLM completely)
+   └─ If Clear ──────────────────────┐
+                                     ▼
+Safe / Supportive Conversation Generation: Gemini 2.0 Flash (or Local Heuristic Fallback)
    └─ Grounded in CBT reflective listening; constrained by strict system prompts
 ```
 
@@ -101,9 +105,9 @@ Furthermore, we refined rule indicators to require compound context (e.g., `"sab
 #### Q11. How is data encrypted at rest in the SQLite database?
 **Answer**:
 Personal data is encrypted using **Fernet symmetric encryption**, which implements **AES-128 in CBC mode with PKCS7 padding** coupled with **HMAC-SHA256 for authenticated integrity**.
-- **Plaintext Fields**: `id`, `user_id`, `created_at`, `mood_score` (1-5 integer for indexing and charts).
-- **Encrypted Fields**: `journal_entries.content`, `mood_logs.notes`, `messages.content`, `screening_responses.answers`.
-Every sensitive text field is transformed into a cryptographic token string starting with `gAAAAA...`. Even if the SQLite file is stolen or leaked, unauthorized parties cannot read personal thoughts or chats without the `DATABASE_ENCRYPTION_KEY`.
+- **Plaintext Fields**: `id`, `user_id`, `created_at`, `mood_entries.score` (1-5 integer for indexing and charts), `mood_entries.emotion_tags`, `journal_entries.title`, and `screening_results.answers` (structured JSON integer arrays for client score rendering).
+- **Encrypted Fields**: `journal_entries.content`, `mood_entries.note`, and `chat_messages.content`.
+Every sensitive personal narrative field is transformed into a cryptographic token string starting with `gAAAAA...`. Even if the SQLite file is stolen or leaked, unauthorized parties cannot read personal thoughts or chats without the `ENCRYPTION_KEY`.
 
 #### Q12. How does the application enforce the "Right to Erasure" under the Digital Personal Data Protection (DPDP) Act?
 **Answer**:
@@ -207,7 +211,7 @@ We integrate two gold-standard screening instruments:
 #### Q22. What automated testing suites protect the application from regressions?
 **Answer**:
 The project maintains a multi-tier test pyramid:
-- **Backend (Pytest)**: 113 comprehensive tests covering authentication, Fernet encryption at rest, zero-retention deletion, Overpass parser, rate limiting, and the 400-sentence Red Team crisis evaluation suite.
+- **Backend (Pytest)**: 113 comprehensive tests covering authentication, Fernet encryption at rest, zero-retention deletion, Overpass parser, rate limiting, and the 704-sentence Red Team crisis benchmark suite.
 - **Frontend (Vitest + RTL)**: 31 component tests validating screen rendering, accessibility labels, language switching, and form submissions.
 - **Static Analysis**: `ruff` (clean backend linting), `mypy` (strict backend typing), `eslint` (frontend linting), and `tsc --noEmit` (strict TypeScript validation).
 - **End-to-End (Playwright)**: Full multi-viewport browser testing across Mobile (360px), Tablet (768px), Desktop (1280px), and Large Desktop (1920px).

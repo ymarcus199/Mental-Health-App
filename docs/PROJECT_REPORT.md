@@ -373,7 +373,7 @@ graph TD
         Limiter["SlowAPI Rate Limiter"]
         Shield["Deterministic Crisis Safety Shield (Layer 1)"]
         Distress["Distress Classifier (Layer 2 - Classical/Deep ML)"]
-        LLM["Companion Service (Gemini 2.5 Flash / Fallback)"]
+        LLM["Companion Service (Gemini 2.0 Flash / Fallback)"]
         GeoProxy["Overpass OSM Multi-Mirror Geolocation Proxy"]
     end
     subgraph Database["Persistence & Cryptographic Layer"]
@@ -419,46 +419,51 @@ erDiagram
         string email UK
         string password_hash
         boolean is_guest
-        string preferred_language
+        string language
+        datetime consent_at
         datetime created_at
     }
     CHAT_SESSION {
         string id PK
         string user_id FK
-        string title
         datetime created_at
     }
     CHAT_MESSAGE {
         string id PK
         string session_id FK
-        string sender
-        string content_encrypted "Fernet Ciphertext"
-        datetime timestamp
+        string role "user or assistant"
+        string content "Fernet Ciphertext"
+        string language
+        string distress_level "low or moderate or severe"
+        string emotions "JSON array"
+        boolean crisis_flag
+        datetime created_at
     }
     JOURNAL_ENTRY {
         string id PK
         string user_id FK
-        string title_encrypted "Fernet Ciphertext"
-        string content_encrypted "Fernet Ciphertext"
+        string title "Plaintext title"
+        string content "Fernet Ciphertext"
         datetime created_at
     }
     MOOD_ENTRY {
         string id PK
         string user_id FK
-        integer mood_score "1 to 5"
-        float sleep_hours
-        string tags_json
-        string notes_encrypted "Fernet Ciphertext"
-        datetime logged_at
+        integer score "1 to 5 integer"
+        string emotion_tags "JSON array"
+        string note "Fernet Ciphertext or null"
+        string source "manual or chat"
+        datetime created_at
     }
     SCREENING_RESULT {
         string id PK
         string user_id FK
-        string screener_type "phq9 or gad7"
-        integer total_score
-        string severity_tier
-        string answers_encrypted "Fernet Ciphertext"
-        datetime completed_at
+        string type "phq9 or gad7"
+        string answers "JSON array of ints"
+        integer total "Cumulative score"
+        string severity_label "Clinical severity tier"
+        boolean item9_flag "Self-harm flag"
+        datetime created_at
     }
 ```
 
@@ -547,13 +552,13 @@ $$\text{Tier}(S_{\text{GAD-7}}) = \begin{cases}
 The backend is authored in Python 3 using FastAPI. Key architectural components include:
 - **Asynchronous Database Sessions**: Database interaction uses SQLAlchemy 2.0 with `async_sessionmaker` and `aiosqlite`, ensuring non-blocking I/O across concurrent requests.
 - **Password Security**: Passwords are hashed using **Argon2id** (`argon2-cffi`), which provides cryptographically verified protection against GPU-accelerated dictionary attacks.
-- **Stateless Authentication**: Protected endpoints enforce JSON Web Tokens (JWT) signed via HMAC-SHA256 (HS256) with a 60-minute sliding expiration window.
-- **Rate Limiting**: Throttling is managed via SlowAPI with in-memory bucket limits to defend against brute-force credential stuffing and denial-of-service attempts.
+- **Stateless Authentication**: Protected endpoints enforce JSON Web Tokens (JWT) signed via HMAC-SHA256 (HS256) with a 12-hour expiration window (configurable via `JWT_EXPIRY_HOURS`).
+- **Rate Limiting**: Throttling is managed via SlowAPI with in-memory bucket limits (Chat: 30/min, Auth: 10/min, Hospitals: 20/min, Geocode: 10/min) to defend against brute-force credential stuffing and denial-of-service attempts.
 
 ### 7.2 Cryptographic Privacy at Rest (Fernet Encryption)
 To guarantee data confidentiality, personal content is encrypted using Fernet symmetric cryptography prior to database storage:
 - **Algorithm**: AES in Cipher Block Chaining (CBC) mode with a 128-bit key, PKCS7 padding, authenticated with HMAC using SHA256.
-- **Encrypted Columns**: `chat_messages.content`, `journal_entries.content`, `journal_entries.title`, `mood_entries.notes`, and `screening_results.answers`.
+- **Encrypted Columns**: `chat_messages.content`, `journal_entries.content`, and `mood_entries.note`. (Note: `journal_entries.title` and `screening_results.answers` are stored as plaintext/structured JSON, while user credentials use Argon2id hashing).
 - Direct querying of the raw database file (`mann_saathi.db`) displays only ciphertext tokens beginning with `gAAAAA...`.
 
 ### 7.3 Frontend Client Architecture
@@ -694,3 +699,4 @@ Empirical testing validates the platform's reliability, achieving **100% crisis 
 10. **Chakravarthi, B. R., Priyadharshini, R., et al.**, "Corpus creation for sentiment analysis in code-mixed Tamil-English and Malayalam-English social media text," *Language Resources and Evaluation*, vol. 56, pp. 1–32, 2022.
 11. **National Institute of Mental Health and Neurosciences (NIMHANS)**, *National Mental Health Survey of India, 2015-16: Summary*, NIMHANS Publication No. 125, Bengaluru, 2016.
 12. **Devlin, J., Chang, M. W., Lee, K., & Toutanova, K.**, "BERT: Pre-training of deep bidirectional transformers for language understanding," *Proceedings of NAACL-HLT 2019*, pp. 4171–4186, 2019.
+
