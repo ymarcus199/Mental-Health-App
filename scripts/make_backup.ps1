@@ -15,7 +15,8 @@
 param(
     [switch]$IncludeSecrets,
     [switch]$IncludeModels,
-    [string]$OutputDir = ""
+    [string]$OutputDir = "",
+    [string]$CustomName = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -26,7 +27,11 @@ if ([string]::IsNullOrWhiteSpace($OutputDir)) {
 }
 
 $Timestamp = (Get-Date).ToString("yyyyMMdd_HHmmss")
-$BackupName = "mann_saathi_backup_$Timestamp.zip"
+if ([string]::IsNullOrWhiteSpace($CustomName)) {
+    $BackupName = "mann_saathi_backup_$Timestamp.zip"
+} else {
+    $BackupName = $CustomName
+}
 $BackupPath = Join-Path $OutputDir $BackupName
 $TempDir = Join-Path $env:TEMP "mann_saathi_backup_$Timestamp"
 
@@ -55,13 +60,15 @@ $ExcludeDirs = @(
     "\.pytest_cache",
     "\.mypy_cache",
     "\.ruff_cache",
-    "frontend\\dist"
+    "frontend\\dist",
+    "scratch"
 )
 
 $ExcludeFiles = @(
     "\.db$",
     "\.sqlite$",
-    "\.sqlite3$"
+    "\.sqlite3$",
+    "\.zip$"
 )
 
 if (-not $IncludeModels) {

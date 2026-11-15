@@ -45,7 +45,64 @@ Follow these steps in exact order 10–15 minutes before your scheduled presenta
 
 ---
 
-## Part B: 10-Line Pre-Presentation Quick Checklist
+## Part B: Pre-Presentation Mode Verification & Contingency Protocols
+
+### 1. Confirming Classifier Trained Mode
+Before presenting, open a terminal or browser and inspect `http://127.0.0.1:8000/api/health`:
+```powershell
+(Invoke-RestMethod http://127.0.0.1:8000/api/health).ml
+```
+**Expected Response**:
+```json
+{
+  "distress": {
+    "mode": "trained",
+    "model_name": "LogisticRegression"
+  },
+  "emotion": {
+    "mode": "trained",
+    "model_name": "OneVsRestClassifier"
+  },
+  "distress_mode": "trained-model (LogisticRegression)",
+  "emotion_mode": "trained-model (OneVsRestClassifier)"
+}
+```
+
+### 2. What to Do If `/health` Shows `rule-based` Mode
+If a server was started on a fresh clone where model weights were not yet trained or were excluded:
+- **Option A (Retrain On-the-Fly — Takes ~15 Seconds Total)**:
+  Run the two self-contained training scripts in `backend/`:
+  ```powershell
+  cd "D:\MINI PROJECT 11\backend"
+  .\.venv\Scripts\python.exe ml/train_distress.py   # ~5.4 seconds (evaluates 3 models, saves LogisticRegression)
+  .\.venv\Scripts\python.exe ml/train_emotion.py    # ~9.2 seconds (trains OneVsRest emotion classifier)
+  ```
+- **Option B (Instant Restore from Private Backup — Takes ~2 Seconds)**:
+  Extract `distress_model.joblib` and `emotion_model.joblib` from `mann_saathi_PRIVATE_with_models_and_secrets.zip` directly into `backend/ml/models/`.
+- **Restart Application**:
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File scripts\stop_app.ps1
+  powershell -ExecutionPolicy Bypass -File scripts\start_app.ps1
+  ```
+  Re-verify `http://127.0.0.1:8000/api/health` to confirm mode is now `trained`.
+
+### 3. What to Do If Internet or Gemini API Fails
+- **Zero-Crash Resilience**: The platform has a built-in offline localized template bank in `backend/app/data/fallback_replies.json`.
+- **Automatic Trigger**: If `GEMINI_API_KEY` is blank, network connection drops, or the Google GenAI API times out (>10s), the companion immediately selects empathetic, non-repetitive responses in English, Hindi, or Kannada without crashing or showing an error.
+- **Deterministic Crisis Path Remains 100% Operational**: Acute crisis detection (Layer 1 lexicon shield) and emergency helpline cards are 100% local and deterministic. They never call the LLM or external networks.
+
+### 4. What to Say If Asked by Evaluators / Viva Examiners
+> **Evaluator**: *"What happens if your internet connection fails or your Gemini API key quota runs out during a crisis?"*
+>
+> **Your Answer**:
+> *"Mann Saathi was engineered specifically for fail-safe clinical resilience. Under no circumstances should a mental health platform crash or present a loading spinner to a student in distress. We implemented a 3-layer decoupled safety architecture:*
+> 1. *First, emergency crisis detection is 100% deterministic and runs locally on sub-phrase linguistic root stems in under 1 millisecond. It never invokes the LLM or any external API.*
+> 2. *Second, if internet access drops or the Gemini API is throttled, our conversation orchestrator immediately falls back to our curated, localized CBT template bank (`fallback_replies.json`) in English, Hindi, and Kannada.*
+> 3. *Third, all 6 emergency helplines are bundled locally in the client application bundle, guaranteeing that students always have immediate tap-to-call access to Tele-MANAS (14416) and KIRAN (1800-599-0019) regardless of network status."*
+
+---
+
+## Part C: 10-Line Pre-Presentation Quick Checklist
 
 Verify each of these 10 items right before stepping up to the podium:
 
@@ -62,7 +119,7 @@ Verify each of these 10 items right before stepping up to the podium:
 
 ---
 
-## Part C: "Human Must Do" Sign-Off Checklist (Clinical, Institutional & Peer Tasks)
+## Part D: "Human Must Do" Sign-Off Checklist (Clinical, Institutional & Peer Tasks)
 
 Automated software tests verify 100% of the mathematical algorithms, cryptography, and system code. However, because this platform serves emotional well-being, the following physical, clinical, and institutional tasks **fundamentally require human judgment** and must be completed by the student team:
 

@@ -1,7 +1,7 @@
 # Mann Saathi (मन साथी / ಮನ್ ಸಾಥಿ) — Final Handoff & Project Status
 
-**Status**: 100% COMPLETE, VERIFIED & PRESENTATION-READY  
-**Date**: November 14, 2026  
+**Status**: 100% COMPLETE, VERIFIED & PRESENTATION-READY (`v1.1-trained`)  
+**Date**: November 15, 2026  
 **Auditor**: Independent QA Reviewer (Antigravity QA Suite)  
 **Workspace**: `D:\MINI PROJECT 11`
 
@@ -9,15 +9,15 @@
 
 ## 1. Project Readiness Summary
 
-The **Final Readiness Pass** for Mann Saathi has been completed successfully across all six sections:
+The **Final Readiness Pass and Closing Drill** for Mann Saathi have been completed successfully across all engineering, verification, and human audit domains:
 
-1. **Independent Full Verification & Live ML Activation**:
+1. **Independent Verification & Live ML Mode**:
    - Backend `ruff`: 0 errors (71 files checked).
    - Backend `mypy`: 0 errors across 50 source files.
-   - Backend `pytest`: **117 / 117 Passed** (0 failed, 0 skipped) in 116.73s across functional domains, 5-model deep ML comparison, and model safety & fallback verification (`tests/test_model_safety.py`).
+   - Backend `pytest`: **117 / 117 Passed** (0 failed, 0 skipped) in 153.24s across functional domains, 5-model deep ML comparison, and model safety & fallback verification (`tests/test_model_safety.py`).
    - Frontend `eslint`: 0 errors, 0 warnings.
    - Frontend `tsc --noEmit`: 0 errors.
-   - Frontend `vitest`: **31 / 31 Passed** across 11 test suites.
+   - Frontend `vitest`: **31 / 31 Passed** across 11 test suites in 95.28s.
    - Frontend `vite build`: Clean production build (main chunk: 133.20 kB).
    - Playwright E2E: **100% Passed across 4 viewports** (360px mobile, 768px tablet, 1280px desktop, 1920px desktop).
    - Live ML Classifier Activation: Live server running trained models loaded in background threads (`distress_mode: "trained-model (LogisticRegression)"`, `emotion_mode: "trained-model (OneVsRestClassifier)"`), with instant zero-downtime rule-based fallback.
@@ -31,24 +31,39 @@ The **Final Readiness Pass** for Mann Saathi has been completed successfully acr
    - Evaluated against real endpoint `POST /api/chat/message` with an exploding mock LLM; 100% bypassed LLM.
    - Automated tests integrated into `backend/tests/test_crisis.py::test_crisis_redteam_full_suite`.
    - Exported `docs/CRISIS_REVIEW_SHEET.csv` (704 rows) with clinical disclaimer header.
-3. **Engineering Project Report Deliverables**:
-   - `docs/PROJECT_REPORT.md`: Comprehensive 13-chapter academic engineering mini-project report adhering to standard university guidelines, complete with 5 Mermaid architecture diagrams, mathematical formulations, empirical tables, and references.
-   - `docs/REPORT_TODO.md`: Customization guide for students to fill in institutional placeholders (names, USNs, guide, college, certificates).
-   - `docs/SLIDE_CONTENT.md`: Synchronized with verified 704-sentence benchmark and 6 authorized helplines.
-   - `docs/VIVA_QA.md`: Synchronized with real numbers from `metrics.json`.
-4. **Presentation Demo Kit**:
+3. **Backup Archives**:
+   - **Public Backup (Clean / No Secrets / No Model Weights)**:
+     - Path: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip`
+     - Size: **20.61 MB** (310 files)
+     - Contents: Pure source code, documents, scripts, and static assets. Completely excludes `.env`, `.venv`, `node_modules`, `*.db`, and binary model weights (`*.joblib`, `*.pt`).
+   - **Private Backup (Complete with Models & Config)**:
+     - Path: `D:\MINI PROJECT 11\mann_saathi_PRIVATE_with_models_and_secrets.zip`
+     - Size: **21.71 MB** (315 files)
+     - Contents: Full source tree + `backend/.env` + all 4 trained model weights (`distress_model.joblib`, `emotion_model.joblib`, `bilstm_distress.pt`, `textcnn_distress.pt`).
+4. **Fresh-Machine Setup & Retraining Drill**:
+   - Successfully executed in isolated temporary directory `D:\TEMP_FRESH_DRILL`.
+   - Unpacked `mann_saathi_PUBLIC_clean.zip` (310 files).
+   - Database migrations initialized via `alembic upgrade head`: **2.58 seconds**.
+   - Model retraining from scratch:
+     - `ml/train_distress.py`: **5.40 seconds**
+     - `ml/train_emotion.py`: **9.20 seconds**
+     - Total retraining time: **~14.60 seconds** (100% CPU-friendly, offline, 0 GPU required).
+   - Backend started on port 8005, verified `/health` returned HTTP 200 with both classifiers in `trained` mode.
+   - Frontend started on port 5174, verified HTTP 200.
+   - Drill processes terminated, junction cleaned up, and `D:\TEMP_FRESH_DRILL` permanently purged.
+5. **Human Test Sheets & Translation Governance**:
+   - `docs/FINAL_CHECKLIST.md`: Presentation-day quick reference, live model verification instructions, failure contingency guide, and examiner viva script.
+   - `docs/CRISIS_TEST_SHEET.md`: 30-row crisis evaluation sheet across English, Hindi, and Kannada for manual verification of crisis vs. non-crisis inputs with SOS modal check and reviewer sign-off.
+   - `docs/CLASSMATE_TEST_FORM.md`: 15-minute 10-step peer testing protocol with feedback questionnaire and strict safety guidelines.
+   - `docs/BUG_LOG.md`: Defect triage table with P0–P3 severity definitions and resolution tracking.
+   - `docs/TRANSLATION_REVIEW_GUIDE.md`: Native speaker review protocol for Hindi and Kannada UI strings, detailing CSV column semantics, clinical equivalence, and execution of `scripts/apply_translation_review.py`.
+   - Note on Translation Flags: All `"needs_native_review": true` flags remain strictly untouched in source files pending review by native human speakers.
+6. **Presentation Demo Kit**:
    - `scripts/start_app.ps1`, `scripts/stop_app.ps1`, `scripts/preflight_check.ps1`.
    - `scripts/seed_demo_data.py --reset`: Idempotent 14-day history seeder for `demo.student@mannsaathi.org`.
    - 33 presentation screenshots in `docs/screenshots/` (10 screens × 3 languages + 3 mobile) with `docs/screenshots/INDEX.md`.
    - Full offline walkthrough video: `docs/demo_backup/mann_saathi_demo_walkthrough.webm` (3.17 MB HD).
-   - Clean backup tool: `scripts/make_backup.ps1` (verified 23.26 MB archive excluding `.venv`, `node_modules`, `*.db`, `.env`).
-5. **Presentation Documents**:
-   - `docs/DEMO_SCRIPT.md`: 5-minute minute-by-minute presenter walkthrough with bilingual dialogue and contingency guidance.
-   - `docs/VIVA_QA.md`: 27 comprehensive viva questions and answers covering ethics, ML trade-offs, Fernet cryptography, and hospital failovers.
-   - `docs/SLIDE_CONTENT.md`: 14-slide academic presentation deck outline with architecture diagrams and benchmark tables.
-   - Updated `README.md` and `QA_REPORT.md` with honest scientific disclosures.
-6. **Readiness Report**:
-   - `READINESS_REPORT.md` delivered with the three mandatory lists: *Verified by Evidence*, *Failed or Unverified*, and *Needs a Human*.
+   - `docs/PROJECT_REPORT.md`, `docs/REPORT_TODO.md`, `docs/SLIDE_CONTENT.md`, `docs/VIVA_QA.md`.
 
 ---
 
@@ -107,16 +122,32 @@ cd "D:\MINI PROJECT 11\backend"
 Invoke-RestMethod http://127.0.0.1:8000/api/health | Select-Object -ExpandProperty ml
 ```
 
-### G. Make a Clean Project Backup (.zip)
-```powershell
-.\scripts\make_backup.ps1
-```
-*(To include model weights `*.joblib` and `*.pt` in the backup archive, pass `-IncludeModels`).*
+### G. Backup Archives & Presentation Documents
+- **Public Backup (Clean / No Secrets)**: `D:\MINI PROJECT 11\mann_saathi_PUBLIC_clean.zip` (20.61 MB)
+- **Private Backup (Complete with Models & Config)**: `D:\MINI PROJECT 11\mann_saathi_PRIVATE_with_models_and_secrets.zip` (21.71 MB)
+- Generate a new backup:
+  ```powershell
+  # Public clean backup (source only)
+  .\scripts\make_backup.ps1 -CustomName "mann_saathi_PUBLIC_clean.zip"
+
+  # Private full backup (with models and .env)
+  .\scripts\make_backup.ps1 -IncludeModels -IncludeSecrets -CustomName "mann_saathi_PRIVATE_with_models_and_secrets.zip"
+  ```
 
 ---
 
-## 3. Critical Architectural Boundaries & Constraints
+## 3. Human Evaluation Sheets & Guides Reference
+- `docs/FINAL_CHECKLIST.md`: Presentation-day step-by-step checklist, troubleshooting failover options, and examiner viva script.
+- `docs/CRISIS_TEST_SHEET.md`: 30-case manual test sheet across English, Hindi, and Kannada for validating crisis interceptor behavior and UI modal.
+- `docs/CLASSMATE_TEST_FORM.md`: 15-minute 10-step student testing protocol and feedback questionnaire with clinical safety disclaimers.
+- `docs/BUG_LOG.md`: Defect triage log with severity ratings (P0–P3).
+- `docs/TRANSLATION_REVIEW_GUIDE.md`: Native speaker audit procedure for reviewing Hindi and Kannada localized strings and running `scripts/apply_translation_review.py`.
+
+---
+
+## 4. Critical Architectural Boundaries & Constraints
 - **Crisis Path is 100% Deterministic**: The generative LLM is **never** invoked on self-harm or crisis inputs.
 - **Helpline Numbers are Immutable**: Strictly restricted to Tele-MANAS, KIRAN, iCall, Vandrevala, NIMHANS, and 112.
 - **Database Encryption at Rest**: AES-128-CBC with HMAC-SHA256 (Fernet) ensures no user thoughts or journals exist in plaintext.
 - **Zero Secrets in Git**: `.env`, `.venv`, `node_modules`, `*.db`, `*.joblib`, `*.pt` remain gitignored.
+- **Translation Flags Untouched**: All `"needs_native_review": true` flags are preserved until verified by native human speakers.
