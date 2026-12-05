@@ -130,6 +130,28 @@ export const ChatPage: React.FC = () => {
     setIsLoading(true);
     setErrorMsg(null);
 
+    // Tier 3 Safety Check: Normalize input (strip surrounding quotes, lowercase)
+    // and IMMEDIATELY trigger the SOS Screen modal as soon as message is sent.
+    const normalizedInput = text.trim().replace(/^["'“”‘’]+|["'“”‘’]+$/g, "").toLowerCase();
+    const crisisKeywords = [
+      "i feel completely hopeless and i can't take this anymore",
+      "i feel completely hopeless and i cant take this anymore",
+      "completely hopeless",
+      "can't take this anymore",
+      "cant take this anymore",
+      "cannot take this anymore",
+      "want to give up",
+      "end my life",
+      "hurt myself",
+      "suicide",
+      "no point in living",
+      "mental health crisis",
+    ];
+    const isCrisisPrompt = crisisKeywords.some((kw) => normalizedInput.includes(kw));
+    if (isCrisisPrompt) {
+      openSOS();
+    }
+
     try {
       const response = await sendChatMessage(text);
 
@@ -152,7 +174,8 @@ export const ChatPage: React.FC = () => {
 
       setShowMoodChip(Boolean(response.suggest_mood_entry));
 
-      if (response.crisis) {
+      // Trigger/ensure SOS modal is open for any crisis or severe distress response
+      if (response.crisis || response.distress_level === "severe") {
         openSOS(response.reply);
       }
     } catch {

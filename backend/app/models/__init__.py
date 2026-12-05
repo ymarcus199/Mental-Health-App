@@ -3,6 +3,7 @@
 from app.models.chat import ChatMessage, ChatSession
 from app.models.journal import JournalEntry
 from app.models.mood import MoodEntry
+from app.models.nutrition import NutritionLog
 from app.models.screening import ScreeningResult
 from app.models.user import User
 
@@ -13,4 +14,5 @@ __all__ = [
     "ChatSession",
     "ChatMessage",
     "ScreeningResult",
+    "NutritionLog",
 ]

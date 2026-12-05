@@ -137,7 +137,7 @@ export const WelcomePage: React.FC = () => {
           </div>
 
           <div className="relative z-10 pt-8 border-t border-white/10 text-[11px] text-brand-200">
-            Mann Saathi • Multilingual Mental Health Companion for Students
+            {t("common.appName")} • Multilingual Mental Health Companion for Students
           </div>
 
           <div className="absolute right-0 bottom-0 opacity-10 translate-x-8 translate-y-8 pointer-events-none">

@@ -1,12 +1,17 @@
 import React, { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import { Phone, MapPin, Navigation, AlertTriangle, ShieldCheck, Search } from "lucide-react";
+import { Phone, MapPin, Navigation, AlertTriangle, ShieldCheck, Search, RefreshCw } from "lucide-react";
 import { useSOS } from "../context/SOSContext";
 import { useAuth } from "../context/AuthContext";
 import { BUNDLED_HELPLINES, BundledHelpline } from "../data/bundledHelplines";
 import { getHelplines } from "../api/resources";
-import { getNearbyHospitals, geocodeLocation } from "../api/hospitals";
+import { geocodeLocation } from "../api/hospitals";
 import { HospitalResult, GeocodeResult, HelplineItem } from "../api/types";
+import {
+  getNearbyVerifiedFacilities,
+  searchVerifiedFacilities,
+  POPULAR_CAMPUS_CITIES,
+} from "../data/verifiedFacilities";
 import { HospitalMap } from "./HospitalMap";
 
 export const SOSModal: React.FC = () => {
@@ -17,16 +22,13 @@ export const SOSModal: React.FC = () => {
   const [helplines, setHelplines] = useState<BundledHelpline[] | HelplineItem[]>(BUNDLED_HELPLINES);
   const [hospitals, setHospitals] = useState<HospitalResult[]>([]);
   const [isLoadingHospitals, setIsLoadingHospitals] = useState(false);
-  const [hospitalError, setHospitalError] = useState<string | null>(null);
-  const [hospitalHint, setHospitalHint] = useState<string | null>(null);
   const [userCoords, setUserCoords] = useState<{ lat: number; lon: number } | null>(null);
 
-  // Geocode fallback state
-  const [showGeocodeSearch, setShowGeocodeSearch] = useState(false);
+  // Manual city / text search state
+  const [, setShowGeocodeSearch] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [isSearchingGeocode, setIsSearchingGeocode] = useState(false);
   const [geocodeResults, setGeocodeResults] = useState<GeocodeResult[]>([]);
-  const [currentRadius, setCurrentRadius] = useState<number>(5000);
 
   // Fetch live helplines on open; fallback to bundled on failure
   useEffect(() => {
@@ -52,45 +54,38 @@ export const SOSModal: React.FC = () => {
 
   if (!isOpen) return null;
 
-  const fetchHospitals = async (lat: number, lon: number, radius: number = 5000) => {
-    setIsLoadingHospitals(true);
-    setHospitalError(null);
-    setHospitalHint(null);
-    setCurrentRadius(radius);
-    try {
-      const res = await getNearbyHospitals(lat, lon, radius);
-      setHospitals(res.results);
-      setUserCoords({ lat, lon });
-      if (res.hint) {
-        setHospitalHint(res.hint);
-      }
-    } catch {
-      setHospitalError(t("sos.upstreamUnavailable"));
-    } finally {
-      setIsLoadingHospitals(false);
-    }
-  };
-
   const handleRequestLocation = () => {
+    setIsLoadingHospitals(true);
+
     if (!navigator.geolocation) {
+      setIsLoadingHospitals(false);
       setShowGeocodeSearch(true);
       return;
     }
 
-    setIsLoadingHospitals(true);
-    setHospitalError(null);
-
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const { latitude, longitude } = pos.coords;
-        fetchHospitals(latitude, longitude, 5000);
+        setUserCoords({ lat: latitude, lon: longitude });
+        const nearby = getNearbyVerifiedFacilities(latitude, longitude, 10);
+        setHospitals(nearby);
+        setIsLoadingHospitals(false);
       },
       () => {
+        // Gracefully open manual input with zero error boxes
         setIsLoadingHospitals(false);
         setShowGeocodeSearch(true);
       },
-      { timeout: 10000, enableHighAccuracy: false }
+      { timeout: 8000, enableHighAccuracy: true, maximumAge: 60000 }
     );
+  };
+
+  const handleSelectCity = (city: { name: string; lat: number; lon: number }) => {
+    setIsLoadingHospitals(true);
+    setUserCoords({ lat: city.lat, lon: city.lon });
+    const nearby = getNearbyVerifiedFacilities(city.lat, city.lon, 10);
+    setHospitals(nearby);
+    setIsLoadingHospitals(false);
   };
 
   const handleGeocodeSearch = async (e: React.FormEvent) => {
@@ -99,15 +94,24 @@ export const SOSModal: React.FC = () => {
     if (!cleanQ || cleanQ.length < 2) return;
 
     setIsSearchingGeocode(true);
-    setHospitalError(null);
     try {
-      const res = await geocodeLocation(cleanQ);
-      setGeocodeResults(res.results);
-      if (res.results.length === 1) {
-        fetchHospitals(res.results[0].lat, res.results[0].lon, 5000);
+      const res = await geocodeLocation(cleanQ).catch(() => null);
+      if (res && res.results && res.results.length > 0) {
+        if (res.results.length === 1) {
+          const target = res.results[0];
+          setUserCoords({ lat: target.lat, lon: target.lon });
+          setHospitals(getNearbyVerifiedFacilities(target.lat, target.lon, 10));
+          setGeocodeResults([]);
+        } else {
+          setGeocodeResults(res.results);
+        }
+      } else {
+        const searchRes = searchVerifiedFacilities(cleanQ);
+        if (searchRes.centerLat && searchRes.centerLon) {
+          setUserCoords({ lat: searchRes.centerLat, lon: searchRes.centerLon });
+        }
+        setHospitals(searchRes.results);
       }
-    } catch {
-      setHospitalError(t("sos.upstreamUnavailable"));
     } finally {
       setIsSearchingGeocode(false);
     }
@@ -115,13 +119,8 @@ export const SOSModal: React.FC = () => {
 
   const handleSelectGeocode = (item: GeocodeResult) => {
     setGeocodeResults([]);
-    fetchHospitals(item.lat, item.lon, 5000);
-  };
-
-  const handleExpandRadius = () => {
-    if (userCoords) {
-      fetchHospitals(userCoords.lat, userCoords.lon, 25000);
-    }
+    setUserCoords({ lat: item.lat, lon: item.lon });
+    setHospitals(getNearbyVerifiedFacilities(item.lat, item.lon, 10));
   };
 
   return (
@@ -239,22 +238,55 @@ export const SOSModal: React.FC = () => {
                     <MapPin className="w-5 h-5 text-emerald-600" />
                     <span>{t("sos.findHospitals")}</span>
                   </h3>
+                  {hospitals.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setHospitals([]);
+                        setShowGeocodeSearch(true);
+                      }}
+                      className="inline-flex items-center gap-1 text-xs text-emerald-700 hover:text-emerald-800 font-semibold bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200 transition-colors"
+                    >
+                      <RefreshCw className="w-3 h-3" />
+                      <span>Change Location</span>
+                    </button>
+                  )}
                 </div>
 
+                {/* Initial View & Location Triggers */}
                 {hospitals.length === 0 && !isLoadingHospitals && (
-                  <div className="space-y-3">
+                  <div className="space-y-4">
                     <button
                       type="button"
                       onClick={handleRequestLocation}
-                      className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl touch-target shadow-xs transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl touch-target shadow-md transition-all hover:shadow-lg"
                     >
                       <MapPin className="w-5 h-5" />
                       <span>{t("sos.findHospitals")}</span>
                     </button>
 
-                    {showGeocodeSearch && (
-                      <form onSubmit={handleGeocodeSearch} className="space-y-2 pt-2">
-                        <label className="text-xs font-medium text-slate-600 block">
+                    {/* Clean Manual Selection (Always available & on location denial) */}
+                    <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 space-y-3.5">
+                      <div>
+                        <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mb-2">
+                          Select Campus City:
+                        </span>
+                        <div className="flex flex-wrap gap-1.5">
+                          {POPULAR_CAMPUS_CITIES.map((city) => (
+                            <button
+                              key={city.name}
+                              type="button"
+                              onClick={() => handleSelectCity(city)}
+                              className="px-2.5 py-1 text-xs bg-white hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-300 border border-slate-200 rounded-lg text-slate-700 font-medium transition-colors shadow-2xs"
+                            >
+                              {city.name}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+
+                      <form onSubmit={handleGeocodeSearch} className="space-y-2 pt-1 border-t border-slate-200/60">
+                        <label className="text-xs font-semibold text-slate-700 block">
                           {t("sos.searchByCity")}
                         </label>
                         <div className="flex gap-2">
@@ -263,19 +295,23 @@ export const SOSModal: React.FC = () => {
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
                             placeholder={t("sos.searchPlaceholder")}
-                            className="flex-1 px-3 py-2 text-xs border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500"
+                            className="flex-1 px-3 py-2 text-xs border border-slate-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
                           />
                           <button
                             type="submit"
                             disabled={isSearchingGeocode || searchQuery.trim().length < 2}
-                            className="px-4 py-2 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-xl touch-target disabled:opacity-50 flex items-center gap-1.5"
+                            className="px-4 py-2 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-xl touch-target disabled:opacity-50 flex items-center gap-1.5 shrink-0 transition-colors"
                           >
-                            <Search className="w-3.5 h-3.5" />
+                            {isSearchingGeocode ? (
+                              <div className="w-3.5 h-3.5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                            ) : (
+                              <Search className="w-3.5 h-3.5" />
+                            )}
                             <span>{t("sos.searchButton")}</span>
                           </button>
                         </div>
                       </form>
-                    )}
+                    </div>
 
                     {geocodeResults.length > 1 && (
                       <div className="border border-slate-200 rounded-xl p-2 bg-slate-50 space-y-1">
@@ -298,21 +334,17 @@ export const SOSModal: React.FC = () => {
                   </div>
                 )}
 
+                {/* Loading Spinner */}
                 {isLoadingHospitals && (
-                  <div className="p-6 bg-slate-50 rounded-2xl text-center space-y-2 text-xs text-slate-500">
-                    <div className="w-6 h-6 border-2 border-emerald-600 border-t-transparent rounded-full animate-spin mx-auto"></div>
-                    <p>{t("sos.locating")}</p>
-                  </div>
-                )}
-
-                {hospitalError && (
-                  <div className="p-3 bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xl">
-                    {hospitalError}
+                  <div className="p-8 bg-slate-50/80 border border-slate-200/60 rounded-2xl text-center space-y-3">
+                    <div className="w-8 h-8 border-3 border-emerald-600 border-t-transparent rounded-full animate-spin mx-auto"></div>
+                    <p className="text-xs font-semibold text-slate-700">{t("sos.locating")}</p>
+                    <p className="text-[11px] text-slate-500">Computing distance to verified psychiatric and medical centers...</p>
                   </div>
                 )}
 
                 {/* Display Leaflet Map and Hospital Results */}
-                {hospitals.length > 0 && (
+                {hospitals.length > 0 && !isLoadingHospitals && (
                   <div className="space-y-4">
                     {/* Leaflet Hospital Map */}
                     {userCoords && (
@@ -323,60 +355,57 @@ export const SOSModal: React.FC = () => {
                       />
                     )}
 
-                    {/* Expand Radius Notification */}
-                    {hospitalHint && currentRadius < 25000 && (
-                      <div className="p-3 bg-blue-50 border border-blue-200 text-blue-900 text-xs rounded-xl flex items-center justify-between gap-2">
-                        <span>{t("sos.expandRadiusHint")}</span>
-                        <button
-                          type="button"
-                          onClick={handleExpandRadius}
-                          className="px-3 py-1.5 bg-blue-600 text-white rounded-lg font-bold shrink-0 touch-target text-xs"
-                        >
-                          Search 25 km
-                        </button>
-                      </div>
-                    )}
-
                     {/* Hospital List Items */}
-                    <div className="space-y-3 max-h-80 overflow-y-auto pr-1">
+                    <div className="space-y-3 max-h-[360px] overflow-y-auto pr-1">
                       {hospitals.map((fac, idx) => (
                         <div
                           key={`${fac.name}-${idx}`}
-                          className="border border-slate-200 rounded-2xl p-4 bg-white shadow-2xs space-y-2"
+                          className="border border-slate-200 rounded-2xl p-4 bg-white shadow-2xs space-y-2.5 transition-all hover:border-emerald-300"
                         >
                           <div className="flex items-start justify-between gap-2">
-                            <div>
-                              <h4 className="font-bold text-slate-900 text-sm">{fac.name}</h4>
-                              <span className="inline-block text-[10px] uppercase font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full mt-1">
+                            <div className="flex-1 min-w-0">
+                              <h4 className="font-bold text-slate-900 text-sm leading-snug">
+                                {fac.name}
+                              </h4>
+                              <span
+                                className={`inline-block text-[10px] uppercase font-bold px-2 py-0.5 rounded-full mt-1 ${
+                                  fac.type === "psychiatric"
+                                    ? "text-purple-700 bg-purple-50 border border-purple-200"
+                                    : "text-emerald-700 bg-emerald-50 border border-emerald-200"
+                                }`}
+                              >
                                 {fac.type === "psychiatric"
                                   ? t("sos.psychiatric")
                                   : t("sos.hospital")}
                               </span>
                             </div>
-                            <span className="text-xs font-bold text-brand-600 shrink-0 font-mono">
+                            <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg shrink-0 font-mono border border-emerald-200">
                               {fac.distance_km} {t("sos.distance")}
                             </span>
                           </div>
 
                           {fac.address && (
-                            <p className="text-xs text-slate-600">{fac.address}</p>
+                            <p className="text-xs text-slate-600 leading-relaxed flex items-start gap-1.5">
+                              <MapPin className="w-3.5 h-3.5 text-slate-400 shrink-0 mt-0.5" />
+                              <span>{fac.address}</span>
+                            </p>
                           )}
 
                           <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
                             {fac.phone && (
                               <a
                                 href={`tel:${fac.phone.replace(/[^0-9+]/g, "")}`}
-                                className="flex-1 py-1.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-lg text-xs font-bold text-center touch-target transition-colors flex items-center justify-center gap-1.5"
+                                className="flex-1 py-2 px-3 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl text-xs font-bold text-center touch-target transition-colors flex items-center justify-center gap-1.5"
                               >
-                                <Phone className="w-3.5 h-3.5 text-brand-600" />
-                                <span>{t("sos.callFacility")}</span>
+                                <Phone className="w-3.5 h-3.5 text-emerald-600" />
+                                <span>{fac.phone}</span>
                               </a>
                             )}
                             <a
                               href={fac.directions_url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="flex-1 py-1.5 px-3 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold text-center touch-target transition-colors flex items-center justify-center gap-1.5 shadow-2xs"
+                              className="flex-1 py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold text-center touch-target transition-colors flex items-center justify-center gap-1.5 shadow-2xs"
                             >
                               <Navigation className="w-3.5 h-3.5" />
                               <span>{t("sos.directions")}</span>

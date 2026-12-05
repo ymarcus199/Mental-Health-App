@@ -11,6 +11,7 @@ import {
   Trash2,
   Calendar,
   Sparkles,
+  Apple,
 } from "lucide-react";
 import {
   ResponsiveContainer,
@@ -140,12 +141,23 @@ export const MoodPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Page Title */}
-      <div>
-        <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
-          <Smile className="w-5 h-5 text-brand-600" />
-          {t("mood.title")}
-        </h2>
-        <p className="text-xs text-slate-500 mt-0.5">{t("mood.subtitle")}</p>
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <Smile className="w-5 h-5 text-brand-600" />
+            {t("mood.title")}
+          </h2>
+          <p className="text-xs text-slate-500 mt-0.5">{t("mood.subtitle")}</p>
+        </div>
+
+        <button
+          type="button"
+          onClick={() => navigate("/nutrition")}
+          className="inline-flex items-center gap-2 px-4 py-2.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 rounded-2xl text-xs font-bold touch-target transition-colors shrink-0"
+        >
+          <Apple className="w-4 h-4 text-emerald-600" />
+          <span>{t("nutrition.openTracker")}</span>
+        </button>
       </div>
 
       {/* 1. Summary Insight Cards Across the Top in a Row */}

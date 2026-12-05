@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Mann Saathi API",
+    "title": "Sahaay API",
     "description": "Multilingual Mental Health Support Companion API",
     "version": "0.1.0"
   },

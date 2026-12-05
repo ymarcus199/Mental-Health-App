@@ -13,6 +13,7 @@ from app.deps import get_current_user, get_db
 from app.models.chat import ChatMessage, ChatSession
 from app.models.journal import JournalEntry
 from app.models.mood import MoodEntry
+from app.models.nutrition import NutritionLog
 from app.models.screening import ScreeningResult
 from app.models.user import User
 from app.schemas.user import UserRead, UserUpdate
@@ -176,12 +177,42 @@ async def export_my_data(
             }
         )
 
+    # 6. Nutrition logs
+    nutrition_stmt = (
+        select(NutritionLog)
+        .where(NutritionLog.user_id == current_user.id)
+        .order_by(NutritionLog.created_at.desc())
+    )
+    nutrition_res = await db.execute(nutrition_stmt)
+    nutrition_list = []
+    for n in nutrition_res.scalars():
+        decrypted_note = decrypt_field(n.note) if n.note else None
+        from datetime import timezone as _tz
+        n_utc = (
+            n.created_at.replace(tzinfo=_tz.utc)
+            if n.created_at.tzinfo is None
+            else n.created_at.astimezone(_tz.utc)
+        )
+        nutrition_list.append(
+            {
+                "id": n.id,
+                "food_id": n.food_id,
+                "food_name": n.food_name,
+                "category": n.category,
+                "mood_context": n.mood_context,
+                "benefit_summary": n.benefit_summary,
+                "note": decrypted_note,
+                "created_at": n_utc.isoformat().replace("+00:00", "Z"),
+            }
+        )
+
     return {
         "user": user_info,
         "mood_entries": mood_list,
         "journal_entries": journal_list,
         "chat_sessions": chat_data,
         "screening_results": screening_list,
+        "nutrition_logs": nutrition_list,
     }
 
 
@@ -203,6 +234,7 @@ async def delete_my_data(
     await db.execute(delete(MoodEntry).where(MoodEntry.user_id == current_user.id))
     await db.execute(delete(JournalEntry).where(JournalEntry.user_id == current_user.id))
     await db.execute(delete(ScreeningResult).where(ScreeningResult.user_id == current_user.id))
+    await db.execute(delete(NutritionLog).where(NutritionLog.user_id == current_user.id))
 
     await db.flush()
     return {"message": "All user data has been permanently deleted."}
@@ -226,6 +258,7 @@ async def delete_my_account(
     await db.execute(delete(MoodEntry).where(MoodEntry.user_id == current_user.id))
     await db.execute(delete(JournalEntry).where(JournalEntry.user_id == current_user.id))
     await db.execute(delete(ScreeningResult).where(ScreeningResult.user_id == current_user.id))
+    await db.execute(delete(NutritionLog).where(NutritionLog.user_id == current_user.id))
     await db.execute(delete(User).where(User.id == current_user.id))
 
     await db.flush()

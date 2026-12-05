@@ -39,10 +39,14 @@ class User(Base):
     screening_results: Mapped[list[ScreeningResult]] = relationship(
         "ScreeningResult", back_populates="user", cascade="all, delete-orphan", passive_deletes=True
     )
+    nutrition_logs: Mapped[list[NutritionLog]] = relationship(
+        "NutritionLog", back_populates="user", cascade="all, delete-orphan", passive_deletes=True
+    )
 
 
 # Import here to avoid circular import issues at module level
 from app.models.chat import ChatSession  # noqa: E402, F401
 from app.models.journal import JournalEntry  # noqa: E402, F401
 from app.models.mood import MoodEntry  # noqa: E402, F401
+from app.models.nutrition import NutritionLog  # noqa: E402, F401
 from app.models.screening import ScreeningResult  # noqa: E402, F401

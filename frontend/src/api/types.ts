@@ -173,3 +173,58 @@ export interface GeocodeResponse {
   message?: string | null;
 }
 
+export type NutritionMood = "stressed" | "low" | "anxious" | "tired";
+
+export interface NutritionFoodItem {
+  id: string;
+  name: string;
+  category: string;
+  category_label: string;
+  nutrients: string;
+  benefit: string;
+  student_tip: string;
+  mood: NutritionMood;
+  emoji: string;
+}
+
+export interface NutritionRecommendationsResponse {
+  mood: NutritionMood;
+  mood_label: string;
+  lang: string;
+  items: NutritionFoodItem[];
+  disclaimer: string;
+}
+
+export interface NutritionLogCreate {
+  food_id?: string | null;
+  food_name: string;
+  category: string;
+  mood_context: string;
+  note?: string | null;
+  lang?: string;
+  tz_offset_minutes?: number;
+}
+
+export interface NutritionLogRead {
+  id: string;
+  food_id: string | null;
+  food_name: string;
+  category: string;
+  mood_context: string;
+  benefit_summary: string;
+  note: string | null;
+  created_at: string;
+}
+
+export interface NutritionLogCreateResponse extends NutritionLogRead {
+  recovery_feedback: string;
+  today_count: number;
+}
+
+export interface NutritionLogsListResponse {
+  logs: NutritionLogRead[];
+  today_count: number;
+  total_count: number;
+  summary_message: string;
+}
+

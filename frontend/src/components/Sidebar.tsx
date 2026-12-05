@@ -7,6 +7,7 @@ import {
   MessageSquareHeart,
   BookOpen,
   Smile,
+  Apple,
   Sparkles,
   Settings,
   LogOut,
@@ -23,6 +24,7 @@ export const Sidebar: React.FC = () => {
     { to: "/chat", label: t("nav.chat"), icon: MessageSquareHeart },
     { to: "/journal", label: t("nav.journal"), icon: BookOpen },
     { to: "/mood", label: t("nav.mood"), icon: Smile },
+    { to: "/nutrition", label: t("nav.nutrition"), icon: Apple },
     { to: "/resources", label: t("nav.resources"), icon: Sparkles },
   ];
 

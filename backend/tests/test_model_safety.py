@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from typing import Any
+
 import pytest
 from httpx import AsyncClient
 
@@ -13,7 +14,6 @@ from app.services.distress import (
     set_distress_model,
 )
 from app.services.emotion import (
-    classify_emotions_rule_based,
     predict_emotions,
     set_emotion_model,
 )

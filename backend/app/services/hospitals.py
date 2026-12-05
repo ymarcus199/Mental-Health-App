@@ -29,7 +29,7 @@ OVERPASS_MIRRORS = [
     "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 ]
 
-USER_AGENT = "MannSaathi/1.0 (student project; contact: student-support@mannsaathi.org)"
+USER_AGENT = "Sahaay/1.0 (student project; contact: student-support@sahaay.org)"
 OVERPASS_TIMEOUT_SECONDS = 3.5
 MAX_TOTAL_OVERPASS_TIME = 8.0
 CACHE_TTL_SECONDS = 600.0  # 10 minutes

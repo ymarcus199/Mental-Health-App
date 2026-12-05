@@ -49,4 +49,5 @@ coverage.xml
 # Scratch & Temporary
 scratch/
 *.zip
+scripts/.server_pids.json
 

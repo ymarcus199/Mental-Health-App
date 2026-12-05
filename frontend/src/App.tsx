@@ -1,6 +1,7 @@
-import React, { Suspense, lazy } from "react";
+import React, { Suspense, lazy, useEffect } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { useTranslation } from "react-i18next";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import { SOSProvider } from "./context/SOSContext";
 import { AppShell } from "./components/AppShell";
@@ -13,6 +14,9 @@ const JournalPage = lazy(() =>
   import("./pages/JournalPage").then((m) => ({ default: m.JournalPage }))
 );
 const MoodPage = lazy(() => import("./pages/MoodPage").then((m) => ({ default: m.MoodPage })));
+const NutritionWellnessPage = lazy(() =>
+  import("./pages/NutritionWellnessPage").then((m) => ({ default: m.NutritionWellnessPage }))
+);
 const ResourcesPage = lazy(() =>
   import("./pages/ResourcesPage").then((m) => ({ default: m.ResourcesPage }))
 );
@@ -41,13 +45,21 @@ const queryClient = new QueryClient({
   },
 });
 
+const TitleUpdater: React.FC = () => {
+  const { t } = useTranslation();
+  useEffect(() => {
+    document.title = t("common.appName");
+  }, [t]);
+  return null;
+};
+
 const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { isAuthenticated, isLoading } = useAuth();
 
   if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-400 text-sm">
-        Loading Mann Saathi...
+        Loading Sahaay...
       </div>
     );
   }
@@ -63,6 +75,7 @@ export const App: React.FC = () => {
   return (
     <QueryClientProvider client={queryClient}>
       <AuthProvider>
+        <TitleUpdater />
         <SOSProvider>
           <BrowserRouter>
             <Routes>
@@ -84,6 +97,7 @@ export const App: React.FC = () => {
                 <Route path="chat" element={<ChatPage />} />
                 <Route path="journal" element={<JournalPage />} />
                 <Route path="mood" element={<MoodPage />} />
+                <Route path="nutrition" element={<NutritionWellnessPage />} />
                 <Route path="resources" element={<ResourcesPage />} />
                 <Route path="screening/:type" element={<ScreeningPage />} />
                 <Route path="settings" element={<SettingsPage />} />

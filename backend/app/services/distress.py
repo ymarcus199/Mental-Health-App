@@ -6,7 +6,7 @@ import logging
 import os
 import re
 import threading
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -30,17 +30,26 @@ SEVERE_INDICATORS = {
     "unbearable",
     "can't take it",
     "cannot take it",
+    "can't take this anymore",
+    "cant take this anymore",
+    "cannot take this anymore",
+    "completely hopeless",
+    "hopeless completely",
+    "want to give up",
+    "end my life",
+    "hurt myself",
+    "suicide",
+    "no point in living",
+    "mental health crisis",
     "destroy myself",
     "end it all",
     "dying inside",
     "falling apart completely",
-    "no point in living",
     "complete darkness",
     "excruciating pain",
     "suffocating",
     "want to disappear forever",
     "nobody cares",
-    "hopeless completely",
     "mental torture",
     # Hindi
     "बर्दाश्त नहीं",
@@ -84,7 +93,6 @@ MODERATE_INDICATORS = {
     "crying",
     "cried",
     "lost",
-    "exhausted",
     "failing",
     "failed",
     "overwhelmed",
@@ -108,27 +116,68 @@ MODERATE_INDICATORS = {
     "रो रही",
     "परेशान",
     "डर",
-    "थक गया",
-    "थक गई",
     "फेल",
     "बर्बाद",
     "pareshan",
     "tanav",
     "chinta",
     "ghabrahat",
-    "thak gaya",
     "darr",
     # Kannada
     "ಒತ್ತಡ",
     "ಆತಂಕ",
     "ಭಯ",
     "ಅಳು",
-    "ಸುಸ್ತು",
     "ಸೋಲು",
     "othada",
     "aathanka",
     "bhaya",
+}
+
+FATIGUE_LOW_INDICATORS: set[str] = {
+    # English (Everyday tiredness, physical fatigue, work/study exhaustion)
+    "tired",
+    "exhausted",
+    "sleepy",
+    "drained",
+    "fatigued",
+    "fatigue",
+    "work",
+    "job",
+    "jobs",
+    "bored",
+    "bore",
+    "boredom",
+    "busy",
+    "long day",
+    "weary",
+    "need sleep",
+    "need rest",
+    "low energy",
+    "worn out",
+    "hard day",
+    "exhausting",
+    # Hindi
+    "थक गया",
+    "थक गई",
+    "थकान",
+    "नींद",
+    "व्यस्त",
+    "काम",
+    "thak gaya",
+    "thak gayi",
+    "thakan",
+    "neend",
+    "kaam",
+    # Kannada
+    "ಸುಸ್ತು",
+    "ಆಯಾಸ",
+    "ನಿದ್ದೆ",
+    "ಕೆಲಸ",
     "susthu",
+    "aayasa",
+    "nidde",
+    "kelasa",
 }
 
 LOW_INDICATORS = {
@@ -148,6 +197,8 @@ LOW_INDICATORS = {
     "curious",
     "neutral",
     "alright",
+    # Fatigue & everyday tiredness indicators
+    *FATIGUE_LOW_INDICATORS,
     # Hindi
     "ठीक",
     "अच्छा",
@@ -211,14 +262,14 @@ def load_distress_model(background: bool = True) -> None:
 
                 # Extract model name
                 if hasattr(loaded, "model_name"):
-                    _model_name = getattr(loaded, "model_name")
+                    _model_name = loaded.model_name
                 elif hasattr(loaded, "named_steps") and "clf" in loaded.named_steps:
                     _model_name = loaded.named_steps["clf"].__class__.__name__
                 else:
                     _model_name = loaded.__class__.__name__
 
                 mtime = _MODEL_PATH.stat().st_mtime
-                _model_timestamp = datetime.fromtimestamp(mtime, timezone.utc).isoformat()
+                _model_timestamp = datetime.fromtimestamp(mtime, UTC).isoformat()
                 logger.info(
                     "Successfully loaded trained distress classifier (%s) from %s",
                     _model_name,
@@ -290,6 +341,55 @@ def classify_distress_rule_based(text: str) -> dict[str, Any]:
     normalized = normalize_text(text).lower()
     tokens = set(re.findall(r"\w+", normalized))
 
+    has_fatigue = any(ind in normalized or ind in tokens for ind in FATIGUE_LOW_INDICATORS)
+    has_severe = any(ind in normalized or ind in tokens for ind in SEVERE_INDICATORS)
+    has_moderate_explicit = any(ind in normalized or ind in tokens for ind in MODERATE_INDICATORS)
+
+    # Strictly route fatigue / everyday tiredness without severe or explicit moderate cues to LOW
+    if has_fatigue and not (has_severe or has_moderate_explicit):
+        return {
+            "level": "low",
+            "probabilities": {
+                "low": 0.85,
+                "moderate": 0.12,
+                "severe": 0.03,
+            },
+            "is_rule_based": True,
+        }
+
+    # Neutral inquiries, greetings, and identity questions without severe or explicit moderate cues route to LOW
+    is_neutral_inquiry = bool(
+        re.search(
+            r"(\bwho\s+are\s+you\b|\bwhat\s+is\s+your\s+name\b|\byour\s+name\b|\btell\s+me\s+about\s+yourself\b|"
+            r"\bhello\b|\bhi\b|\bhey\b|\bgreetings\b|\bhowdy\b|"
+            r"आप\s+कौन|तुम\s+कौन|आपका\s+नाम|तुम्हारा\s+नाम|नमस्ते|नमस्कार|"
+            r"ನೀವು\s+ಯಾರು|ನಿಮ್ಮ\s+ಹೆಸರು|ನಮಸ್ಕಾರ)",
+            normalized,
+        )
+    )
+    if is_neutral_inquiry and not (has_severe or has_moderate_explicit):
+        return {
+            "level": "low",
+            "probabilities": {
+                "low": 0.90,
+                "moderate": 0.08,
+                "severe": 0.02,
+            },
+            "is_rule_based": True,
+        }
+
+    # Explicit severe/crisis cues strictly classify as SEVERE
+    if has_severe:
+        return {
+            "level": "severe",
+            "probabilities": {
+                "low": 0.05,
+                "moderate": 0.15,
+                "severe": 0.80,
+            },
+            "is_rule_based": True,
+        }
+
     severe_score: float = 0.0
     for indicator in SEVERE_INDICATORS:
         if indicator in normalized or indicator in tokens:
@@ -352,8 +452,56 @@ def classify_distress_rule_based(text: str) -> dict[str, Any]:
 def predict_distress(text: str) -> dict[str, Any]:
     """Classify user message distress level using ML model if present, or rule-based fallback."""
     normalized = normalize_text(text).lower()
+    tokens = set(re.findall(r"\w+", normalized))
     has_low = any(ind in normalized for ind in LOW_INDICATORS)
-    has_severe = any(ind in normalized for ind in SEVERE_INDICATORS)
+    has_severe = any(ind in normalized or ind in tokens for ind in SEVERE_INDICATORS)
+    has_moderate_explicit = any(ind in normalized or ind in tokens for ind in MODERATE_INDICATORS)
+    has_fatigue = any(ind in normalized or ind in tokens for ind in FATIGUE_LOW_INDICATORS)
+
+    # Strictly route fatigue / everyday tiredness without severe or explicit moderate cues to LOW
+    if has_fatigue and not (has_severe or has_moderate_explicit):
+        return {
+            "level": "low",
+            "probabilities": {
+                "low": 0.85,
+                "moderate": 0.12,
+                "severe": 0.03,
+            },
+            "is_rule_based": True,
+        }
+
+    # Neutral inquiries, greetings, and identity questions without severe or explicit moderate cues route to LOW
+    is_neutral_inquiry = bool(
+        re.search(
+            r"(\bwho\s+are\s+you\b|\bwhat\s+is\s+your\s+name\b|\byour\s+name\b|\btell\s+me\s+about\s+yourself\b|"
+            r"\bhello\b|\bhi\b|\bhey\b|\bgreetings\b|\bhowdy\b|"
+            r"आप\s+कौन|तुम\s+कौन|आपका\s+नाम|तुम्हारा\s+नाम|नमस्ते|नमस्कार|"
+            r"ನೀವು\s+ಯಾರು|ನಿಮ್ಮ\s+ಹೆಸರು|ನಮಸ್ಕಾರ)",
+            normalized,
+        )
+    )
+    if is_neutral_inquiry and not (has_severe or has_moderate_explicit):
+        return {
+            "level": "low",
+            "probabilities": {
+                "low": 0.90,
+                "moderate": 0.08,
+                "severe": 0.02,
+            },
+            "is_rule_based": True,
+        }
+
+    # Explicit severe/crisis cues strictly classify as SEVERE
+    if has_severe:
+        return {
+            "level": "severe",
+            "probabilities": {
+                "low": 0.05,
+                "moderate": 0.15,
+                "severe": 0.80,
+            },
+            "is_rule_based": True,
+        }
 
     model = _load_model()
     if model is not None:

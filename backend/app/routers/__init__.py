@@ -9,6 +9,7 @@ from app.routers.hospitals import router as hospitals_router
 from app.routers.journal import router as journal_router
 from app.routers.me import router as me_router
 from app.routers.mood import router as mood_router
+from app.routers.nutrition import router as nutrition_router
 from app.routers.resources import router as resources_router
 from app.routers.screening import router as screening_router
 
@@ -17,6 +18,7 @@ __all__ = [
     "me_router",
     "chat_router",
     "mood_router",
+    "nutrition_router",
     "journal_router",
     "screening_router",
     "resources_router",

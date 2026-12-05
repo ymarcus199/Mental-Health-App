@@ -338,7 +338,7 @@ async function runE2E() {
         await page.waitForTimeout(2000);
 
         // Verify returned to Welcome
-        const welcomeHeading = page.getByText(/Mann Saathi/i).first();
+        const welcomeHeading = page.getByText(/Sahaay/i).first();
         const isBackOnWelcome = await welcomeHeading.isVisible();
         console.log(`[${vp.name}] Account deleted. Returned to Welcome page: ${isBackOnWelcome}`);
 

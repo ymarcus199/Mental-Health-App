@@ -24,7 +24,7 @@ export const SettingsPage: React.FC = () => {
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = `mann_saathi_data_export_${new Date().toISOString().split("T")[0]}.json`;
+      link.download = `sahaay_data_export_${new Date().toISOString().split("T")[0]}.json`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);

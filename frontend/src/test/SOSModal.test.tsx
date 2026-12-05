@@ -1,5 +1,5 @@
 import React from "react";
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import { SOSModal } from "../components/SOSModal";
 import { SOSProvider, useSOS } from "../context/SOSContext";
@@ -15,6 +15,10 @@ const TestTrigger: React.FC = () => {
 };
 
 describe("SOSModal Critical Safety Component", () => {
+  beforeEach(() => {
+    vi.restoreAllMocks();
+  });
+
   it("does not render when closed", () => {
     render(
       <AuthProvider>
@@ -73,6 +77,103 @@ describe("SOSModal Critical Safety Component", () => {
 
     await waitFor(() => {
       expect(screen.queryByText(/You Are Not Alone/i)).not.toBeInTheDocument();
+    });
+  });
+
+  it("triggers geolocation and renders sorted facilities with distance, phone, and directions", async () => {
+    // Mock navigator.geolocation with Bengaluru coordinates (near NIMHANS)
+    const mockGeolocation = {
+      getCurrentPosition: vi.fn((success) => {
+        success({
+          coords: {
+            latitude: 12.9392,
+            longitude: 77.5959,
+          },
+        });
+      }),
+    };
+    Object.defineProperty(global.navigator, "geolocation", {
+      value: mockGeolocation,
+      configurable: true,
+      writable: true,
+    });
+
+    render(
+      <AuthProvider>
+        <SOSProvider>
+          <TestTrigger />
+          <SOSModal />
+        </SOSProvider>
+      </AuthProvider>
+    );
+
+    fireEvent.click(screen.getByText("Open SOS"));
+
+    // Find and click the "Find Nearby Medical & Psychiatric Facilities" button
+    const findHospitalsBtn = screen.getByRole("button", {
+      name: /Find Nearby Medical & Psychiatric Facilities/i,
+    });
+    fireEvent.click(findHospitalsBtn);
+
+    // Geolocation called
+    expect(mockGeolocation.getCurrentPosition).toHaveBeenCalled();
+
+    // Results rendered with nearest facility (NIMHANS)
+    await waitFor(() => {
+      expect(
+        screen.getByText("NIMHANS (National Institute of Mental Health & Neurosciences)")
+      ).toBeInTheDocument();
+      expect(screen.getByText(/0 km away/i)).toBeInTheDocument();
+    });
+
+    // Verify Directions link
+    const directionsLinks = screen.getAllByRole("link", { name: /Get Directions/i });
+    expect(directionsLinks.length).toBeGreaterThan(0);
+    expect(directionsLinks[0]).toHaveAttribute("href", expect.stringContaining("google.com/maps/dir"));
+  });
+
+  it("handles geolocation rejection gracefully without displaying any error boxes", async () => {
+    // Mock geolocation rejection
+    const mockFailingGeo = {
+      getCurrentPosition: vi.fn((_success, error) => {
+        error({ code: 1, message: "User denied Geolocation" });
+      }),
+    };
+    Object.defineProperty(global.navigator, "geolocation", {
+      value: mockFailingGeo,
+      configurable: true,
+      writable: true,
+    });
+
+    render(
+      <AuthProvider>
+        <SOSProvider>
+          <TestTrigger />
+          <SOSModal />
+        </SOSProvider>
+      </AuthProvider>
+    );
+
+    fireEvent.click(screen.getByText("Open SOS"));
+
+    const findHospitalsBtn = screen.getByRole("button", {
+      name: /Find Nearby Medical & Psychiatric Facilities/i,
+    });
+    fireEvent.click(findHospitalsBtn);
+
+    // Check that NO error box is displayed
+    expect(screen.queryByText(/temporarily unavailable/i)).not.toBeInTheDocument();
+
+    // Verify campus city chips are visible and clickable
+    expect(screen.getByText("Bengaluru")).toBeInTheDocument();
+    expect(screen.getByText("New Delhi")).toBeInTheDocument();
+    expect(screen.getByText("Mumbai")).toBeInTheDocument();
+
+    // Clicking a city chip immediately displays facilities
+    fireEvent.click(screen.getByText("New Delhi"));
+
+    await waitFor(() => {
+      expect(screen.getByText(/AIIMS New Delhi/i)).toBeInTheDocument();
     });
   });
 });

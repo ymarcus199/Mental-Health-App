@@ -9,6 +9,7 @@ import {
   ExternalLink,
   ClipboardCheck,
   BookOpen,
+  Apple,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { getResources } from "../api/resources";
@@ -75,7 +76,7 @@ export const ResourcesPage: React.FC = () => {
           <span>{t("resources.assessmentsHeading")}</span>
         </h3>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {/* PHQ-9 Card */}
           <div className="bg-gradient-to-br from-blue-50 to-indigo-50/70 border border-blue-200 rounded-3xl p-5 shadow-xs flex flex-col justify-between space-y-4">
             <div>
@@ -121,7 +122,7 @@ export const ResourcesPage: React.FC = () => {
           </div>
 
           {/* Interactive Breathing Exercise Card */}
-          <div className="bg-gradient-to-br from-amber-50 to-teal-50/60 border border-teal-200 rounded-3xl p-5 shadow-xs flex flex-col justify-between space-y-4 md:col-span-2 lg:col-span-1">
+          <div className="bg-gradient-to-br from-amber-50 to-teal-50/60 border border-teal-200 rounded-3xl p-5 shadow-xs flex flex-col justify-between space-y-4">
             <div>
               <span className="text-[10px] font-bold text-teal-700 bg-teal-100/80 px-2.5 py-0.5 rounded-full border border-teal-200">
                 Instant Relief
@@ -140,6 +141,29 @@ export const ResourcesPage: React.FC = () => {
               className="w-full py-2.5 px-4 bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs rounded-xl touch-target shadow-xs transition-colors text-center"
             >
               {t("resources.openBreathingTool")}
+            </button>
+          </div>
+
+          {/* Mood-Based Nutrition & Food Recovery Card */}
+          <div className="bg-gradient-to-br from-emerald-50 to-lime-50/60 border border-emerald-200 rounded-3xl p-5 shadow-xs flex flex-col justify-between space-y-4">
+            <div>
+              <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100/80 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                {t("nutrition.quickCardBadge")}
+              </span>
+              <h4 className="font-bold text-slate-900 text-base mt-2 flex items-center gap-2">
+                <Apple className="w-4 h-4 text-emerald-600" />
+                <span>{t("nutrition.quickCardTitle")}</span>
+              </h4>
+              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                {t("nutrition.quickCardDesc")}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => navigate("/nutrition")}
+              className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl touch-target shadow-xs transition-colors text-center"
+            >
+              {t("nutrition.openTracker")}
             </button>
           </div>
         </div>

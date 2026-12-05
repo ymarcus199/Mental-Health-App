@@ -1,9 +1,9 @@
 {
   "crisis": {
     "en": [
-      "I hear how overwhelming things are right now, and I care deeply about your safety. You don't have to carry this alone. Please connect with someone who can support you right away — free, confidential help is available right now.",
-      "It sounds like you are going through an immense amount of pain. Please know that your life matters, and support is available this very moment. Reach out to the helplines below — they are ready to listen and help you through this.",
-      "Thank you for sharing this with me. What you're feeling is heavy, but you are not alone in this moment. Please reach out to one of the trusted support services below immediately. People who understand are waiting to help."
+      "Hopelessness can trick your mind into believing tomorrow cannot be different, and I am so sorry you are hurting this much. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
+      "I hear how overwhelming things are right now, and I care deeply about your safety. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
+      "It sounds like you are going through an immense amount of pain. Please know that your life matters, and support is available this very moment. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now."
     ],
     "hi": [
       "मैं समझ सकता हूँ कि आप इस समय कितनी भारी तकलीफ से गुजर रहे हैं, और आपकी सुरक्षा बहुत महत्वपूर्ण है। आपको यह दर्द अकेले सहने की जरूरत नहीं है। कृपया नीचे दिए गए हेल्पलाइन नंबरों पर तुरंत संपर्क करें — वे आपकी मदद के लिए 24 घंटे उपलब्ध हैं।",
@@ -742,7 +742,7 @@
           "Even when your mind is telling you there is no way forward, people who specialize in mental health can help you find daylight.",
           "Please stay connected. You matter to this world, and there is help ready for you this very second.",
           "Take a pause and tap the Helpline button to speak with someone who cares.",
-          "Hopelessness can trick your mind into believing tomorrow cannot be different. Please let someone walk with you today.",
+          "Hopelessness can trick your mind into believing tomorrow cannot be different, and I am so sorry you are hurting this much. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
           "Reach out right now to Tele-MANAS (14416) or Vandrevala Foundation (9999-666-555) — people who genuinely care are waiting."
         ],
         "hi": [
@@ -770,34 +770,43 @@
     "tired": {
       "low": {
         "en": [
-          "College fatigue is real. When was the last time you had a truly restful night of sleep?",
-          "Give yourself permission to do the bare minimum and rest tonight.",
-          "Physical tiredness often mimics emotional sadness. Have you eaten nourishing food today?",
-          "Can you take a 20-minute power nap or just close your eyes without any screens?",
-          "Rest is not a reward you have to earn; it is an essential human need.",
-          "Listen to your body when it asks for rest. Don't fight the fatigue.",
-          "I'm here for a gentle chat whenever you're awake, but don't hesitate to sleep if you need to.",
-          "College life demands so much cognitive energy. It's totally fine to turn off for a bit."
+          "It sounds like work was truly demanding and took a lot of energy out of you today. Make sure to step away from all tasks, hydrate, and give yourself a well-deserved break tonight. You did great getting through it all—how are you planning to unwind this evening?",
+          "Work and daily tasks can really take a toll on both your body and mind. Please make sure to step away from your desk, stretch, and let yourself disconnect completely. What is one small, comforting thing you can do for yourself right now?",
+          "You put in a lot of hard work today and it's completely natural to feel wiped out. Give yourself full permission to do the bare minimum and recharge with a comforting meal tonight. Take it easy—you've more than earned this downtime.",
+          "Fatigue from a demanding day is very real and deserves your full care. Stepping away from screens and taking a gentle pause can work wonders to help you reset. When was the last time you had a truly restful evening just for yourself?",
+          "I can hear how exhausted you are after handling everything on your plate today. Tonight, give yourself permission to set aside all to-dos and just let your body rest. You've done plenty for today, so how about an early night of good sleep?",
+          "Heavy tiredness from hours of focused work can really drain your energy by the end of the day. Take a moment to drink a cool glass of water and have something nourishing to eat. How are you feeling physically right now?",
+          "It sounds like your brain and body are asking for a much-needed break from your tasks. A 20-minute power nap or simply closing your eyes without any screens can make a world of difference. Would you like to set everything aside and rest for a bit?",
+          "Long hours of effort definitely catch up with us by the end of the day. Remember that rest is not a reward you have to earn, but an essential need your body deserves right now. Be gentle with yourself tonight and take all the time you need to recharge.",
+          "Your body is sending clear signals that it's time to pause after a long stretch of work. Don't fight the fatigue; instead, cozy up with a warm blanket and let yourself drift into rest. I'm right here if you want a quiet chat, but sleep always comes first.",
+          "It takes a lot out of anyone to push through a packed day of work and responsibilities. Let tonight be about unwinding without any pressure to be productive or check off more boxes. You made it through the day, and that alone is something to feel good about.",
+          "A full day of work and duties demands so much mental and physical energy. It is completely fine to turn off all notifications and just let your mind unwind freely. How would you like to spend this quiet time tonight?"
         ],
         "hi": [
-          "कॉलेज की भागदौड़ में थकान होना लाजिमी है। पिछली बार आपने अच्छी नींद कब ली थी?",
-          "आज रात खुद को पूरी तरह आराम करने की छूट दीजिए।",
-          "शारीरिक थकान से भी मन कभी-कभी उदास लगने लगता है। क्या आपने अच्छा खाना खाया है?",
-          "क्या आप 20 मिनट की एक छोटी सी झपकी ले सकते हैं? स्क्रीन बंद करके आंखें मूंद लें।",
-          "आराम करना कोई इनाम नहीं है जिसे कमाना पड़े, यह शरीर की बुनियादी जरूरत है।",
-          "अपने शरीर की आवाज सुनिए और खुद को पर्याप्त विश्राम दीजिए।",
-          "कॉलेज का जीवन बहुत ऊर्जा मांगता है। थोड़ी देर के लिए सब कुछ बंद करके आराम करना ठीक है।",
-          "शाम को जल्दी सो जाने की योजना बनाएं ताकि शरीर को आराम मिल सके।"
+          "लगता है आज काम में काफी थकान और भागदौड़ भरा दिन रहा। थोड़ा पानी पीजिए, स्क्रीन से दूर होइए और अपने पसंदीदा गानों के साथ मन हल्का कीजिए। आपने आज बहुत मेहनत की है, अब पूरी तरह आराम कीजिए।",
+          "लगातार काम और भागदौड़ से शरीर और दिमाग दोनों का थक जाना स्वाभाविक है। कुछ देर के लिए काम छोड़िए और खुद को एक अच्छी चाय या पसंदीदा नाश्ते से तरोताजा कीजिए। क्या आप आज शाम थोड़ा जल्दी आराम कर सकते हैं?",
+          "आज आपने पूरे दिन बहुत परिश्रम किया है और थकान होना लाजिमी है। शाम को खुद को किसी भी तरह का काम न करने की पूरी छूट दीजिए। रात को अच्छी नींद लीजिए ताकि सुबह नई ऊर्जा मिल सके।",
+          "दिनभर की भागदौड़ और जिम्मेदारियों से थकान होना बिल्कुल स्वाभाविक है। थोड़ा रुककर गहरी सांस लीजिए और अपनी आंखों को स्क्रीन से आराम दीजिए। पिछली बार आपने बिना किसी चिंता के सुकून से कब विश्राम किया था?",
+          "मैं समझ सकता हूँ कि आज काम निपटाते-निपटाते आप काफी थक चुके हैं। आज रात खुद को पूरी तरह आराम करने और फोन को दूर रखने की छूट दीजिए। आप पर्याप्त मेहनत कर चुके हैं, अब बस सुकून से सो जाइए।",
+          "लगातार मेहनत करने के बाद शारीरिक थकान से मन भी कभी-कभी भारी लगने लगता है। एक गिलास ठंडा पानी पिएं और कुछ पौष्टिक खाना खाकर शरीर को ताकत दें। आप अभी शारीरिक रूप से कैसा महसूस कर रहे हैं?",
+          "ऐसा लग रहा है कि आपके शरीर और दिमाग को तुरंत एक छोटे ब्रेक की जरूरत है। 20 मिनट की एक छोटी सी झपकी या बस आंखें मूंदकर लेटना बहुत ताजगी दे सकता है। क्या आप थोड़ी देर के लिए सब कुछ किनारे रखकर लेट सकते हैं?",
+          "दिनभर काम करने के बाद आराम करना कोई इनाम नहीं है जिसे कमाना पड़े, यह शरीर की बुनियादी जरूरत है। आज रात खुद पर कोई दबाव न डालें और जितना हो सके आराम करें। अपनी सेहत का ध्यान रखिए, यही सबसे जरूरी है।",
+          "आपका शरीर साफ संकेत दे रहा है कि अब काम रोकने और आराम करने का वक्त आ गया है। थकान से लड़ने के बजाय बिस्तर पर लेट जाइए और नींद को आने दीजिए। अगर बात करने का मन हो तो मैं यहीं हूँ, लेकिन नींद सबसे पहले है।",
+          "काम और जिम्मेदारियों का बोझ दिमाग से काफी ऊर्जा खींच लेता है। थोड़ी देर के लिए सभी काम बंद करके मनपसंद संगीत सुनना बिल्कुल ठीक रहेगा। आज रात आप खुद को खुश करने के लिए क्या करने वाले हैं?",
+          "शाम को जल्दी सो जाने की योजना बनाएं ताकि शरीर को भरपूर आराम मिल सके। आपने आज का दिन सफलतापूर्वक पूरा कर लिया है, इसके लिए खुद की सराहना कीजिए। कल का दिन नया होगा, आज बस शांति से सो जाइए।"
         ],
         "kn": [
-          "ಕಾಲೇಜಿನ ನಿರಂತರ ಓಡಾಟದಲ್ಲಿ ದಣಿವಾಗುವುದು ಸಹಜ. ಕೊನೆಯ ಬಾರಿಗೆ ನೀವು ನೆಮ್ಮದಿಯ ನಿದ್ದೆ ಮಾಡಿದ್ದು ಯಾವಾಗ?",
-          "ಇಂದು ರಾತ್ರಿ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ಬದಿಗಿಟ್ಟು ಪೂರ್ಣ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
-          "ದೈಹಿಕ ಆಯಾಸದಿಂದಲೂ ಮನಸ್ಸಿಗೆ ಬೇಸರವಾಗಬಹುದು. ಪೌಷ್ಟಿಕ ಆಹಾರ ಸೇವಿಸಿದ್ದೀರಾ?",
-          "ಮೊಬೈಲ್ ಪಕ್ಕಕ್ಕಿಟ್ಟು 20 ನಿಮಿಷಗಳ ಕಾಲ ಕಣ್ಣುಮುಚ್ಚಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
-          "ವಿಶ್ರಾಂತಿಯು ದೇಹಕ್ಕೆ ಅತ್ಯಗತ್ಯವಾದ ಅಗತ್ಯತೆಯಾಗಿದೆ, ಅದನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ.",
-          "ನಿಮ್ಮ ದೇಹ ವಿಶ್ರಾಂತಿ ಕೇಳಿದಾಗ ಅದಕ್ಕೆ ಮನ್ನಣೆ ನೀಡಿ.",
-          "ಕಾಲೇಜು ದಿನಚರಿಯು ಹೆಚ್ಚಿನ ಶಕ್ತಿಯನ್ನು ಬೇಡುತ್ತದೆ. ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಅಗತ್ಯ.",
-          "ರಾತ್ರಿ ಬೇಗ ಮಲಗಲು ಯೋಜಿಸಿ, ದೇಹಕ್ಕೆ ಸಾಕಷ್ಟು ನಿದ್ರೆ ಸಿಗಲಿ."
+          "ಇಂದು ಕೆಲಸದಿಂದಾಗಿ ನೀವು ಸಾಕಷ್ಟು ದಣಿದಿದ್ದೀರಿ ಎಂದು ತಿಳಿಯುತ್ತದೆ. ಕೆಲಸವನ್ನು ಬದಿಗಿಟ್ಟು ಸ್ವಲ್ಪ ತಣ್ಣೀರು ಕುಡಿಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ಮೆಚ್ಚಿನ ಹಾಡುಗಳನ್ನು ಕೇಳಿ. ಇಂದು ನೀವು ಕಷ್ಟಪಟ್ಟು ಕೆಲಸ ಮಾಡಿದ್ದೀರಿ, ಈ ಸಂಜೆ ಪೂರ್ಣವಾಗಿ ನಿರಾಳವಾಗಿರಿ.",
+          "ನಿರಂತರ ಕೆಲಸದ ಒತ್ತಡವು ದೇಹ ಮತ್ತು ಮನಸ್ಸು ಎರಡರ ಮೇಲೂ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ. ಸ್ವಲ್ಪ ಸಮಯ ಲ್ಯಾಪ್‌ಟಾಪ್/ಮೊಬೈಲ್‌ನಿಂದ ದೂರವಿದ್ದು ಕಣ್ಣುಗಳಿಗೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ಇವತ್ತು ರಾತ್ರಿ ಬೇಗ ಮಲಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?",
+          "ಇಂದು ನೀವು ಸಾಕಷ್ಟು ಶ್ರಮಪಟ್ಟಿದ್ದೀರಿ, ದಣಿವಾಗುವುದು ತೀರಾ ಸಹಜ. ಈ ಸಂಜೆ ಯಾವುದೇ ಕೆಲಸವನ್ನು ಮಾಡದೆ ಕೇವಲ ನಿಮ್ಮ ವಿಶ್ರಾಂತಿಗೆ ಸಮಯ ಮೀಸಲಿಡಿ. ನೆಮ್ಮದಿಯ ನಿದ್ದೆ ಮಾಡಿ ನಿಮ್ಮ ಶಕ್ತಿಯನ್ನು ಮರಳಿ ಪಡೆಯಿರಿ.",
+          "ದಿನವಿಡೀ ಕೆಲಸದ ಒತ್ತಡದಲ್ಲಿ ಓಡಾಡಿ ದಣಿವಾಗುವುದು ಸಹಜ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಆರಾಮವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಿ. ಕೊನೆಯ ಬಾರಿಗೆ ನೀವು ಯಾವುದೇ ಚಿಂತೆಯಿಲ್ಲದೆ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದು ಯಾವಾಗ?",
+          "ಇಂದು ನಿಮ್ಮ ಮೇಲಿದ್ದ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ಮುಗಿಸಿ ನೀವು ದಣಿದಿದ್ದೀರಿ ಎಂದು ನಾನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಲ್ಲೆ. ಇಂದು ರಾತ್ರಿ ಎಲ್ಲಾ ಚಿಂತೆಗಳನ್ನು ಪಕ್ಕಕ್ಕಿಟ್ಟು ದೇಹಕ್ಕೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ದಿನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮುಗಿಸಿದ್ದೀರಿ, ಈಗ ಶಾಂತವಾಗಿ ನಿದ್ರಿಸಿ.",
+          "ನಿರಂತರ ಶ್ರಮದಿಂದಾಗಿ ದೈಹಿಕ ಆಯಾಸವು ಮಾನಸಿಕವಾಗಿಯೂ ಆಯಾಸವನ್ನು ಉಂಟುಮಾಡಬಹುದು. ಸ್ವಲ್ಪ ನೀರು ಕುಡಿದು ಪೌಷ್ಟಿಕ ಆಹಾರವನ್ನು ಸೇವಿಸಿ. ನೀವು ಈಗ ದೈಹಿಕವಾಗಿ ಹೇಗಿದ್ದೀರಿ?",
+          "ನಿಮ್ಮ ದೇಹ ಮತ್ತು ಮನಸ್ಸು ಒಂದು ಸಣ್ಣ ವಿಶ್ರಾಂತಿಯನ್ನು ಬೇಡುತ್ತಿವೆ. 20 ನಿಮಿಷಗಳ ಕಾಲ ಕಣ್ಣುಮುಚ್ಚಿ ಮಲಗುವುದು ನಿಮಗೆ ಹೊಸ ಚೈತನ್ಯವನ್ನು ನೀಡುತ್ತದೆ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲವನ್ನೂ ಬದಿಗಿಟ್ಟು ವಿಶ್ರಾಂತಿ ಪಡೆಯುವಿರಾ?",
+          "ದಿನವಿಡೀ ಶ್ರಮಪಟ್ಟ ನಂತರ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ನಿಮ್ಮ ಹಕ್ಕು. ಇಂದು ರಾತ್ರಿ ಯಾವುದೇ ಒತ್ತಡವಿಲ್ಲದೆ ಆರಾಮವಾಗಿರಿ. ನಿಮ್ಮ ಆರೋಗ್ಯವೇ ಮೊದಲ ಆದ್ಯತೆಯಾಗಿದೆ.",
+          "ನಿಮ್ಮ ದೇಹ ವಿಶ್ರಾಂತಿ ಕೇಳಿದಾಗ ಅದಕ್ಕೆ ಪೂರ್ಣ ಮನ್ನಣೆ ನೀಡಿ. ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಬೆಚ್ಚನೆಯ ಹಾಸಿಗೆಯ ಮೇಲೆ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. ನಿದ್ರೆ ಎಲ್ಲಕ್ಕಿಂತ ಮುಖ್ಯವಾಗಿದೆ.",
+          "ದೈನಂದಿನ ಕೆಲಸದ ಜವಾಬ್ದಾರಿಗಳು ಹೆಚ್ಚಿನ ಮಾನಸಿಕ ಶಕ್ತಿಯನ್ನು ಬೇಡುತ್ತವೆ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲಾ ಜವಾಬ್ದಾರಿಗಳನ್ನು ಬದಿಗಿಟ್ಟು ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಅಗತ್ಯ. ಇಂದು ನೀವು ಮಾಡಿರುವ ಕೆಲಸಕ್ಕೆ ನೀವೇ ಅಭಿನಂದನೆ ಸಲ್ಲಿಸಿಕೊಳ್ಳಿ.",
+          "ರಾತ್ರಿ ಬೇಗ ಮಲಗಲು ಯೋಜಿಸಿ, ದೇಹಕ್ಕೆ ಸಾಕಷ್ಟು ನಿದ್ರೆ ಸಿಗಲಿ. ಇಂದಿನ ದಿನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮುಗಿಸಿದ್ದೀರಿ, ನಾಳೆ ಹೊಸ ಉತ್ಸಾಹದಿಂದ ಮುನ್ನಡೆಯಬಹುದು. ಈಗ ಶುಭ ನಿದ್ರೆ ಪಡೆಯಿರಿ."
         ]
       },
       "moderate": {

@@ -6,7 +6,7 @@ import logging
 import os
 import re
 import threading
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -173,23 +173,42 @@ EMOTION_KEYWORDS: dict[str, set[str]] = {
         "exhausted",
         "sleepy",
         "fatigue",
+        "fatigued",
         "drained",
         "burnout",
         "no energy",
+        "work",
+        "job",
+        "jobs",
+        "bored",
+        "bore",
+        "boredom",
+        "busy",
+        "long day",
+        "weary",
+        "worn out",
+        "hard day",
+        "exhausting",
         "थका",
         "थकी",
         "थकान",
         "नींद",
         "कमजोरी",
+        "काम",
+        "व्यस्त",
         "thaka",
         "thaki",
         "thakan",
         "neend",
+        "kaam",
         "ಸುಸ್ತು",
         "ಆಯಾಸ",
         "ನಿದ್ದೆ",
+        "ಕೆಲಸ",
         "susthu",
         "aayasa",
+        "nidde",
+        "kelasa",
     },
     "happy/calm": {
         "happy",
@@ -256,14 +275,14 @@ def load_emotion_model(background: bool = True) -> None:
 
                 # Extract model name
                 if hasattr(loaded, "model_name"):
-                    _model_name = getattr(loaded, "model_name")
+                    _model_name = loaded.model_name
                 elif hasattr(loaded, "named_steps") and "clf" in loaded.named_steps:
                     _model_name = loaded.named_steps["clf"].__class__.__name__
                 else:
                     _model_name = loaded.__class__.__name__
 
                 mtime = _MODEL_PATH.stat().st_mtime
-                _model_timestamp = datetime.fromtimestamp(mtime, timezone.utc).isoformat()
+                _model_timestamp = datetime.fromtimestamp(mtime, UTC).isoformat()
                 logger.info(
                     "Successfully loaded trained emotion classifier (%s) from %s",
                     _model_name,
@@ -365,13 +384,29 @@ def classify_emotions_rule_based(text: str) -> dict[str, Any]:
     # Filter detected emotions above threshold
     detected = [e for e, s in scores.items() if s >= 1.0]
     if not detected:
-        detected = (
-            ["happy/calm"] if any(k in normalized for k in ["ok", "fine", "chilling"]) else ["sad"]
-        )
+        if any(k in normalized for k in ["ok", "fine", "chilling", "good"]):
+            detected = ["happy/calm"]
+        elif any(k in normalized for k in EMOTION_KEYWORDS["tired"]):
+            detected = ["tired"]
+        else:
+            detected = ["sad"]
+
+    # If tiredness keywords are present without sadness keywords, ensure tired is prioritized
+    has_tired_kw = any(kw in normalized for kw in EMOTION_KEYWORDS["tired"])
+    has_sad_kw = any(kw in normalized for kw in EMOTION_KEYWORDS["sad"])
+    if has_tired_kw and not has_sad_kw:
+        if "sad" in detected:
+            detected.remove("sad")
+        if "tired" not in detected:
+            detected.append("tired")
 
     # Sort by score descending
     detected.sort(key=lambda e: scores[e], reverse=True)
-    primary = detected[0]
+    if has_tired_kw and not has_sad_kw and "tired" in detected:
+        detected.remove("tired")
+        detected.insert(0, "tired")
+
+    primary = detected[0] if detected else "tired"
 
     return {
         "emotions": detected,
@@ -388,10 +423,28 @@ def predict_emotions(text: str) -> dict[str, Any]:
             predictions = model.predict([text])[0]
             detected = [e for e, p in zip(ALL_EMOTIONS, predictions, strict=False) if p == 1]
             if not detected:
-                detected = ["sad"]
+                # Use rule-based keyword matching when ML model triggers no labels
+                rule_res = classify_emotions_rule_based(text)
+                detected = rule_res["emotions"]
+
+            # If user text expresses fatigue/tiredness without sadness keywords,
+            # ensure "tired" is primary and not mislabeled as "sad"
+            norm_text = normalize_text(text).lower()
+            has_tired_kw = any(kw in norm_text for kw in EMOTION_KEYWORDS["tired"])
+            has_sad_kw = any(kw in norm_text for kw in EMOTION_KEYWORDS["sad"])
+            if has_tired_kw and not has_sad_kw:
+                if "sad" in detected:
+                    detected.remove("sad")
+                if "tired" not in detected:
+                    detected.insert(0, "tired")
+                else:
+                    detected.remove("tired")
+                    detected.insert(0, "tired")
+
+            primary = detected[0] if detected else "tired"
             return {
                 "emotions": detected,
-                "primary_emotion": detected[0],
+                "primary_emotion": primary,
                 "is_rule_based": False,
             }
         except Exception as exc:

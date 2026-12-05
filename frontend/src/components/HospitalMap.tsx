@@ -26,7 +26,11 @@ export const HospitalMap: React.FC<HospitalMapProps> = ({ userLat, userLon, hosp
     try {
       // Clean up previous map instance
       if (mapInstanceRef.current) {
-        mapInstanceRef.current.remove();
+        try {
+          mapInstanceRef.current.remove();
+        } catch {
+          // Ignore Leaflet cleanup errors in headless/jsdom
+        }
         mapInstanceRef.current = null;
       }
 
@@ -71,7 +75,11 @@ export const HospitalMap: React.FC<HospitalMapProps> = ({ userLat, userLon, hosp
 
     return () => {
       if (mapInstanceRef.current) {
-        mapInstanceRef.current.remove();
+        try {
+          mapInstanceRef.current.remove();
+        } catch {
+          // Leaflet cleanup may fail in headless/JSDOM environments
+        }
         mapInstanceRef.current = null;
       }
     };

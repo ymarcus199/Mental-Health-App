@@ -1,4 +1,4 @@
-// Mann Saathi Service Worker
+// Sahaay Service Worker
 // Strictly caches static application assets ONLY. NEVER caches /api responses.
 
 const CACHE_NAME = 'mann-saathi-static-v1';

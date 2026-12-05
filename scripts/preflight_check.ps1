@@ -1,4 +1,4 @@
-# Mann Saathi - Preflight Check Script
+# Sahaay - Preflight Check Script
 # Verifies system readiness before live viva presentations or demos
 
 $ErrorActionPreference = "Continue"
@@ -7,7 +7,7 @@ $ProjectDir = Split-Path -Parent $ScriptDir
 Set-Location $ProjectDir
 
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "    Mann Saathi Demo Preflight Check      " -ForegroundColor Cyan
+Write-Host "      Sahaay Demo Preflight Check         " -ForegroundColor Cyan
 Write-Host "==========================================" -ForegroundColor Cyan
 
 $allPassed = $true

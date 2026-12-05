@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Mann Saathi",
+    "appName": "Sahaay",
     "appTagline": "Your caring student companion",
     "loading": "Loading...",
     "save": "Save",
@@ -20,12 +20,12 @@
     "logout": "Log Out"
   },
   "welcome": {
-    "title": "Welcome to Mann Saathi",
+    "title": "Welcome to Sahaay",
     "subtitle": "A safe, confidential space for emotional support and student wellbeing",
     "selectLanguage": "Select your preferred language",
     "preface": "Hello! I'm your companion. Share how you're feeling, as openly as you like. I'm here to listen and help. I'm not a doctor or counsellor, and if things feel serious I'll show you people who can help right away.",
     "privacySummary": "Your Privacy Matters: Private thoughts, journal reflections, and chat messages are encrypted at rest with your unique key. We never share your data. You can export or permanently delete your account and all data at any moment.",
-    "consentCheckbox": "I understand that Mann Saathi is an AI companion for emotional wellbeing, not a medical or psychiatric provider. I consent to using this service.",
+    "consentCheckbox": "I understand that Sahaay is an AI companion for emotional wellbeing, not a medical or psychiatric provider. I consent to using this service.",
     "consentRequired": "Please check the consent box to continue.",
     "startAnonymous": "Continue anonymously",
     "anonymousDesc": "No email or password needed. Perfect for quick confidential support.",
@@ -47,6 +47,7 @@
     "chat": "Companion",
     "journal": "Journal",
     "mood": "Mood",
+    "nutrition": "Food Care",
     "resources": "Self-Care",
     "settings": "Settings"
   },
@@ -79,7 +80,7 @@
     "clearHistory": "Clear Chat History",
     "confirmClear": "Are you sure you want to delete all messages in this conversation?",
     "logMoodChip": "Would you like to log this emotional check-in?",
-    "disclaimer": "Mann Saathi is an AI companion designed for student wellbeing, not a doctor or crisis line. In emergencies, tap the red Need help now button above.",
+    "disclaimer": "Sahaay is an AI companion designed for student wellbeing, not a doctor or crisis line. In emergencies, tap the red Need help now button above.",
     "suggestedResourcesTitle": "Helpful Guides for You:"
   },
   "journal": {
@@ -206,6 +207,50 @@
     "confirmDeleteAccount": "Are you absolutely sure you want to permanently delete your entire account and all data? You will be logged out and cannot recover this data.",
     "exportSuccess": "Data exported successfully!",
     "deleteSuccess": "Data deleted successfully."
+  },
+  "nutrition": {
+    "title": "Mood-Based Nutrition & Food Recovery",
+    "subtitle": "Nourishing fruits, vegetables, and everyday student foods matched to how you feel",
+    "moodPrompt": "How are you feeling right now?",
+    "moodStressed": "Stressed",
+    "moodLow": "Feeling Low",
+    "moodAnxious": "Anxious",
+    "moodTired": "Tired / Drained",
+    "recommendedHeading": "Recommended Recovery Foods",
+    "headingStressed": "Eat This When Feeling Stressed",
+    "headingLow": "Eat This When Feeling Low",
+    "headingAnxious": "Eat This When Feeling Anxious",
+    "headingTired": "Eat This When Feeling Tired / Drained",
+    "btnStressed": "Eat this when feeling Stressed",
+    "btnLow": "Eat this when feeling Low",
+    "btnAnxious": "Eat this when feeling Anxious",
+    "btnTired": "Eat this when feeling Tired / Drained",
+    "eatThisTitle": "Click to log this food in My Recovery Food Log",
+    "addedToLogButton": "Added to your log ✓",
+    "nutrientsLabel": "Key Nutrients",
+    "studentTipLabel": "Quick Student Tip",
+    "loggingButton": "Saving...",
+    "customHeading": "Log Another Healthy Food",
+    "customSubheading": "Ate a different fruit, vegetable, or comforting meal? Record it here.",
+    "customNameLabel": "Food or fruit name",
+    "customNamePlaceholder": "e.g., Apple, Sprouts, Coconut Water",
+    "customCategoryLabel": "Category",
+    "customNoteLabel": "Short note (optional, encrypted)",
+    "customNotePlaceholder": "e.g., Had after study break",
+    "customSubmit": "Log Healthy Food ✓",
+    "logSectionHeading": "My Recovery Food Log",
+    "todayBadge": "Logged Today",
+    "totalBadge": "Total Logged",
+    "emptyLog": "No recovery foods logged yet. Tap the 'Eat this' button on any food above or add your own!",
+    "deleteConfirm": "Remove this food entry from your log?",
+    "quickCardBadge": "Mood Nutrition",
+    "quickCardTitle": "Mood-Based Food Recovery",
+    "quickCardDesc": "Discover fruits, veggies, and everyday student foods matched to your mood and track healthy choices.",
+    "openTracker": "Open Food Recovery",
+    "periodMorning": "Morning",
+    "periodAfternoon": "Afternoon",
+    "periodEvening": "Evening",
+    "periodNight": "Night"
   }
 }
 

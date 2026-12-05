@@ -26,6 +26,7 @@ from app.routers import (
     journal_router,
     me_router,
     mood_router,
+    nutrition_router,
     resources_router,
     screening_router,
 )
@@ -44,7 +45,19 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
         response.headers["X-Frame-Options"] = "DENY"
         response.headers["X-XSS-Protection"] = "1; mode=block"
         response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
-        response.headers["Content-Security-Policy"] = "default-src 'self'"
+
+        path = request.url.path
+        if path in ("/docs", "/redoc", "/openapi.json") or path.startswith("/docs"):
+            response.headers["Content-Security-Policy"] = (
+                "default-src 'self' https://cdn.jsdelivr.net https://fastapi.tiangolo.com; "
+                "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; "
+                "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; "
+                "img-src 'self' data: https://fastapi.tiangolo.com; "
+                "worker-src 'self' blob:;"
+            )
+        else:
+            response.headers["Content-Security-Policy"] = "default-src 'self'"
+
         if settings.is_production:
             response.headers["Strict-Transport-Security"] = (
                 "max-age=31536000; includeSubDomains; preload"
@@ -77,7 +90,7 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
 def create_app() -> FastAPI:
     """Instantiate and configure the FastAPI application."""
     app = FastAPI(
-        title="Mann Saathi API",
+        title="Sahaay API",
         description="Multilingual Mental Health Support Companion API",
         version="0.1.0",
         docs_url="/docs",
@@ -109,6 +122,7 @@ def create_app() -> FastAPI:
     app.include_router(me_router, prefix=api_prefix)
     app.include_router(chat_router, prefix=api_prefix)
     app.include_router(mood_router, prefix=api_prefix)
+    app.include_router(nutrition_router, prefix=api_prefix)
     app.include_router(journal_router, prefix=api_prefix)
     app.include_router(screening_router, prefix=api_prefix)
     app.include_router(resources_router, prefix=api_prefix)

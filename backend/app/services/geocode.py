@@ -24,7 +24,7 @@ from app.schemas.hospitals import GeocodeResult
 logger = logging.getLogger(__name__)
 
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-USER_AGENT = "MannSaathi/1.0 (student project; contact: student-support@mannsaathi.org)"
+USER_AGENT = "Sahaay/1.0 (student project; contact: student-support@sahaay.org)"
 GEOCODE_TIMEOUT_SECONDS = 8.0
 GEOCODE_CACHE_TTL = 86400.0  # 24 hours
 GEOCODE_MAX_ENTRIES = 1000
