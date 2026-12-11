@@ -14,9 +14,14 @@ from app.services.language import normalize_text
 
 logger = logging.getLogger(__name__)
 
+_MURIL_DIR = (
+    Path(__file__).resolve().parent.parent.parent / "models" / "muril_calibrated_v2"
+)
+_MURIL_ARTIFACT_PATH = _MURIL_DIR / "muril_classifier.joblib"
 _MODEL_PATH = (
     Path(__file__).resolve().parent.parent.parent / "ml" / "models" / "distress_model.joblib"
 )
+_CRISIS_PROB_THRESHOLD = 0.50
 _trained_model: Any | None = None
 _model_checked: bool = False
 _model_status: str = "rule-based"  # "loading" | "trained" | "rule-based"
@@ -227,8 +232,63 @@ LOW_INDICATORS = {
 }
 
 
+class _MuRILCalibratedPredictor:
+    """Wrapper combining frozen MuRIL embeddings with the calibrated classifier."""
+
+    def __init__(self, artifact: dict[str, Any]) -> None:
+        import torch
+        import torch.nn.functional as F
+        from transformers import AutoModel, AutoTokenizer
+
+        self._torch = torch
+        self._F = F
+        self.base_model: str = artifact.get("base_model", "google/muril-base-cased")
+        self.max_length: int = int(artifact.get("max_length", 128))
+        self.classifier = artifact["classifier"]
+        self.classifier_name: str = artifact.get(
+            "classifier_name", self.classifier.__class__.__name__
+        )
+        self.model_name: str = f"MuRIL-{self.classifier_name}"
+        id2label: dict[Any, str] = artifact.get(
+            "id2label", {0: "low", 1: "moderate", 2: "severe"}
+        )
+        self.classes_: list[str] = [
+            str(id2label[i]) if i in id2label else str(id2label[str(i)])
+            for i in sorted(int(k) for k in id2label)
+        ]
+
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        self.tokenizer = AutoTokenizer.from_pretrained(self.base_model)
+        self.encoder = AutoModel.from_pretrained(self.base_model).to(self.device)
+        self.encoder.eval()
+
+    def predict_proba(self, texts: list[str]) -> Any:
+        encoded = self.tokenizer(
+            texts,
+            padding=True,
+            truncation=True,
+            max_length=self.max_length,
+            return_tensors="pt",
+        )
+        encoded = {k: v.to(self.device) for k, v in encoded.items()}
+        with self._torch.no_grad():
+            outputs = self.encoder(**encoded)
+            token_embeddings = outputs.last_hidden_state
+            attention_mask = (
+                encoded["attention_mask"]
+                .unsqueeze(-1)
+                .expand(token_embeddings.size())
+                .float()
+            )
+            sum_embeddings = self._torch.sum(token_embeddings * attention_mask, dim=1)
+            sum_mask = self._torch.clamp(attention_mask.sum(dim=1), min=1e-9)
+            mean_pooled = sum_embeddings / sum_mask
+            normalized = self._F.normalize(mean_pooled, p=2, dim=1)
+        return self.classifier.predict_proba(normalized.cpu().numpy())
+
+
 def load_distress_model(background: bool = True) -> None:
-    """Load the trained distress model in a background thread or synchronously."""
+    """Load the trained distress model (MuRIL calibrated primary, legacy fallback)."""
     global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
 
     if os.environ.get("TESTING") == "1" and _trained_model is None:
@@ -239,6 +299,33 @@ def load_distress_model(background: bool = True) -> None:
     def _worker() -> None:
         global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
         with _load_lock:
+            import joblib
+
+            if _MURIL_ARTIFACT_PATH.exists():
+                _model_status = "loading"
+                try:
+                    artifact = joblib.load(_MURIL_ARTIFACT_PATH)
+                    predictor = _MuRILCalibratedPredictor(artifact)
+                    _trained_model = predictor
+                    _model_status = "trained"
+                    _model_checked = True
+                    _model_name = predictor.model_name
+                    mtime = _MURIL_ARTIFACT_PATH.stat().st_mtime
+                    _model_timestamp = datetime.fromtimestamp(mtime, UTC).isoformat()
+                    logger.info(
+                        "Successfully loaded primary MuRIL calibrated classifier (%s) from %s",
+                        _model_name,
+                        _MURIL_ARTIFACT_PATH,
+                    )
+                    return
+                except Exception as exc:
+                    logger.warning(
+                        "Failed to load primary MuRIL classifier from %s (%s: %s). Falling back to legacy model.",
+                        _MURIL_ARTIFACT_PATH,
+                        type(exc).__name__,
+                        exc,
+                    )
+
             if not _MODEL_PATH.exists():
                 _trained_model = None
                 _model_status = "rule-based"
@@ -253,8 +340,6 @@ def load_distress_model(background: bool = True) -> None:
 
             _model_status = "loading"
             try:
-                import joblib
-
                 loaded = joblib.load(_MODEL_PATH)
                 _trained_model = loaded
                 _model_status = "trained"
@@ -271,7 +356,7 @@ def load_distress_model(background: bool = True) -> None:
                 mtime = _MODEL_PATH.stat().st_mtime
                 _model_timestamp = datetime.fromtimestamp(mtime, UTC).isoformat()
                 logger.info(
-                    "Successfully loaded trained distress classifier (%s) from %s",
+                    "Successfully loaded legacy trained distress classifier (%s) from %s",
                     _model_name,
                     _MODEL_PATH,
                 )
@@ -506,14 +591,17 @@ def predict_distress(text: str) -> dict[str, Any]:
     model = _load_model()
     if model is not None:
         try:
-            # Assumes model pipeline with predict_proba
             probs = model.predict_proba([text])[0]
             classes = model.classes_
             prob_dict = {str(c): float(p) for c, p in zip(classes, probs, strict=False)}
-            best_level = max(prob_dict, key=lambda k: prob_dict[k])
+
+            if prob_dict.get("severe", 0.0) >= _CRISIS_PROB_THRESHOLD:
+                best_level = "severe"
+            else:
+                best_level = max(prob_dict, key=lambda k: prob_dict[k])
 
             # Safety Sanity Check: If strong low-distress / relief cues exist and zero severe cues,
-            # prevent out-of-vocabulary TF-IDF artifacts from falsely asserting severe crisis.
+            # prevent false positives from asserting severe crisis.
             if best_level == "severe" and has_low and not has_severe:
                 return classify_distress_rule_based(text)
 
